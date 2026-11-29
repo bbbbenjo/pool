@@ -3,14 +3,64 @@ const ACTION_STATUS = {
   "status": "ok",
   "season": 2026,
   "week": 12,
-  "lastUpdate": "2026-11-29T13:17:21.356893Z",
-  "lastGameUpdate": "2026-11-29T13:17:21.185242Z",
-  "lastApiCheck": "2026-11-29T13:17:21.185242Z",
-  "lastApiSuccess": "2026-11-29T13:17:21.355975Z",
-  "nextEligibleCheck": "2026-11-29T18:07:00Z",
+  "lastUpdate": "2026-11-29T22:08:45.737425Z",
+  "lastGameUpdate": "2026-11-29T22:08:45.522358Z",
+  "lastApiCheck": "2026-11-29T22:08:45.522358Z",
+  "lastApiSuccess": "2026-11-29T22:08:45.736281Z",
+  "nextEligibleCheck": "2026-11-29T22:37:00Z",
   "nextCheckReason": "Next eligible scheduled check; GitHub may run late.",
   "lastError": null,
   "history": [
+    {
+      "time": "2026-11-29T22:08:45.522358Z",
+      "type": "check",
+      "message": "Checked ESPN states/results for 11 unresolved game(s); 6 newly final."
+    },
+    {
+      "time": "2026-11-29T22:08:45.522358Z",
+      "type": "state",
+      "message": "SEA-SF: API status underway."
+    },
+    {
+      "time": "2026-11-29T22:08:45.522358Z",
+      "type": "state",
+      "message": "WAS-ARI: API status underway."
+    },
+    {
+      "time": "2026-11-29T22:08:45.522358Z",
+      "type": "state",
+      "message": "NE-LAC: API status underway."
+    },
+    {
+      "time": "2026-11-29T22:08:45.522358Z",
+      "type": "final",
+      "message": "BAL-HOU: FINAL — HOU won."
+    },
+    {
+      "time": "2026-11-29T22:08:45.522358Z",
+      "type": "final",
+      "message": "TEN-JAX: FINAL — JAX won."
+    },
+    {
+      "time": "2026-11-29T22:08:45.522358Z",
+      "type": "final",
+      "message": "ATL-MIN: FINAL — MIN won."
+    },
+    {
+      "time": "2026-11-29T22:08:45.522358Z",
+      "type": "final",
+      "message": "NYJ-MIA: FINAL — NYJ won."
+    },
+    {
+      "time": "2026-11-29T22:08:45.522358Z",
+      "type": "final",
+      "message": "NYG-IND: FINAL — NYG won."
+    },
+    {
+      "time": "2026-11-29T22:08:45.522358Z",
+      "type": "final",
+      "message": "NO-CIN: FINAL — CIN won."
+    },
     {
       "time": "2026-11-29T13:17:21.185242Z",
       "type": "check",
