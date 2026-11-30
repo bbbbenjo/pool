@@ -201,10 +201,10 @@ const GAMES_DATA = {
       "kickoff": "2026-11-29T21:25Z",
       "pAway": 0.521739,
       "favorite": "SEA",
-      "final": false,
-      "winner": null,
-      "apiStatus": "underway",
-      "apiStatusCheckedAt": "2026-11-30T00:24:12.044987Z",
+      "final": true,
+      "winner": "SF",
+      "apiStatus": "final",
+      "apiStatusCheckedAt": "2026-11-30T00:36:58.008240Z",
       "awayScore": 17,
       "homeScore": 20
     },
@@ -219,7 +219,7 @@ const GAMES_DATA = {
       "final": false,
       "winner": null,
       "apiStatus": "pre-game",
-      "apiStatusCheckedAt": "2026-11-30T00:24:12.044987Z"
+      "apiStatusCheckedAt": "2026-11-30T00:36:58.008240Z"
     },
     {
       "id": "CAR-TB",
@@ -232,7 +232,7 @@ const GAMES_DATA = {
       "final": false,
       "winner": null,
       "apiStatus": "pre-game",
-      "apiStatusCheckedAt": "2026-11-30T00:24:12.044987Z"
+      "apiStatusCheckedAt": "2026-11-30T00:36:58.008240Z"
     }
   ],
   "colors": {

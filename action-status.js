@@ -3,14 +3,24 @@ const ACTION_STATUS = {
   "status": "ok",
   "season": 2026,
   "week": 12,
-  "lastUpdate": "2026-11-30T00:24:12.191373Z",
-  "lastGameUpdate": "2026-11-30T00:24:12.044987Z",
-  "lastApiCheck": "2026-11-30T00:24:12.044987Z",
-  "lastApiSuccess": "2026-11-30T00:24:12.190624Z",
-  "nextEligibleCheck": "2026-11-30T00:52:00Z",
+  "lastUpdate": "2026-11-30T00:36:58.556328Z",
+  "lastGameUpdate": "2026-11-30T00:36:58.008240Z",
+  "lastApiCheck": "2026-11-30T00:36:58.008240Z",
+  "lastApiSuccess": "2026-11-30T00:36:58.555693Z",
+  "nextEligibleCheck": "2026-11-30T01:22:00Z",
   "nextCheckReason": "Next eligible scheduled check; GitHub may run late.",
   "lastError": null,
   "history": [
+    {
+      "time": "2026-11-30T00:36:58.008240Z",
+      "type": "check",
+      "message": "Checked ESPN states/results for 3 unresolved game(s); 1 newly final."
+    },
+    {
+      "time": "2026-11-30T00:36:58.008240Z",
+      "type": "final",
+      "message": "SEA-SF: FINAL — SF won."
+    },
     {
       "time": "2026-11-30T00:24:12.044987Z",
       "type": "check",
