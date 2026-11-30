@@ -3,14 +3,24 @@ const ACTION_STATUS = {
   "status": "ok",
   "season": 2026,
   "week": 12,
-  "lastUpdate": "2026-11-30T00:36:58.556328Z",
-  "lastGameUpdate": "2026-11-30T00:36:58.008240Z",
-  "lastApiCheck": "2026-11-30T00:36:58.008240Z",
-  "lastApiSuccess": "2026-11-30T00:36:58.555693Z",
-  "nextEligibleCheck": "2026-11-30T01:22:00Z",
+  "lastUpdate": "2026-11-30T03:40:35.482240Z",
+  "lastGameUpdate": "2026-11-30T03:40:35.201889Z",
+  "lastApiCheck": "2026-11-30T03:40:35.201889Z",
+  "lastApiSuccess": "2026-11-30T03:40:35.481557Z",
+  "nextEligibleCheck": "2026-11-30T04:07:00Z",
   "nextCheckReason": "Next eligible scheduled check; GitHub may run late.",
   "lastError": null,
   "history": [
+    {
+      "time": "2026-11-30T03:40:35.201889Z",
+      "type": "check",
+      "message": "Checked ESPN states/results for 2 unresolved game(s); 0 newly final."
+    },
+    {
+      "time": "2026-11-30T03:40:35.201889Z",
+      "type": "state",
+      "message": "LV-CLE: API status underway."
+    },
     {
       "time": "2026-11-30T00:36:58.008240Z",
       "type": "check",

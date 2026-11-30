@@ -218,8 +218,10 @@ const GAMES_DATA = {
       "favorite": "CLE",
       "final": false,
       "winner": null,
-      "apiStatus": "pre-game",
-      "apiStatusCheckedAt": "2026-11-30T00:36:58.008240Z"
+      "apiStatus": "underway",
+      "apiStatusCheckedAt": "2026-11-30T03:40:35.201889Z",
+      "awayScore": 13,
+      "homeScore": 13
     },
     {
       "id": "CAR-TB",
@@ -232,7 +234,7 @@ const GAMES_DATA = {
       "final": false,
       "winner": null,
       "apiStatus": "pre-game",
-      "apiStatusCheckedAt": "2026-11-30T00:36:58.008240Z"
+      "apiStatusCheckedAt": "2026-11-30T03:40:35.201889Z"
     }
   ],
   "colors": {
