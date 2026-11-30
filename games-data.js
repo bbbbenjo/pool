@@ -216,11 +216,11 @@ const GAMES_DATA = {
       "kickoff": "2026-11-30T01:20Z",
       "pAway": 0.309908,
       "favorite": "CLE",
-      "final": false,
-      "winner": null,
-      "apiStatus": "underway",
-      "apiStatusCheckedAt": "2026-11-30T03:40:35.201889Z",
-      "awayScore": 13,
+      "final": true,
+      "winner": "LV",
+      "apiStatus": "final",
+      "apiStatusCheckedAt": "2026-11-30T11:31:35.648761Z",
+      "awayScore": 16,
       "homeScore": 13
     },
     {
@@ -234,7 +234,7 @@ const GAMES_DATA = {
       "final": false,
       "winner": null,
       "apiStatus": "pre-game",
-      "apiStatusCheckedAt": "2026-11-30T03:40:35.201889Z"
+      "apiStatusCheckedAt": "2026-11-30T11:31:35.648761Z"
     }
   ],
   "colors": {
