@@ -171,12 +171,12 @@ const GAMES_DATA = {
       "kickoff": "2026-11-29T21:05Z",
       "pAway": 0.614035,
       "favorite": "NE",
-      "final": false,
-      "winner": null,
-      "apiStatus": "underway",
-      "apiStatusCheckedAt": "2026-11-29T22:08:45.522358Z",
-      "awayScore": 14,
-      "homeScore": 7
+      "final": true,
+      "winner": "NE",
+      "apiStatus": "final",
+      "apiStatusCheckedAt": "2026-11-30T00:24:12.044987Z",
+      "awayScore": 35,
+      "homeScore": 10
     },
     {
       "id": "WAS-ARI",
@@ -186,12 +186,12 @@ const GAMES_DATA = {
       "kickoff": "2026-11-29T21:25Z",
       "pAway": 0.732678,
       "favorite": "WAS",
-      "final": false,
-      "winner": null,
-      "apiStatus": "underway",
-      "apiStatusCheckedAt": "2026-11-29T22:08:45.522358Z",
-      "awayScore": 7,
-      "homeScore": 0
+      "final": true,
+      "winner": "WAS",
+      "apiStatus": "final",
+      "apiStatusCheckedAt": "2026-11-30T00:24:12.044987Z",
+      "awayScore": 27,
+      "homeScore": 17
     },
     {
       "id": "SEA-SF",
@@ -204,9 +204,9 @@ const GAMES_DATA = {
       "final": false,
       "winner": null,
       "apiStatus": "underway",
-      "apiStatusCheckedAt": "2026-11-29T22:08:45.522358Z",
-      "awayScore": 7,
-      "homeScore": 3
+      "apiStatusCheckedAt": "2026-11-30T00:24:12.044987Z",
+      "awayScore": 17,
+      "homeScore": 20
     },
     {
       "id": "LV-CLE",
@@ -219,7 +219,7 @@ const GAMES_DATA = {
       "final": false,
       "winner": null,
       "apiStatus": "pre-game",
-      "apiStatusCheckedAt": "2026-11-29T22:08:45.522358Z"
+      "apiStatusCheckedAt": "2026-11-30T00:24:12.044987Z"
     },
     {
       "id": "CAR-TB",
@@ -232,7 +232,7 @@ const GAMES_DATA = {
       "final": false,
       "winner": null,
       "apiStatus": "pre-game",
-      "apiStatusCheckedAt": "2026-11-29T22:08:45.522358Z"
+      "apiStatusCheckedAt": "2026-11-30T00:24:12.044987Z"
     }
   ],
   "colors": {
