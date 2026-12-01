@@ -1,16 +1,26 @@
 const ACTION_STATUS = {
   "version": 1,
-  "status": "ok",
+  "status": "complete",
   "season": 2026,
   "week": 12,
-  "lastUpdate": "2026-11-30T11:31:35.734238Z",
-  "lastGameUpdate": "2026-11-30T11:31:35.648761Z",
-  "lastApiCheck": "2026-11-30T11:31:35.648761Z",
-  "lastApiSuccess": "2026-11-30T11:31:35.733491Z",
-  "nextEligibleCheck": "2026-12-01T01:22:00Z",
-  "nextCheckReason": "Next eligible scheduled check; GitHub may run late.",
+  "lastUpdate": "2026-12-01T04:54:38.986912Z",
+  "lastGameUpdate": "2026-12-01T04:54:38.736499Z",
+  "lastApiCheck": "2026-12-01T04:54:38.736499Z",
+  "lastApiSuccess": "2026-12-01T04:54:38.986253Z",
+  "nextEligibleCheck": null,
+  "nextCheckReason": "All games are final; waiting for the next week's data.",
   "lastError": null,
   "history": [
+    {
+      "time": "2026-12-01T04:54:38.736499Z",
+      "type": "check",
+      "message": "Checked ESPN states/results for 1 unresolved game(s); 1 newly final."
+    },
+    {
+      "time": "2026-12-01T04:54:38.736499Z",
+      "type": "final",
+      "message": "CAR-TB: FINAL — CAR won."
+    },
     {
       "time": "2026-11-30T11:31:35.648761Z",
       "type": "check",

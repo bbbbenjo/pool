@@ -231,10 +231,12 @@ const GAMES_DATA = {
       "kickoff": "2026-12-01T01:15Z",
       "pAway": 0.390291,
       "favorite": "TB",
-      "final": false,
-      "winner": null,
-      "apiStatus": "pre-game",
-      "apiStatusCheckedAt": "2026-11-30T11:31:35.648761Z"
+      "final": true,
+      "winner": "CAR",
+      "apiStatus": "final",
+      "apiStatusCheckedAt": "2026-12-01T04:54:38.736499Z",
+      "awayScore": 38,
+      "homeScore": 20
     }
   ],
   "colors": {
