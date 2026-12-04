@@ -4,239 +4,161 @@
 const GAMES_DATA = {
   "games": [
     {
-      "id": "GB-LAR",
-      "away": "GB",
-      "home": "LAR",
-      "time": "WED 8:00 PM",
-      "kickoff": "2026-11-26T01:00:00Z",
-      "pAway": 0.436508,
-      "favorite": "LAR",
-      "final": true,
-      "winner": "LAR",
-      "awayScore": 13,
-      "homeScore": 26,
-      "apiStatus": "final"
-    },
-    {
-      "id": "CHI-DET",
-      "away": "CHI",
-      "home": "DET",
-      "time": "THU 1:00 PM",
-      "kickoff": "2026-11-26T18:00:00Z",
-      "pAway": 0.532788,
-      "favorite": "CHI",
-      "final": true,
-      "winner": "CHI",
-      "awayScore": 39,
-      "homeScore": 35,
-      "apiStatus": "final"
-    },
-    {
-      "id": "PHI-DAL",
-      "away": "PHI",
-      "home": "DAL",
-      "time": "THU 4:30 PM",
-      "kickoff": "2026-11-26T21:30:00Z",
-      "pAway": 0.204455,
-      "favorite": "DAL",
-      "final": true,
-      "winner": "PHI",
-      "awayScore": 39,
-      "homeScore": 38,
-      "apiStatus": "final"
-    },
-    {
-      "id": "KC-BUF",
+      "id": "KC-LAR",
       "away": "KC",
-      "home": "BUF",
-      "time": "THU 8:20 PM",
-      "kickoff": "2026-11-27T01:20:00Z",
-      "pAway": 0.40663,
-      "favorite": "BUF",
-      "final": true,
-      "winner": "BUF",
-      "awayScore": 10,
-      "homeScore": 13,
-      "apiStatus": "final"
+      "home": "LAR",
+      "time": "THU 8:15 PM",
+      "kickoff": "2026-12-04T01:15:00Z",
+      "favorite": "KC",
+      "pAway": 0.536961,
+      "final": false,
+      "winner": null,
+      "apiStatus": "underway",
+      "awayScore": 0,
+      "homeScore": 0
     },
     {
-      "id": "DEN-PIT",
-      "away": "DEN",
-      "home": "PIT",
-      "time": "FRI 3:00 PM",
-      "kickoff": "2026-11-27T20:00:00Z",
+      "id": "DET-ATL",
+      "away": "DET",
+      "home": "ATL",
+      "time": "SUN 1:00 PM",
+      "kickoff": "2026-12-06T18:00:00Z",
+      "favorite": "DET",
       "pAway": 0.685393,
-      "favorite": "DEN",
-      "final": true,
-      "winner": "PIT",
-      "awayScore": 5,
-      "homeScore": 27,
-      "apiStatus": "final"
+      "final": false,
+      "winner": null
     },
     {
-      "id": "NO-CIN",
-      "away": "NO",
-      "home": "CIN",
+      "id": "JAX-CHI",
+      "away": "JAX",
+      "home": "CHI",
       "time": "SUN 1:00 PM",
-      "kickoff": "2026-11-29T18:00Z",
-      "pAway": 0.177947,
-      "favorite": "CIN",
-      "final": true,
-      "winner": "CIN",
-      "apiStatus": "final",
-      "apiStatusCheckedAt": "2026-11-29T22:08:45.522358Z",
-      "awayScore": 9,
-      "homeScore": 19
+      "kickoff": "2026-12-06T18:00:00Z",
+      "favorite": "CHI",
+      "pAway": 0.403472,
+      "final": false,
+      "winner": null
     },
     {
-      "id": "NYG-IND",
-      "away": "NYG",
-      "home": "IND",
-      "time": "SUN 1:00 PM",
-      "kickoff": "2026-11-29T18:00Z",
-      "pAway": 0.685393,
-      "favorite": "NYG",
-      "final": true,
-      "winner": "NYG",
-      "apiStatus": "final",
-      "apiStatusCheckedAt": "2026-11-29T22:08:45.522358Z",
-      "awayScore": 34,
-      "homeScore": 30
-    },
-    {
-      "id": "NYJ-MIA",
-      "away": "NYJ",
-      "home": "MIA",
-      "time": "SUN 1:00 PM",
-      "kickoff": "2026-11-29T18:00Z",
-      "pAway": 0.700162,
-      "favorite": "NYJ",
-      "final": true,
-      "winner": "NYJ",
-      "apiStatus": "final",
-      "apiStatusCheckedAt": "2026-11-29T22:08:45.522358Z",
-      "awayScore": 23,
-      "homeScore": 12
-    },
-    {
-      "id": "ATL-MIN",
-      "away": "ATL",
-      "home": "MIN",
-      "time": "SUN 1:00 PM",
-      "kickoff": "2026-11-29T18:00Z",
-      "pAway": 0.263077,
-      "favorite": "MIN",
-      "final": true,
-      "winner": "MIN",
-      "apiStatus": "final",
-      "apiStatusCheckedAt": "2026-11-29T22:08:45.522358Z",
-      "awayScore": 14,
-      "homeScore": 28
-    },
-    {
-      "id": "TEN-JAX",
-      "away": "TEN",
-      "home": "JAX",
-      "time": "SUN 1:00 PM",
-      "kickoff": "2026-11-29T18:00Z",
-      "pAway": 0.120008,
-      "favorite": "JAX",
-      "final": true,
-      "winner": "JAX",
-      "apiStatus": "final",
-      "apiStatusCheckedAt": "2026-11-29T22:08:45.522358Z",
-      "awayScore": 20,
-      "homeScore": 37
-    },
-    {
-      "id": "BAL-HOU",
-      "away": "BAL",
-      "home": "HOU",
-      "time": "SUN 1:00 PM",
-      "kickoff": "2026-11-29T18:00Z",
-      "pAway": 0.278746,
-      "favorite": "HOU",
-      "final": true,
-      "winner": "HOU",
-      "apiStatus": "final",
-      "apiStatusCheckedAt": "2026-11-29T22:08:45.522358Z",
-      "awayScore": 23,
-      "homeScore": 26
-    },
-    {
-      "id": "NE-LAC",
-      "away": "NE",
-      "home": "LAC",
-      "time": "SUN 4:05 PM",
-      "kickoff": "2026-11-29T21:05Z",
-      "pAway": 0.614035,
-      "favorite": "NE",
-      "final": true,
-      "winner": "NE",
-      "apiStatus": "final",
-      "apiStatusCheckedAt": "2026-11-30T00:24:12.044987Z",
-      "awayScore": 35,
-      "homeScore": 10
-    },
-    {
-      "id": "WAS-ARI",
-      "away": "WAS",
-      "home": "ARI",
-      "time": "SUN 4:25 PM",
-      "kickoff": "2026-11-29T21:25Z",
-      "pAway": 0.732678,
-      "favorite": "WAS",
-      "final": true,
-      "winner": "WAS",
-      "apiStatus": "final",
-      "apiStatusCheckedAt": "2026-11-30T00:24:12.044987Z",
-      "awayScore": 27,
-      "homeScore": 17
-    },
-    {
-      "id": "SEA-SF",
-      "away": "SEA",
-      "home": "SF",
-      "time": "SUN 4:25 PM",
-      "kickoff": "2026-11-29T21:25Z",
-      "pAway": 0.521739,
-      "favorite": "SEA",
-      "final": true,
-      "winner": "SF",
-      "apiStatus": "final",
-      "apiStatusCheckedAt": "2026-11-30T00:36:58.008240Z",
-      "awayScore": 17,
-      "homeScore": 20
-    },
-    {
-      "id": "LV-CLE",
-      "away": "LV",
+      "id": "CIN-CLE",
+      "away": "CIN",
       "home": "CLE",
-      "time": "SUN 8:20 PM",
-      "kickoff": "2026-11-30T01:20Z",
-      "pAway": 0.309908,
-      "favorite": "CLE",
-      "final": true,
-      "winner": "LV",
-      "apiStatus": "final",
-      "apiStatusCheckedAt": "2026-11-30T11:31:35.648761Z",
-      "awayScore": 16,
-      "homeScore": 13
+      "time": "SUN 1:00 PM",
+      "kickoff": "2026-12-06T18:00:00Z",
+      "favorite": "CIN",
+      "pAway": 0.765438,
+      "final": false,
+      "winner": null
     },
     {
-      "id": "CAR-TB",
-      "away": "CAR",
+      "id": "WAS-TEN",
+      "away": "WAS",
+      "home": "TEN",
+      "time": "SUN 1:00 PM",
+      "kickoff": "2026-12-06T18:00:00Z",
+      "favorite": "WAS",
+      "pAway": 0.630102,
+      "final": false,
+      "winner": null
+    },
+    {
+      "id": "GB-NO",
+      "away": "GB",
+      "home": "NO",
+      "time": "SUN 1:00 PM",
+      "kickoff": "2026-12-06T18:00:00Z",
+      "favorite": "GB",
+      "pAway": 0.717454,
+      "final": false,
+      "winner": null
+    },
+    {
+      "id": "SF-NYG",
+      "away": "SF",
+      "home": "NYG",
+      "time": "SUN 1:00 PM",
+      "kickoff": "2026-12-06T18:00:00Z",
+      "favorite": "SF",
+      "pAway": 0.732824,
+      "final": false,
+      "winner": null
+    },
+    {
+      "id": "LAC-TB",
+      "away": "LAC",
       "home": "TB",
-      "time": "MON 8:15 PM",
-      "kickoff": "2026-12-01T01:15Z",
-      "pAway": 0.390291,
+      "time": "SUN 1:00 PM",
+      "kickoff": "2026-12-06T18:00:00Z",
       "favorite": "TB",
-      "final": true,
-      "winner": "CAR",
-      "apiStatus": "final",
-      "apiStatusCheckedAt": "2026-12-01T04:54:38.736499Z",
-      "awayScore": 38,
-      "homeScore": 20
+      "pAway": 0.278746,
+      "final": false,
+      "winner": null
+    },
+    {
+      "id": "MIA-DEN",
+      "away": "MIA",
+      "home": "DEN",
+      "time": "SUN 4:05 PM",
+      "kickoff": "2026-12-06T21:05:00Z",
+      "favorite": "DEN",
+      "pAway": 0.080139,
+      "final": false,
+      "winner": null
+    },
+    {
+      "id": "PHI-ARI",
+      "away": "PHI",
+      "home": "ARI",
+      "time": "SUN 4:05 PM",
+      "kickoff": "2026-12-06T21:05:00Z",
+      "favorite": "PHI",
+      "pAway": 0.661304,
+      "final": false,
+      "winner": null
+    },
+    {
+      "id": "CAR-MIN",
+      "away": "CAR",
+      "home": "MIN",
+      "time": "SUN 4:25 PM",
+      "kickoff": "2026-12-06T21:25:00Z",
+      "favorite": "MIN",
+      "pAway": 0.259779,
+      "final": false,
+      "winner": null
+    },
+    {
+      "id": "BUF-NE",
+      "away": "BUF",
+      "home": "NE",
+      "time": "SUN 4:25 PM",
+      "kickoff": "2026-12-06T21:25:00Z",
+      "favorite": "BUF",
+      "pAway": 0.799456,
+      "final": false,
+      "winner": null
+    },
+    {
+      "id": "HOU-PIT",
+      "away": "HOU",
+      "home": "PIT",
+      "time": "SUN 8:20 PM",
+      "kickoff": "2026-12-07T01:20:00Z",
+      "favorite": "HOU",
+      "pAway": 0.550657,
+      "final": false,
+      "winner": null
+    },
+    {
+      "id": "DAL-SEA",
+      "away": "DAL",
+      "home": "SEA",
+      "time": "MON 8:15 PM",
+      "kickoff": "2026-12-08T01:15:00Z",
+      "favorite": "SEA",
+      "pAway": 0.259779,
+      "final": false,
+      "winner": null
     }
   ],
   "colors": {
@@ -274,91 +196,80 @@ const GAMES_DATA = {
     "WAS": "#5A1414"
   },
   "oddsSource": {
-    "url": "https://www.fanduel.com/research/nfl-games-week-12-odds-predictions-picks-tv-info-2026",
-    "alternateUrl": "https://gridironandwine.com/nfl/games/odds",
-    "scheduleUrl": "https://www.nfl.com/schedules/2026/by-week/week-12",
-    "retrievedAt": "2026-11-29T13:12:01.678Z",
-    "method": "Two-sided moneylines normalized to remove bookmaker margin. FanDuel Research matchup previews, with Gridiron & Wine’s November 29 snapshot for NE-LAC and SEA-SF.",
+    "url": "https://www.fanduel.com/research/nfl-odds-this-week-schedule-betting-odds-week-13",
+    "scheduleUrl": "https://www.nfl.com/schedules/2026/by-week/week-13",
+    "retrievedAt": "2026-12-04T01:59:20.183Z",
+    "method": "FanDuel two-sided moneylines normalized to remove bookmaker margin. Chiefs–Rams uses the pregame line.",
     "moneylines": [
       {
-        "id": "GB-LAR",
-        "awayML": 120,
-        "homeML": -142
+        "id": "KC-LAR",
+        "awayML": -126,
+        "homeML": 108
       },
       {
-        "id": "CHI-DET",
-        "awayML": -124,
-        "homeML": 106
-      },
-      {
-        "id": "PHI-DAL",
-        "awayML": 370,
-        "homeML": -481
-      },
-      {
-        "id": "KC-BUF",
-        "awayML": 136,
-        "homeML": -162
-      },
-      {
-        "id": "DEN-PIT",
+        "id": "DET-ATL",
         "awayML": -250,
         "homeML": 205
       },
       {
-        "id": "NO-CIN",
-        "awayML": 440,
-        "homeML": -592
+        "id": "JAX-CHI",
+        "awayML": 138,
+        "homeML": -164
       },
       {
-        "id": "NYG-IND",
-        "awayML": -250,
-        "homeML": 205
+        "id": "CIN-CLE",
+        "awayML": -390,
+        "homeML": 310
       },
       {
-        "id": "NYJ-MIA",
-        "awayML": -270,
-        "homeML": 220
+        "id": "WAS-TEN",
+        "awayML": -190,
+        "homeML": 160
       },
       {
-        "id": "ATL-MIN",
-        "awayML": 265,
-        "homeML": -330
+        "id": "GB-NO",
+        "awayML": -295,
+        "homeML": 240
       },
       {
-        "id": "TEN-JAX",
-        "awayML": 700,
-        "homeML": -1099
+        "id": "SF-NYG",
+        "awayML": -320,
+        "homeML": 260
       },
       {
-        "id": "BAL-HOU",
+        "id": "LAC-TB",
         "awayML": 245,
         "homeML": -300
       },
       {
-        "id": "NE-LAC",
-        "awayML": -175,
-        "homeML": 150
+        "id": "MIA-DEN",
+        "awayML": 1100,
+        "homeML": -2200
       },
       {
-        "id": "WAS-ARI",
-        "awayML": -319,
-        "homeML": 260
+        "id": "PHI-ARI",
+        "awayML": -220,
+        "homeML": 184
       },
       {
-        "id": "SEA-SF",
-        "awayML": -120,
-        "homeML": -100
+        "id": "CAR-MIN",
+        "awayML": 270,
+        "homeML": -335
       },
       {
-        "id": "LV-CLE",
-        "awayML": 210,
-        "homeML": -255
+        "id": "BUF-NE",
+        "awayML": -490,
+        "homeML": 380
       },
       {
-        "id": "CAR-TB",
-        "awayML": 146,
-        "homeML": -174
+        "id": "HOU-PIT",
+        "awayML": -134,
+        "homeML": 114
+      },
+      {
+        "id": "DAL-SEA",
+        "awayML": 270,
+        "homeML": -335
       }
     ]
   }
