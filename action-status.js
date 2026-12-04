@@ -3,14 +3,24 @@ const ACTION_STATUS = {
   "status": "ok",
   "season": 2026,
   "week": 13,
-  "lastUpdate": "2026-12-04T01:59:59.931576Z",
-  "lastGameUpdate": "2026-12-04T01:59:59.770365Z",
-  "lastApiCheck": "2026-12-04T01:59:59.770365Z",
-  "lastApiSuccess": "2026-12-04T01:59:59.930877Z",
-  "nextEligibleCheck": "2026-12-04T02:22:00Z",
+  "lastUpdate": "2026-12-04T10:10:09.377544Z",
+  "lastGameUpdate": "2026-12-04T10:10:09.301347Z",
+  "lastApiCheck": "2026-12-04T10:10:09.301347Z",
+  "lastApiSuccess": "2026-12-04T10:10:09.376862Z",
+  "nextEligibleCheck": "2026-12-06T18:07:00Z",
   "nextCheckReason": "Next eligible scheduled check; GitHub may run late.",
   "lastError": null,
   "history": [
+    {
+      "time": "2026-12-04T10:10:09.301347Z",
+      "type": "check",
+      "message": "Checked ESPN states/results for 14 unresolved game(s); 1 newly final."
+    },
+    {
+      "time": "2026-12-04T10:10:09.301347Z",
+      "type": "final",
+      "message": "KC-LAR: FINAL — KC won."
+    },
     {
       "time": "2026-12-04T01:59:59.770365Z",
       "type": "check",
