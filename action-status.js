@@ -3,14 +3,64 @@ const ACTION_STATUS = {
   "status": "ok",
   "season": 2026,
   "week": 13,
-  "lastUpdate": "2026-12-04T10:10:09.377544Z",
-  "lastGameUpdate": "2026-12-04T10:10:09.301347Z",
-  "lastApiCheck": "2026-12-04T10:10:09.301347Z",
-  "lastApiSuccess": "2026-12-04T10:10:09.376862Z",
-  "nextEligibleCheck": "2026-12-06T18:07:00Z",
+  "lastUpdate": "2026-12-06T21:22:02.946183Z",
+  "lastGameUpdate": "2026-12-06T21:22:02.578803Z",
+  "lastApiCheck": "2026-12-06T21:22:02.578803Z",
+  "lastApiSuccess": "2026-12-06T21:22:02.945405Z",
+  "nextEligibleCheck": "2026-12-06T21:37:00Z",
   "nextCheckReason": "Next eligible scheduled check; GitHub may run late.",
   "lastError": null,
   "history": [
+    {
+      "time": "2026-12-06T21:22:02.578803Z",
+      "type": "check",
+      "message": "Checked ESPN states/results for 13 unresolved game(s); 7 newly final."
+    },
+    {
+      "time": "2026-12-06T21:22:02.578803Z",
+      "type": "state",
+      "message": "PHI-ARI: API status underway."
+    },
+    {
+      "time": "2026-12-06T21:22:02.578803Z",
+      "type": "state",
+      "message": "MIA-DEN: API status underway."
+    },
+    {
+      "time": "2026-12-06T21:22:02.578803Z",
+      "type": "final",
+      "message": "LAC-TB: FINAL — TB won."
+    },
+    {
+      "time": "2026-12-06T21:22:02.578803Z",
+      "type": "final",
+      "message": "SF-NYG: FINAL — SF won."
+    },
+    {
+      "time": "2026-12-06T21:22:02.578803Z",
+      "type": "final",
+      "message": "GB-NO: FINAL — GB won."
+    },
+    {
+      "time": "2026-12-06T21:22:02.578803Z",
+      "type": "final",
+      "message": "WAS-TEN: FINAL — TEN won."
+    },
+    {
+      "time": "2026-12-06T21:22:02.578803Z",
+      "type": "final",
+      "message": "CIN-CLE: FINAL — CLE won."
+    },
+    {
+      "time": "2026-12-06T21:22:02.578803Z",
+      "type": "final",
+      "message": "JAX-CHI: FINAL — CHI won."
+    },
+    {
+      "time": "2026-12-06T21:22:02.578803Z",
+      "type": "final",
+      "message": "DET-ATL: FINAL — DET won."
+    },
     {
       "time": "2026-12-04T10:10:09.301347Z",
       "type": "check",
