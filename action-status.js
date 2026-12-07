@@ -3,14 +3,24 @@ const ACTION_STATUS = {
   "status": "ok",
   "season": 2026,
   "week": 13,
-  "lastUpdate": "2026-12-07T00:36:30.614546Z",
-  "lastGameUpdate": "2026-12-07T00:36:30.425138Z",
-  "lastApiCheck": "2026-12-07T00:36:30.425138Z",
-  "lastApiSuccess": "2026-12-07T00:36:30.614010Z",
-  "nextEligibleCheck": "2026-12-07T01:22:00Z",
+  "lastUpdate": "2026-12-07T04:17:58.529627Z",
+  "lastGameUpdate": "2026-12-07T04:17:58.140982Z",
+  "lastApiCheck": "2026-12-07T04:17:58.140982Z",
+  "lastApiSuccess": "2026-12-07T04:17:58.528993Z",
+  "nextEligibleCheck": "2026-12-08T01:22:00Z",
   "nextCheckReason": "Next eligible scheduled check; GitHub may run late.",
   "lastError": null,
   "history": [
+    {
+      "time": "2026-12-07T04:17:58.140982Z",
+      "type": "check",
+      "message": "Checked ESPN states/results for 2 unresolved game(s); 1 newly final."
+    },
+    {
+      "time": "2026-12-07T04:17:58.140982Z",
+      "type": "final",
+      "message": "HOU-PIT: FINAL — PIT won."
+    },
     {
       "time": "2026-12-07T00:36:30.425138Z",
       "type": "check",
