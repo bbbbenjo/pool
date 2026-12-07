@@ -161,10 +161,10 @@ const GAMES_DATA = {
       "kickoff": "2026-12-06T21:25Z",
       "favorite": "MIN",
       "pAway": 0.259779,
-      "final": false,
-      "winner": null,
-      "apiStatus": "underway",
-      "apiStatusCheckedAt": "2026-12-07T00:34:54.131973Z",
+      "final": true,
+      "winner": "MIN",
+      "apiStatus": "final",
+      "apiStatusCheckedAt": "2026-12-07T00:36:30.425138Z",
       "awayScore": 17,
       "homeScore": 30
     },
@@ -194,7 +194,7 @@ const GAMES_DATA = {
       "final": false,
       "winner": null,
       "apiStatus": "pre-game",
-      "apiStatusCheckedAt": "2026-12-07T00:34:54.131973Z"
+      "apiStatusCheckedAt": "2026-12-07T00:36:30.425138Z"
     },
     {
       "id": "DAL-SEA",
@@ -207,7 +207,7 @@ const GAMES_DATA = {
       "final": false,
       "winner": null,
       "apiStatus": "pre-game",
-      "apiStatusCheckedAt": "2026-12-07T00:34:54.131973Z"
+      "apiStatusCheckedAt": "2026-12-07T00:36:30.425138Z"
     }
   ],
   "colors": {
