@@ -3,14 +3,24 @@ const ACTION_STATUS = {
   "status": "ok",
   "season": 2026,
   "week": 13,
-  "lastUpdate": "2026-12-06T23:07:55.350143Z",
-  "lastGameUpdate": "2026-12-06T23:07:54.334626Z",
-  "lastApiCheck": "2026-12-06T23:07:54.334626Z",
-  "lastApiSuccess": "2026-12-06T23:07:55.349440Z",
-  "nextEligibleCheck": "2026-12-06T23:37:00Z",
+  "lastUpdate": "2026-12-07T00:02:01.735185Z",
+  "lastGameUpdate": "2026-12-07T00:02:01.406626Z",
+  "lastApiCheck": "2026-12-07T00:02:01.406626Z",
+  "lastApiSuccess": "2026-12-07T00:02:01.734635Z",
+  "nextEligibleCheck": "2026-12-07T00:22:00Z",
   "nextCheckReason": "Next eligible scheduled check; GitHub may run late.",
   "lastError": null,
   "history": [
+    {
+      "time": "2026-12-07T00:02:01.406626Z",
+      "type": "check",
+      "message": "Checked ESPN states/results for 6 unresolved game(s); 1 newly final."
+    },
+    {
+      "time": "2026-12-07T00:02:01.406626Z",
+      "type": "final",
+      "message": "MIA-DEN: FINAL — DEN won."
+    },
     {
       "time": "2026-12-06T23:07:54.334626Z",
       "type": "check",
