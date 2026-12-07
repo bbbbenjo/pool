@@ -146,12 +146,12 @@ const GAMES_DATA = {
       "kickoff": "2026-12-06T21:05Z",
       "favorite": "PHI",
       "pAway": 0.661304,
-      "final": false,
-      "winner": null,
-      "apiStatus": "underway",
-      "apiStatusCheckedAt": "2026-12-07T00:02:01.406626Z",
+      "final": true,
+      "winner": "ARI",
+      "apiStatus": "final",
+      "apiStatusCheckedAt": "2026-12-07T00:27:23.669984Z",
       "awayScore": 38,
-      "homeScore": 36
+      "homeScore": 39
     },
     {
       "id": "CAR-MIN",
@@ -164,8 +164,8 @@ const GAMES_DATA = {
       "final": false,
       "winner": null,
       "apiStatus": "underway",
-      "apiStatusCheckedAt": "2026-12-07T00:02:01.406626Z",
-      "awayScore": 11,
+      "apiStatusCheckedAt": "2026-12-07T00:27:23.669984Z",
+      "awayScore": 17,
       "homeScore": 30
     },
     {
@@ -179,9 +179,9 @@ const GAMES_DATA = {
       "final": false,
       "winner": null,
       "apiStatus": "underway",
-      "apiStatusCheckedAt": "2026-12-07T00:02:01.406626Z",
+      "apiStatusCheckedAt": "2026-12-07T00:27:23.669984Z",
       "awayScore": 24,
-      "homeScore": 23
+      "homeScore": 26
     },
     {
       "id": "HOU-PIT",
@@ -194,7 +194,7 @@ const GAMES_DATA = {
       "final": false,
       "winner": null,
       "apiStatus": "pre-game",
-      "apiStatusCheckedAt": "2026-12-07T00:02:01.406626Z"
+      "apiStatusCheckedAt": "2026-12-07T00:27:23.669984Z"
     },
     {
       "id": "DAL-SEA",
@@ -207,7 +207,7 @@ const GAMES_DATA = {
       "final": false,
       "winner": null,
       "apiStatus": "pre-game",
-      "apiStatusCheckedAt": "2026-12-07T00:02:01.406626Z"
+      "apiStatusCheckedAt": "2026-12-07T00:27:23.669984Z"
     }
   ],
   "colors": {

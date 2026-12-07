@@ -3,14 +3,24 @@ const ACTION_STATUS = {
   "status": "ok",
   "season": 2026,
   "week": 13,
-  "lastUpdate": "2026-12-07T00:02:01.735185Z",
-  "lastGameUpdate": "2026-12-07T00:02:01.406626Z",
-  "lastApiCheck": "2026-12-07T00:02:01.406626Z",
-  "lastApiSuccess": "2026-12-07T00:02:01.734635Z",
-  "nextEligibleCheck": "2026-12-07T00:22:00Z",
+  "lastUpdate": "2026-12-07T00:27:23.805933Z",
+  "lastGameUpdate": "2026-12-07T00:27:23.669984Z",
+  "lastApiCheck": "2026-12-07T00:27:23.669984Z",
+  "lastApiSuccess": "2026-12-07T00:27:23.805212Z",
+  "nextEligibleCheck": "2026-12-07T00:52:00Z",
   "nextCheckReason": "Next eligible scheduled check; GitHub may run late.",
   "lastError": null,
   "history": [
+    {
+      "time": "2026-12-07T00:27:23.669984Z",
+      "type": "check",
+      "message": "Checked ESPN states/results for 5 unresolved game(s); 1 newly final."
+    },
+    {
+      "time": "2026-12-07T00:27:23.669984Z",
+      "type": "final",
+      "message": "PHI-ARI: FINAL — ARI won."
+    },
     {
       "time": "2026-12-07T00:02:01.406626Z",
       "type": "check",
