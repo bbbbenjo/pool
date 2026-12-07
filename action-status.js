@@ -3,14 +3,24 @@ const ACTION_STATUS = {
   "status": "ok",
   "season": 2026,
   "week": 13,
-  "lastUpdate": "2026-12-07T00:27:23.805933Z",
-  "lastGameUpdate": "2026-12-07T00:27:23.669984Z",
-  "lastApiCheck": "2026-12-07T00:27:23.669984Z",
-  "lastApiSuccess": "2026-12-07T00:27:23.805212Z",
+  "lastUpdate": "2026-12-07T00:34:54.410902Z",
+  "lastGameUpdate": "2026-12-07T00:34:54.131973Z",
+  "lastApiCheck": "2026-12-07T00:34:54.131973Z",
+  "lastApiSuccess": "2026-12-07T00:34:54.410205Z",
   "nextEligibleCheck": "2026-12-07T00:52:00Z",
   "nextCheckReason": "Next eligible scheduled check; GitHub may run late.",
   "lastError": null,
   "history": [
+    {
+      "time": "2026-12-07T00:34:54.131973Z",
+      "type": "check",
+      "message": "Checked ESPN states/results for 4 unresolved game(s); 1 newly final."
+    },
+    {
+      "time": "2026-12-07T00:34:54.131973Z",
+      "type": "final",
+      "message": "BUF-NE: FINAL — NE won."
+    },
     {
       "time": "2026-12-07T00:27:23.669984Z",
       "type": "check",
