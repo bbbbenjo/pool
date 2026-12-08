@@ -206,10 +206,12 @@ const GAMES_DATA = {
       "kickoff": "2026-12-08T01:15Z",
       "favorite": "SEA",
       "pAway": 0.259779,
-      "final": false,
-      "winner": null,
-      "apiStatus": "pre-game",
-      "apiStatusCheckedAt": "2026-12-07T04:17:58.140982Z"
+      "final": true,
+      "winner": "SEA",
+      "apiStatus": "final",
+      "apiStatusCheckedAt": "2026-12-08T04:34:03.034326Z",
+      "awayScore": 10,
+      "homeScore": 36
     }
   ],
   "colors": {

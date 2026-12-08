@@ -1,16 +1,26 @@
 const ACTION_STATUS = {
   "version": 1,
-  "status": "ok",
+  "status": "complete",
   "season": 2026,
   "week": 13,
-  "lastUpdate": "2026-12-07T04:17:58.529627Z",
-  "lastGameUpdate": "2026-12-07T04:17:58.140982Z",
-  "lastApiCheck": "2026-12-07T04:17:58.140982Z",
-  "lastApiSuccess": "2026-12-07T04:17:58.528993Z",
-  "nextEligibleCheck": "2026-12-08T01:22:00Z",
-  "nextCheckReason": "Next eligible scheduled check; GitHub may run late.",
+  "lastUpdate": "2026-12-08T04:34:03.300465Z",
+  "lastGameUpdate": "2026-12-08T04:34:03.034326Z",
+  "lastApiCheck": "2026-12-08T04:34:03.034326Z",
+  "lastApiSuccess": "2026-12-08T04:34:03.299797Z",
+  "nextEligibleCheck": null,
+  "nextCheckReason": "All games are final; waiting for the next week's data.",
   "lastError": null,
   "history": [
+    {
+      "time": "2026-12-08T04:34:03.034326Z",
+      "type": "check",
+      "message": "Checked ESPN states/results for 1 unresolved game(s); 1 newly final."
+    },
+    {
+      "time": "2026-12-08T04:34:03.034326Z",
+      "type": "final",
+      "message": "DAL-SEA: FINAL — SEA won."
+    },
     {
       "time": "2026-12-07T04:17:58.140982Z",
       "type": "check",
