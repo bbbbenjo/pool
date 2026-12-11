@@ -1,16 +1,96 @@
 const ACTION_STATUS = {
   "version": 1,
-  "status": "waiting",
+  "status": "ok",
   "season": 2026,
   "week": 14,
-  "lastUpdate": "2026-12-11T01:16:17.076Z",
-  "lastGameUpdate": "2026-12-11T01:16:17.076Z",
-  "lastApiCheck": null,
-  "lastApiSuccess": null,
-  "nextEligibleCheck": "2026-12-11T01:22:00Z",
-  "nextCheckReason": "First scheduled check after Vikings–Patriots kickoff.",
+  "lastUpdate": "2026-12-11T01:21:35.198640Z",
+  "lastGameUpdate": "2026-12-11T01:21:35.013647Z",
+  "lastApiCheck": "2026-12-11T01:21:35.013647Z",
+  "lastApiSuccess": "2026-12-11T01:21:35.198002Z",
+  "nextEligibleCheck": "2026-12-11T01:37:00Z",
+  "nextCheckReason": "Next eligible scheduled check; GitHub may run late.",
   "lastError": null,
   "history": [
+    {
+      "time": "2026-12-11T01:21:35.013647Z",
+      "type": "check",
+      "message": "Checked ESPN states/results for 15 unresolved game(s); 0 newly final."
+    },
+    {
+      "time": "2026-12-11T01:21:35.013647Z",
+      "type": "state",
+      "message": "PIT-JAX: API status pre-game."
+    },
+    {
+      "time": "2026-12-11T01:21:35.013647Z",
+      "type": "state",
+      "message": "BUF-GB: API status pre-game."
+    },
+    {
+      "time": "2026-12-11T01:21:35.013647Z",
+      "type": "state",
+      "message": "NYG-SEA: API status pre-game."
+    },
+    {
+      "time": "2026-12-11T01:21:35.013647Z",
+      "type": "state",
+      "message": "LAR-SF: API status pre-game."
+    },
+    {
+      "time": "2026-12-11T01:21:35.013647Z",
+      "type": "state",
+      "message": "LAC-LV: API status pre-game."
+    },
+    {
+      "time": "2026-12-11T01:21:35.013647Z",
+      "type": "state",
+      "message": "TB-BAL: API status pre-game."
+    },
+    {
+      "time": "2026-12-11T01:21:35.013647Z",
+      "type": "state",
+      "message": "NO-CAR: API status pre-game."
+    },
+    {
+      "time": "2026-12-11T01:21:35.013647Z",
+      "type": "state",
+      "message": "HOU-WAS: API status pre-game."
+    },
+    {
+      "time": "2026-12-11T01:21:35.013647Z",
+      "type": "state",
+      "message": "IND-PHI: API status pre-game."
+    },
+    {
+      "time": "2026-12-11T01:21:35.013647Z",
+      "type": "state",
+      "message": "DEN-NYJ: API status pre-game."
+    },
+    {
+      "time": "2026-12-11T01:21:35.013647Z",
+      "type": "state",
+      "message": "CHI-MIA: API status pre-game."
+    },
+    {
+      "time": "2026-12-11T01:21:35.013647Z",
+      "type": "state",
+      "message": "TEN-DET: API status pre-game."
+    },
+    {
+      "time": "2026-12-11T01:21:35.013647Z",
+      "type": "state",
+      "message": "ATL-CLE: API status pre-game."
+    },
+    {
+      "time": "2026-12-11T01:21:35.013647Z",
+      "type": "state",
+      "message": "KC-CIN: API status pre-game."
+    },
+    {
+      "time": "2026-12-11T01:21:35.013647Z",
+      "type": "state",
+      "message": "MIN-NE: API status underway."
+    },
     {
       "time": "2026-12-11T01:16:17.076Z",
       "type": "info",
