@@ -164,9 +164,9 @@ const GAMES_DATA = {
       "final": false,
       "winner": null,
       "apiStatus": "underway",
-      "apiStatusCheckedAt": "2026-12-13T21:32:03.682793Z",
-      "awayScore": 14,
-      "homeScore": 3
+      "apiStatusCheckedAt": "2026-12-13T23:11:29.254969Z",
+      "awayScore": 21,
+      "homeScore": 12
     },
     {
       "id": "LAR-SF",
@@ -179,9 +179,9 @@ const GAMES_DATA = {
       "final": false,
       "winner": null,
       "apiStatus": "underway",
-      "apiStatusCheckedAt": "2026-12-13T21:32:03.682793Z",
-      "awayScore": 0,
-      "homeScore": 0
+      "apiStatusCheckedAt": "2026-12-13T23:11:29.254969Z",
+      "awayScore": 6,
+      "homeScore": 24
     },
     {
       "id": "NYG-SEA",
@@ -194,9 +194,9 @@ const GAMES_DATA = {
       "final": false,
       "winner": null,
       "apiStatus": "underway",
-      "apiStatusCheckedAt": "2026-12-13T21:32:03.682793Z",
-      "awayScore": 0,
-      "homeScore": 0
+      "apiStatusCheckedAt": "2026-12-13T23:11:29.254969Z",
+      "awayScore": 10,
+      "homeScore": 17
     },
     {
       "id": "BUF-GB",
@@ -209,7 +209,7 @@ const GAMES_DATA = {
       "final": false,
       "winner": null,
       "apiStatus": "pre-game",
-      "apiStatusCheckedAt": "2026-12-13T21:32:03.682793Z"
+      "apiStatusCheckedAt": "2026-12-13T23:11:29.254969Z"
     },
     {
       "id": "PIT-JAX",
@@ -222,7 +222,7 @@ const GAMES_DATA = {
       "final": false,
       "winner": null,
       "apiStatus": "pre-game",
-      "apiStatusCheckedAt": "2026-12-13T21:32:03.682793Z"
+      "apiStatusCheckedAt": "2026-12-13T23:11:29.254969Z"
     }
   ],
   "colors": {
