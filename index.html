@@ -717,6 +717,52 @@ body.simple-mode .pick-conf::before{
 }
 </style>
 
+<style>
+  [hidden], body.paths-mode #desktopView, body.paths-mode #mobileView { display:none!important }
+  #pathsView { max-width:1150px; margin:16px auto; padding:0 12px 24px; color:var(--ink) }
+  #pathsView h2, #pathsView h3 { margin:0 0 8px; color:var(--navy) }
+  .paths-layout { display:grid; grid-template-columns:minmax(210px, 1fr) minmax(0, 2fr); gap:14px; align-items:start }
+  .paths-panel { background:var(--paper); border:1px solid var(--line-strong); border-radius:12px; padding:16px; box-shadow:var(--shadow) }
+  .paths-roster { display:grid; gap:6px }
+  .paths-player { display:flex; justify-content:space-between; align-items:center; gap:6px; width:100%; min-height:42px; padding:8px; text-align:left; font:inherit; color:inherit; border:1px solid var(--line); border-radius:8px; background:var(--soft); cursor:pointer }
+  .paths-player[aria-pressed="true"] { background:#e9f0fa; border-color:#6788ae; font-weight:700 }
+  .path-counts { color:#42556a; font-size:12px; font-weight:normal }
+  .path-chart { margin-top:14px; overflow-wrap:anywhere }
+
+  .path-chart h4 { margin:14px 0 8px; color:var(--navy) }
+  .path-games { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(145px,100%),1fr)); gap:8px; margin:0; padding:0; list-style:none }
+  .path-game { padding:9px; border:1px solid var(--line); border-radius:8px; background:var(--soft) }
+  .path-game span { display:block }
+  .path-game .path-match { margin-bottom:4px; font-size:12px; color:#42556a }
+  .path-game .path-need { font-weight:700 }
+  .path-game.is-required { background:#e1f3e9; border-color:#a3d0b8; color:#165638 }
+  .path-routes { display:grid; gap:6px; padding:0; margin:0; list-style:none }
+  .path-route { padding:7px 8px; border:1px solid var(--line); border-radius:6px; line-height:1.45 }
+  .path-result { display:inline-block; margin-right:6px; padding:2px 6px; border-radius:5px; font-size:12px; font-weight:700 }
+  .path-win { background:#e1f3e9; color:#165638 }
+  .path-tie { background:#fff1cb; color:#624a08 }
+  #pathsView button:focus-visible, #pathsView summary:focus-visible { outline:2px solid #2e6092; outline-offset:2px }
+  @media(min-width:821px){
+    #pathsView { max-width:1440px; margin-top:8px }
+    .paths-layout { grid-template-columns:minmax(315px, 2fr) minmax(0, 3fr); gap:12px }
+    .paths-panel { padding:12px }
+    .paths-roster { grid-template-columns:repeat(2,minmax(0,1fr)) }
+    .paths-player { min-height:34px; padding:5px 7px; font-size:13px }
+    .paths-player > span:first-child { min-width:0; overflow-wrap:anywhere }
+    .paths-player .path-counts { flex-shrink:0 }
+    .path-chart { margin-top:8px }
+    .path-chart h4 { margin-top:10px }
+    .path-games { grid-template-columns:repeat(auto-fit,minmax(112px,1fr)); gap:6px }
+    .path-game { padding:7px }
+    .path-routes { grid-template-columns:repeat(auto-fit,minmax(min(255px,100%),1fr)) }
+    .path-route { padding:5px 7px }
+  }
+  @media(max-width:820px), (orientation:landscape) and (pointer:coarse){
+    #pathsView .paths-layout { grid-template-columns:1fr }
+    #pathsView .paths-roster { grid-template-columns:repeat(auto-fit,minmax(min(145px,100%),1fr)); padding:3px }
+    #pathsView .paths-player { min-height:42px; padding:8px; font-size:inherit }
+  }
+</style>
 </head>
 <body>
 <header>
@@ -729,7 +775,7 @@ body.simple-mode .pick-conf::before{
     <div class="view-controls" role="group" aria-label="View mode">
       <button class="mode-btn active" id="pointsBtn" type="button">Points</button>
       <button class="mode-btn" id="winPctBtn" type="button">Win %</button>
-      <button class="mode-btn combo-mode-btn" id="comboBtn" type="button"><span>Combo</span><span class="beta-tag">Beta</span></button>
+      <button class="mode-btn" id="pathsBtn" type="button">Paths</button>
     </div>
     <button class="reset" id="resetBtn" type="button">Reset</button>
   </div>
@@ -758,12 +804,26 @@ body.simple-mode .pick-conf::before{
       <div class="mcol overall-col"><div class="mhead">Overall</div><div id="mobileOverall"></div></div>
     </div>
   </section>
+  <section id="pathsView" aria-labelledby="pathsTitle" hidden>
+    <h2 id="pathsTitle">Path to Victory</h2>
+    <div class="paths-layout">
+      <div class="paths-panel">
+        <h3 id="pathsRosterTitle">Players still in contention</h3>
+        <div class="paths-roster" id="pathsRoster" aria-labelledby="pathsRosterTitle"></div>
+      </div>
+      <div class="paths-panel" id="pathsDetail" aria-labelledby="pathsPlayerTitle">
+        <h3 id="pathsPlayerTitle"></h3>
+        <div class="path-counts" id="pathsTotals" aria-live="polite"></div>
+        <div class="path-chart" id="pathsChart"></div>
+      </div>
+    </div>
+  </section>
 </main>
 
 
 <script src="picks-data.js?v=week14-20261210"></script>
-<script src="games-data.js?v=week14-20261210"></script>
-<script src="action-status.js?v=week14-20261210"></script>
+<script src="games-data.js?v=week14-20261213220259322"></script>
+<script src="action-status.js?v=week14-20261213220259322"></script>
 <script>
 const DATA = {
   week: PICKS_DATA.week,
@@ -802,6 +862,183 @@ if(lastUpdateEl){
 document.getElementById("pageTitleDesktop").textContent = `${DATA.weekLabel} Football Pool Simulator`;
 document.getElementById("pageTitleMobile").textContent = `${DATA.weekLabel} Simulator`;
 document.getElementById("mobileWeekLabel").textContent = DATA.weekLabel;
+
+const victoryPaths={model:null, playerIndex:null};
+
+function buildVictoryModel(){
+  const games=DATA.games.filter(game=>!game.final).sort((a,b)=>
+    (a.kickoff || "").localeCompare(b.kickoff || ""));
+  const finals=Object.fromEntries(DATA.games.filter(game=>game.final)
+    .map(game=>[game.id,game.winner]));
+  const scores=DATA.players.map(player=>scorePlayer(player,finals));
+  const scenarioCount=2**games.length;
+  const entries=DATA.players.map((player,index)=>({
+    player,index,wins:0,ties:0,outcomes:new Uint8Array(scenarioCount)
+  }));
+  const points=games.map(game=>[game.away,game.home].map(team=>
+    DATA.players.map(player=>{
+      const pick=pickFor(player,game.id);
+      return pick?.team===team ? pick.confidence : 0;
+    })));
+
+  function visit(depth,scenario){
+    if(depth===games.length){
+      let best=-Infinity;
+      let leaderCount=0;
+      for(const score of scores){
+        if(score>best){best=score;leaderCount=1;}
+        else if(score===best) leaderCount++;
+      }
+      for(const entry of entries){
+        if(scores[entry.index]!==best) continue;
+        if(leaderCount===1){entry.wins++;entry.outcomes[scenario]=1;}
+        else{entry.ties++;entry.outcomes[scenario]=2;}
+      }
+      return;
+    }
+    points[depth].forEach((result,branch)=>{
+      result.forEach((value,index)=>{scores[index]+=value;});
+      visit(depth+1,scenario*2+branch);
+      result.forEach((value,index)=>{scores[index]-=value;});
+    });
+  }
+
+  visit(0,0);
+  return {games,scenarioCount,entries:entries.filter(entry=>entry.wins || entry.ties)
+    .sort((a,b)=>(b.wins+b.ties)-(a.wins+a.ties) || a.player.name.localeCompare(b.player.name))};
+}
+
+function buildVictoryTree(outcomes,games){
+  const nodes=[{id:0},{id:1},{id:2}];
+  const shared=new Map();
+
+  // Merge identical subtrees so irrelevant matchups disappear from a route.
+  function visit(depth,start,length){
+    if(length===1) return nodes[outcomes[start]];
+    const half=length/2;
+    const away=visit(depth+1,start,half);
+    const home=visit(depth+1,start+half,half);
+    if(away===home) return away;
+    const key=[depth,away.id,home.id].join(",");
+    if(!shared.has(key)){
+      const node={id:nodes.length,game:games[depth],branches:[away,home]};
+      nodes.push(node);
+      shared.set(key,node);
+    }
+    return shared.get(key);
+  }
+
+  return visit(0,0,outcomes.length);
+}
+
+function pathElement(tag,css,text){
+  const element=document.createElement(tag);
+  element.className=css;
+  if(text) element.textContent=text;
+  return element;
+}
+
+function pathResult(node){
+  return node.id===1
+    ? pathElement("span","path-result path-win","Outright win")
+    : pathElement("span","path-result path-tie","Tie for first");
+}
+
+
+const pathTeamNames={
+  ARI:"Cardinals",ATL:"Falcons",BAL:"Ravens",BUF:"Bills",CAR:"Panthers",CHI:"Bears",
+  CIN:"Bengals",CLE:"Browns",DAL:"Cowboys",DEN:"Broncos",DET:"Lions",GB:"Packers",
+  HOU:"Texans",IND:"Colts",JAX:"Jaguars",KC:"Chiefs",LAC:"Chargers",LAR:"Rams",
+  LV:"Raiders",MIA:"Dolphins",MIN:"Vikings",NE:"Patriots",NO:"Saints",NYG:"Giants",
+  NYJ:"Jets",PHI:"Eagles",PIT:"Steelers",SEA:"Seahawks",SF:"49ers",TB:"Buccaneers",
+  TEN:"Titans",WAS:"Commanders"
+};
+
+function collectVictoryRoutes(node,requirements=[],routes=[]){
+  if(node.id===0) return routes;
+  if(!node.game){
+    routes.push({result:node,requirements:[...requirements]});
+    return routes;
+  }
+  const {id,away,home}=node.game;
+  node.branches.forEach((child,index)=>{
+    requirements.push({id,team:index===0 ? away : home});
+    collectVictoryRoutes(child,requirements,routes);
+    requirements.pop();
+  });
+  return routes;
+}
+
+function drawVictoryOverview(entry,container){
+  const {games}=victoryPaths.model;
+  const routes=collectVictoryRoutes(buildVictoryTree(entry.outcomes,games));
+  if(!games.length){
+    container.append(pathResult(routes[0].result));
+    return;
+  }
+
+  const preferredResult=entry.wins ? 1 : 2;
+  const preferredRoutes=routes.filter(route=>route.result.id===preferredResult);
+  const overview=pathElement("ul","path-games");
+  container.append(pathElement("h4","",entry.wins ? "What they need to win outright" : "What they need to tie for first"),overview);
+  for(const game of games){
+    const conditions=preferredRoutes.map(route=>route.requirements.find(result=>result.id===game.id)?.team);
+    const required=conditions[0] && conditions.every(team=>team===conditions[0]);
+    const outcome=required ? (pathTeamNames[conditions[0]] || conditions[0])+" win"
+      : conditions.some(Boolean) ? "Depends on other games" : "Either result";
+    const card=pathElement("li","path-game"+(required ? " is-required" : ""));
+    card.append(pathElement("span","path-match",game.away+" at "+game.home),
+      pathElement("span","path-need",outcome));
+    overview.append(card);
+  }
+
+  if(routes.length===1) return;
+  const list=pathElement("ul","path-routes");
+  container.append(pathElement("h4","","Result combinations"),list);
+  routes.sort((a,b)=>a.result.id-b.result.id || a.requirements.length-b.requirements.length);
+  const fragment=document.createDocumentFragment();
+  for(const route of routes){
+    const row=pathElement("li","path-route");
+    const teams=route.requirements.map(({team})=>pathTeamNames[team] || team);
+    row.append(pathResult(route.result),document.createTextNode(teams.length
+      ? teams.join(" + ")+" win" : "Any results"));
+    fragment.append(row);
+  }
+  list.append(fragment);
+}
+function showVictoryPlayer(entry){
+  victoryPaths.playerIndex=entry.index;
+  for(const button of document.querySelectorAll(".paths-player")){
+    button.setAttribute("aria-pressed",String(Number(button.value)===entry.index));
+  }
+  document.getElementById("pathsPlayerTitle").textContent=entry.player.name;
+  document.getElementById("pathsTotals").textContent=
+    entry.wins.toLocaleString()+" outright / "+entry.ties.toLocaleString()+" tied for first";
+  const chart=document.getElementById("pathsChart");
+  chart.replaceChildren();
+  drawVictoryOverview(entry,chart);
+}
+
+function renderVictoryPaths(){
+  victoryPaths.model ??= buildVictoryModel();
+  const {entries}=victoryPaths.model;
+  document.getElementById("pathsRosterTitle").textContent="Players still in contention ("+entries.length+")";
+  const roster=document.getElementById("pathsRoster");
+  roster.replaceChildren();
+  for(const entry of entries){
+    const button=pathElement("button","paths-player");
+    button.type="button";
+    button.value=entry.index;
+    button.append(pathElement("span","",entry.player.name),pathElement("span","path-counts",
+      entry.wins && entry.ties ? "Win or tie" : entry.wins ? "Win" : "Tie"));
+    button.addEventListener("click",()=>showVictoryPlayer(entry));
+    roster.append(button);
+  }
+  const selected=entries.find(entry=>entry.index===victoryPaths.playerIndex) || entries[0];
+  document.getElementById("pathsDetail").hidden=!selected;
+  if(selected) showVictoryPlayer(selected);
+  else roster.textContent="No players are available.";
+}
 
 const state = {
   selectedPlayer: null,
@@ -1146,7 +1383,7 @@ function attachHandlers(){
   });
 }
 function setViewMode(mode){
-  if(mode!=="simple" && mode!=="winpct" && mode!=="advanced") return;
+  if(mode!=="simple" && mode!=="winpct" && mode!=="paths") return;
   if(mode==="advanced" && state.viewMode!=="advanced"){
     state.weeklySort="points";
   }
@@ -1196,13 +1433,19 @@ function render(){
 
   const pointsBtn=document.getElementById("pointsBtn");
   const winPctBtn=document.getElementById("winPctBtn");
-  const comboBtn=document.getElementById("comboBtn");
+  const pathsBtn=document.getElementById("pathsBtn");
   pointsBtn.classList.toggle("active", state.viewMode==="simple");
   winPctBtn.classList.toggle("active", state.viewMode==="winpct");
-  comboBtn.classList.toggle("active", state.viewMode==="advanced");
+  pathsBtn.classList.toggle("active", state.viewMode==="paths");
   pointsBtn.setAttribute("aria-pressed", state.viewMode==="simple" ? "true" : "false");
   winPctBtn.setAttribute("aria-pressed", state.viewMode==="winpct" ? "true" : "false");
-  comboBtn.setAttribute("aria-pressed", state.viewMode==="advanced" ? "true" : "false");
+  pathsBtn.setAttribute("aria-pressed", String(state.viewMode==="paths"));
+  document.body.classList.toggle("paths-mode",state.viewMode==="paths");
+  document.getElementById("pathsView").hidden=state.viewMode!=="paths";
+  if(state.viewMode==="paths"){
+    renderVictoryPaths();
+    return;
+  }
 
   if(state.viewMode==="simple"){
     document.querySelector(".instructions").textContent =
@@ -1392,9 +1635,10 @@ window.addEventListener("orientationchange",()=>{
 
 document.getElementById("pointsBtn").addEventListener("click",()=>setViewMode("simple"));
 document.getElementById("winPctBtn").addEventListener("click",()=>setViewMode("winpct"));
-document.getElementById("comboBtn").addEventListener("click",()=>setViewMode("advanced"));
+document.getElementById("pathsBtn").addEventListener("click",()=>setViewMode("paths"));
 
 document.getElementById("resetBtn").addEventListener("click",()=>{
+  victoryPaths.playerIndex=null;
   state.advancedAssumed.clear();
   state.winPctAssumed.clear();
   state.weeklySort="points";
