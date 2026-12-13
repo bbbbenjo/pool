@@ -724,8 +724,11 @@ body.simple-mode .pick-conf::before{
   .paths-layout { display:grid; grid-template-columns:minmax(210px, 1fr) minmax(0, 2fr); gap:14px; align-items:start }
   .paths-panel { background:var(--paper); border:1px solid var(--line-strong); border-radius:12px; padding:16px; box-shadow:var(--shadow) }
   .paths-roster { display:grid; gap:6px }
-  .paths-player { display:flex; justify-content:space-between; align-items:center; gap:6px; width:100%; min-height:42px; padding:8px; text-align:left; font:inherit; color:inherit; border:1px solid var(--line); border-radius:8px; background:var(--soft); cursor:pointer }
+  .paths-player { display:grid; grid-template-rows:1fr auto; align-items:start; justify-items:start; gap:3px; width:100%; min-height:48px; padding:8px; text-align:left; font:inherit; color:inherit; border:1px solid var(--line); border-radius:8px; background:var(--soft); cursor:pointer }
+  .paths-player > span:first-child { min-width:0; overflow-wrap:anywhere; line-height:1.2 }
+  .paths-player .path-counts { white-space:nowrap; line-height:1.15 }
   .paths-player[aria-pressed="true"] { background:#e9f0fa; border-color:#6788ae; font-weight:700 }
+  .paths-player-name { color:#205d98; font-weight:800 }
   .path-counts { color:#42556a; font-size:12px; font-weight:normal }
   .path-chart { margin-top:14px; overflow-wrap:anywhere }
 
@@ -747,9 +750,7 @@ body.simple-mode .pick-conf::before{
     .paths-layout { grid-template-columns:minmax(315px, 2fr) minmax(0, 3fr); gap:12px }
     .paths-panel { padding:12px }
     .paths-roster { grid-template-columns:repeat(2,minmax(0,1fr)) }
-    .paths-player { min-height:34px; padding:5px 7px; font-size:13px }
-    .paths-player > span:first-child { min-width:0; overflow-wrap:anywhere }
-    .paths-player .path-counts { flex-shrink:0 }
+    .paths-player { min-height:43px; padding:5px 7px; font-size:13px }
     .path-chart { margin-top:8px }
     .path-chart h4 { margin-top:10px }
     .path-games { grid-template-columns:repeat(auto-fit,minmax(112px,1fr)); gap:6px }
@@ -805,15 +806,14 @@ body.simple-mode .pick-conf::before{
     </div>
   </section>
   <section id="pathsView" aria-labelledby="pathsTitle" hidden>
-    <h2 id="pathsTitle">Path to Victory</h2>
+    <h2 id="pathsTitle">Paths to Victory</h2>
     <div class="paths-layout">
       <div class="paths-panel">
-        <h3 id="pathsRosterTitle">Players still in contention</h3>
+        <h3 id="pathsRosterTitle">Still In Contention</h3>
         <div class="paths-roster" id="pathsRoster" aria-labelledby="pathsRosterTitle"></div>
       </div>
       <div class="paths-panel" id="pathsDetail" aria-labelledby="pathsPlayerTitle">
         <h3 id="pathsPlayerTitle"></h3>
-        <div class="path-counts" id="pathsTotals" aria-live="polite"></div>
         <div class="path-chart" id="pathsChart"></div>
       </div>
     </div>
@@ -980,7 +980,7 @@ function drawVictoryOverview(entry,container){
   const preferredResult=entry.wins ? 1 : 2;
   const preferredRoutes=routes.filter(route=>route.result.id===preferredResult);
   const overview=pathElement("ul","path-games");
-  container.append(pathElement("h4","",entry.wins ? "What they need to win outright" : "What they need to tie for first"),overview);
+  container.append(overview);
   for(const game of games){
     const conditions=preferredRoutes.map(route=>route.requirements.find(result=>result.id===game.id)?.team);
     const required=conditions[0] && conditions.every(team=>team===conditions[0]);
@@ -1011,9 +1011,9 @@ function showVictoryPlayer(entry){
   for(const button of document.querySelectorAll(".paths-player")){
     button.setAttribute("aria-pressed",String(Number(button.value)===entry.index));
   }
-  document.getElementById("pathsPlayerTitle").textContent=entry.player.name;
-  document.getElementById("pathsTotals").textContent=
-    entry.wins.toLocaleString()+" outright / "+entry.ties.toLocaleString()+" tied for first";
+  const heading=document.getElementById("pathsPlayerTitle");
+  const goal=entry.wins ? " needs to win outright" : " needs to tie for first";
+  heading.replaceChildren("What ",pathElement("strong","paths-player-name",entry.player.name),goal);
   const chart=document.getElementById("pathsChart");
   chart.replaceChildren();
   drawVictoryOverview(entry,chart);
@@ -1022,7 +1022,6 @@ function showVictoryPlayer(entry){
 function renderVictoryPaths(){
   victoryPaths.model ??= buildVictoryModel();
   const {entries}=victoryPaths.model;
-  document.getElementById("pathsRosterTitle").textContent="Players still in contention ("+entries.length+")";
   const roster=document.getElementById("pathsRoster");
   roster.replaceChildren();
   for(const entry of entries){
@@ -1030,7 +1029,7 @@ function renderVictoryPaths(){
     button.type="button";
     button.value=entry.index;
     button.append(pathElement("span","",entry.player.name),pathElement("span","path-counts",
-      entry.wins && entry.ties ? "Win or tie" : entry.wins ? "Win" : "Tie"));
+      entry.wins && entry.ties ? "Can win or tie" : entry.wins ? "Can win" : "Can only tie"));
     button.addEventListener("click",()=>showVictoryPlayer(entry));
     roster.append(button);
   }
