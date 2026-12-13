@@ -3,14 +3,69 @@ const ACTION_STATUS = {
   "status": "ok",
   "season": 2026,
   "week": 14,
-  "lastUpdate": "2026-12-11T10:04:35.098736Z",
-  "lastGameUpdate": "2026-12-11T10:04:34.874876Z",
-  "lastApiCheck": "2026-12-11T10:04:34.874876Z",
-  "lastApiSuccess": "2026-12-11T10:04:35.097830Z",
-  "nextEligibleCheck": "2026-12-13T18:07:00Z",
+  "lastUpdate": "2026-12-13T21:25:06.219022Z",
+  "lastGameUpdate": "2026-12-13T21:25:05.739049Z",
+  "lastApiCheck": "2026-12-13T21:25:05.739049Z",
+  "lastApiSuccess": "2026-12-13T21:25:06.218153Z",
+  "nextEligibleCheck": "2026-12-13T21:52:00Z",
   "nextCheckReason": "Next eligible scheduled check; GitHub may run late.",
   "lastError": null,
   "history": [
+    {
+      "time": "2026-12-13T21:25:05.739049Z",
+      "type": "check",
+      "message": "Checked ESPN states/results for 14 unresolved game(s); 9 newly final."
+    },
+    {
+      "time": "2026-12-13T21:25:05.739049Z",
+      "type": "state",
+      "message": "LAC-LV: API status underway."
+    },
+    {
+      "time": "2026-12-13T21:25:05.739049Z",
+      "type": "final",
+      "message": "TB-BAL: FINAL — TB won."
+    },
+    {
+      "time": "2026-12-13T21:25:05.739049Z",
+      "type": "final",
+      "message": "NO-CAR: FINAL — CAR won."
+    },
+    {
+      "time": "2026-12-13T21:25:05.739049Z",
+      "type": "final",
+      "message": "HOU-WAS: FINAL — WAS won."
+    },
+    {
+      "time": "2026-12-13T21:25:05.739049Z",
+      "type": "final",
+      "message": "IND-PHI: FINAL — IND won."
+    },
+    {
+      "time": "2026-12-13T21:25:05.739049Z",
+      "type": "final",
+      "message": "DEN-NYJ: FINAL — DEN won."
+    },
+    {
+      "time": "2026-12-13T21:25:05.739049Z",
+      "type": "final",
+      "message": "CHI-MIA: FINAL — CHI won."
+    },
+    {
+      "time": "2026-12-13T21:25:05.739049Z",
+      "type": "final",
+      "message": "TEN-DET: FINAL — DET won."
+    },
+    {
+      "time": "2026-12-13T21:25:05.739049Z",
+      "type": "final",
+      "message": "ATL-CLE: FINAL — CLE won."
+    },
+    {
+      "time": "2026-12-13T21:25:05.739049Z",
+      "type": "final",
+      "message": "KC-CIN: FINAL — CIN won."
+    },
     {
       "time": "2026-12-11T10:04:34.874876Z",
       "type": "check",
