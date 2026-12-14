@@ -720,14 +720,37 @@ body.simple-mode .pick-conf::before{
 <style>
   [hidden], body.paths-mode #desktopView, body.paths-mode #mobileView { display:none!important }
   #pathsView { max-width:1150px; margin:16px auto; padding:0 12px 24px; color:var(--ink) }
-  #pathsView h2, #pathsView h3 { margin:0 0 8px; color:var(--navy) }
+  #pathsTitle, #pathsView h3 { font-size:1.17em }
+  #pathsView h3 { margin:0 0 8px; color:var(--navy) }
+  #pathsTitle { margin:0 0 10px; padding:9px 14px; color:#fff; background:var(--navy); border-radius:10px; font-weight:850; letter-spacing:.02em; box-shadow:var(--shadow) }
+  .paths-celebration { position:relative; isolation:isolate; overflow:hidden; display:grid; grid-template-columns:minmax(0,1fr); align-content:center; text-align:center; width:min(100%,360px); min-height:470px; margin:12px auto; padding:30px 20px; border:1px solid #557694; border-radius:20px; color:white; background:radial-gradient(ellipse at 50% 85%,#174e65,transparent 70%),linear-gradient(160deg,#183a60,#091a31 65%); box-shadow:0 14px 32px #0c20383b }
+  #pathsView .paths-celebration-title { position:relative; z-index:1; margin:0; color:white; font-size:clamp(25px,6vw,35px); line-height:1.13; overflow-wrap:anywhere; text-shadow:0 2px 12px #091a31 }
+  .paths-celebration-kicker { display:block; margin-bottom:13px; color:#ffda79; font-size:.66em; letter-spacing:.06em }
+  .paths-celebration-message { display:block }
+  .paths-celebration-line { display:inline-block; white-space:nowrap }
+  .paths-firework { position:absolute; width:1px; height:1px; pointer-events:none; color:#ffda79; left:var(--x); top:var(--y) }
+  .paths-firework:nth-child(2) { color:#7eeace }
+  .paths-firework:nth-child(3) { color:#fca7db }
+  .paths-firework:nth-child(4) { color:#a8d1ff }
+  .paths-spark { position:absolute; width:3px; height:3px; border-radius:50%; background:currentColor; box-shadow:0 0 6px currentColor; transform:rotate(var(--angle)) translateX(var(--distance)); opacity:.85; animation:paths-burst 1s ease-out both; animation-delay:var(--delay) }
+  @keyframes paths-burst {
+    from { opacity:0; transform:rotate(var(--angle)) translateX(0) }
+    35% { opacity:1 }
+    to { opacity:.85; transform:rotate(var(--angle)) translateX(var(--distance)) }
+  }
+  @media(prefers-reduced-motion:reduce){ .paths-spark { animation:none } }
   .paths-layout { display:grid; grid-template-columns:minmax(210px, 1fr) minmax(0, 2fr); gap:14px; align-items:start }
   .paths-panel { background:var(--paper); border:1px solid var(--line-strong); border-radius:12px; padding:16px; box-shadow:var(--shadow) }
   .paths-roster { display:grid; gap:6px }
-  .paths-player { display:grid; grid-template-rows:1fr auto; align-items:start; justify-items:start; gap:3px; width:100%; min-height:48px; padding:8px; text-align:left; font:inherit; color:inherit; border:1px solid var(--line); border-radius:8px; background:var(--soft); cursor:pointer }
-  .paths-player > span:first-child { min-width:0; overflow-wrap:anywhere; line-height:1.2 }
-  .paths-player .path-counts { white-space:nowrap; line-height:1.15 }
+  .paths-player { display:grid; grid-template-columns:minmax(0,1fr); grid-template-rows:1fr auto; align-items:start; gap:3px 5px; width:100%; min-height:48px; padding:8px; text-align:left; font:inherit; color:inherit; border:1px solid var(--line); border-radius:8px; background:var(--soft); cursor:pointer }
+  .paths-player > span:first-child { grid-column:1/-1; min-width:0; overflow-wrap:anywhere; line-height:1.2 }
+  .paths-player .path-counts { line-height:1.3 }
   .paths-player[aria-pressed="true"] { background:#e9f0fa; border-color:#6788ae; font-weight:700 }
+  .paths-detail-header { display:flex; justify-content:space-between; align-items:baseline; gap:8px }
+  .paths-detail-header h3 { min-width:0; overflow-wrap:anywhere }
+  .paths-chance { color:#16603b; font-weight:800; white-space:nowrap; font-variant-numeric:tabular-nums }
+  .paths-player .paths-chance { color:#16803d }
+  .paths-detail-header .paths-chance { font-size:18px }
   .paths-player-name { color:#205d98; font-weight:800 }
   .path-counts { color:#42556a; font-size:12px; font-weight:normal }
   .path-chart { margin-top:14px; overflow-wrap:anywhere }
@@ -736,9 +759,23 @@ body.simple-mode .pick-conf::before{
   .path-games { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(145px,100%),1fr)); gap:8px; margin:0; padding:0; list-style:none }
   .path-game { padding:9px; border:1px solid var(--line); border-radius:8px; background:var(--soft) }
   .path-game span { display:block }
-  .path-game .path-match { margin-bottom:4px; font-size:12px; color:#42556a }
+  .path-game .path-game-header { margin-bottom:5px; color:#42556a }
+  .path-game .path-match { font-size:14px; font-weight:700 }
+  .path-game .path-start { margin-top:2px; font-size:11px; font-weight:700 }
   .path-game .path-need { font-weight:700 }
   .path-game.is-required { background:#e1f3e9; border-color:#a3d0b8; color:#165638 }
+.watch-games { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(185px,100%),1fr)); gap:8px; margin:10px 0 0; padding:0; list-style:none }
+  .watch-help { margin:0 0 10px; color:#42556a; font-size:14px; line-height:1.4 }
+  .watch-game-top { display:flex; justify-content:space-between; align-items:flex-start; gap:6px; min-height:44px }
+  .watch-must-win { flex:0 0 auto; max-width:55%; text-align:center; color:var(--navy); font-size:13px; font-weight:850; line-height:1.15 }
+  .watch-swing { flex-shrink:0; font-size:11px; font-weight:700; color:var(--navy) }
+  .watch-game .path-match { font-weight:400 }
+  .watch-team.is-desired { display:inline-block; padding:0 4px; border:2.5px solid currentColor; border-radius:999px; color:inherit; font-weight:800 }
+  .watch-result.is-desired { color:#16803d }
+  .watch-result.is-undesired { color:#a32727 }
+  .watch-game .path-counts { margin-top:4px; line-height:1.45 }
+  .watch-game.is-elimination { background:#fff1cb; border-color:#dec174 }
+
   .path-routes { display:grid; gap:6px; padding:0; margin:0; list-style:none }
   .path-route { padding:7px 8px; border:1px solid var(--line); border-radius:6px; line-height:1.45 }
   .path-result { display:inline-block; margin-right:6px; padding:2px 6px; border-radius:5px; font-size:12px; font-weight:700 }
@@ -760,7 +797,8 @@ body.simple-mode .pick-conf::before{
   }
   @media(max-width:820px), (orientation:landscape) and (pointer:coarse){
     #pathsView .paths-layout { grid-template-columns:1fr }
-    #pathsView .paths-roster { grid-template-columns:repeat(auto-fit,minmax(min(145px,100%),1fr)); padding:3px }
+    #pathsView .paths-roster { grid-template-columns:repeat(auto-fit,minmax(min(165px,100%),1fr)); padding:3px }
+    #pathsView .paths-player .path-counts { white-space:nowrap }
     #pathsView .paths-player { min-height:42px; padding:8px; font-size:inherit }
   }
 </style>
@@ -807,13 +845,17 @@ body.simple-mode .pick-conf::before{
   </section>
   <section id="pathsView" aria-labelledby="pathsTitle" hidden>
     <h2 id="pathsTitle">Paths to Victory</h2>
-    <div class="paths-layout">
+    <div class="paths-celebration" id="pathsCelebration" hidden></div>
+    <div class="paths-layout" id="pathsLayout">
       <div class="paths-panel">
         <h3 id="pathsRosterTitle">Still In Contention</h3>
         <div class="paths-roster" id="pathsRoster" aria-labelledby="pathsRosterTitle"></div>
       </div>
       <div class="paths-panel" id="pathsDetail" aria-labelledby="pathsPlayerTitle">
-        <h3 id="pathsPlayerTitle"></h3>
+        <div class="paths-detail-header">
+          <h3 id="pathsPlayerTitle"></h3>
+          <span class="paths-chance" id="pathsPlayerChance"></span>
+        </div>
         <div class="path-chart" id="pathsChart"></div>
       </div>
     </div>
@@ -863,7 +905,7 @@ document.getElementById("pageTitleDesktop").textContent = `${DATA.weekLabel} Foo
 document.getElementById("pageTitleMobile").textContent = `${DATA.weekLabel} Simulator`;
 document.getElementById("mobileWeekLabel").textContent = DATA.weekLabel;
 
-const victoryPaths={model:null, playerIndex:null};
+const victoryPaths={model:null, playerIndex:null, celebrationObserver:null};
 
 function buildVictoryModel(){
   const games=DATA.games.filter(game=>!game.final).sort((a,b)=>
@@ -873,7 +915,7 @@ function buildVictoryModel(){
   const scores=DATA.players.map(player=>scorePlayer(player,finals));
   const scenarioCount=2**games.length;
   const entries=DATA.players.map((player,index)=>({
-    player,index,wins:0,ties:0,outcomes:new Uint8Array(scenarioCount)
+    player,index,wins:0,ties:0,chance:0,outcomes:new Uint8Array(scenarioCount)
   }));
   const points=games.map(game=>[game.away,game.home].map(team=>
     DATA.players.map(player=>{
@@ -881,7 +923,9 @@ function buildVictoryModel(){
       return pick?.team===team ? pick.confidence : 0;
     })));
 
-  function visit(depth,scenario){
+  const weights=games.map(({pAway})=>[pAway,1-pAway]);
+
+  function visit(depth,scenario,probability){
     if(depth===games.length){
       let best=-Infinity;
       let leaderCount=0;
@@ -891,6 +935,7 @@ function buildVictoryModel(){
       }
       for(const entry of entries){
         if(scores[entry.index]!==best) continue;
+        entry.chance+=probability;
         if(leaderCount===1){entry.wins++;entry.outcomes[scenario]=1;}
         else{entry.ties++;entry.outcomes[scenario]=2;}
       }
@@ -898,12 +943,12 @@ function buildVictoryModel(){
     }
     points[depth].forEach((result,branch)=>{
       result.forEach((value,index)=>{scores[index]+=value;});
-      visit(depth+1,scenario*2+branch);
+      visit(depth+1,scenario*2+branch,probability*weights[depth][branch]);
       result.forEach((value,index)=>{scores[index]-=value;});
     });
   }
 
-  visit(0,0);
+  visit(0,0,1);
   return {games,scenarioCount,entries:entries.filter(entry=>entry.wins || entry.ties)
     .sort((a,b)=>(b.wins+b.ties)-(a.wins+a.ties) || a.player.name.localeCompare(b.player.name))};
 }
@@ -969,6 +1014,20 @@ function collectVictoryRoutes(node,requirements=[],routes=[]){
   return routes;
 }
 
+function pathGameHeader(game,preferredTeam){
+  const header=pathElement("div","path-game-header");
+  const live=game.apiStatus==="underway";
+  const matchup=pathElement("span","path-match");
+  for(const [index,team] of [game.away,game.home].entries()){
+    if(index===1) matchup.append(" at ");
+    matchup.append(team===preferredTeam ? pathElement("strong","watch-team is-desired",team) : team);
+  }
+  header.append(matchup,
+    pathElement("span","path-start"+(live ? " is-live" : ""),
+      live ? "UNDERWAY" : game.time || "Start time TBD"));
+  return header;
+}
+
 function drawVictoryOverview(entry,container){
   const {games}=victoryPaths.model;
   const routes=collectVictoryRoutes(buildVictoryTree(entry.outcomes,games));
@@ -987,7 +1046,7 @@ function drawVictoryOverview(entry,container){
     const outcome=required ? (pathTeamNames[conditions[0]] || conditions[0])+" win"
       : conditions.some(Boolean) ? "Depends on other games" : "Either result";
     const card=pathElement("li","path-game"+(required ? " is-required" : ""));
-    card.append(pathElement("span","path-match",game.away+" at "+game.home),
+    card.append(pathGameHeader(game),
       pathElement("span","path-need",outcome));
     overview.append(card);
   }
@@ -1006,30 +1065,194 @@ function drawVictoryOverview(entry,container){
   }
   list.append(fragment);
 }
+const victoryPathGameLimit=6;
+const watchlistCardLimit=3;
+
+function buildGameWatchlist(outcomes,games){
+  const weights=games.map(({pAway})=>[pAway,1-pAway]);
+  const branchResults=games.map(()=>[0,1].map(()=>({viable:false,chance:0})));
+
+  for(let scenario=0;scenario<outcomes.length;scenario++){
+    if(!outcomes[scenario]) continue;
+    const branches=games.map((_,index)=>(scenario>>(games.length-1-index))&1);
+    let nonzeroWeight=1;
+    let zeroCount=0;
+    for(let index=0;index<games.length;index++){
+      const weight=weights[index][branches[index]];
+      if(weight===0) zeroCount++;
+      else nonzeroWeight*=weight;
+    }
+    for(let index=0;index<games.length;index++){
+      const branch=branches[index];
+      const weight=weights[index][branch];
+      const result=branchResults[index][branch];
+      result.viable=true;
+      // Condition on this result by weighting only outcomes of the other games.
+      if(zeroCount===0) result.chance+=nonzeroWeight/weight;
+      else if(zeroCount===1 && weight===0) result.chance+=nonzeroWeight;
+    }
+  }
+
+  const ranked=games.map((game,index)=>{
+    const [away,home]=branchResults[index];
+    return {game,away,home,elimination:away.viable!==home.viable,swing:Math.abs(away.chance-home.chance)};
+  }).sort((a,b)=>Number(b.elimination)-Number(a.elimination) || b.swing-a.swing);
+  const eliminations=ranked.filter(result=>result.elimination);
+  const remainingSlots=Math.max(0,watchlistCardLimit-eliminations.length);
+  const swings=ranked.filter(result=>!result.elimination && result.swing>1e-12).slice(0,remainingSlots);
+  return [...eliminations,...swings];
+}
+
+function watchPercent(value){
+  return value>0 && value<0.001 ? "<0.1%" : pct(Math.min(1,value));
+}
+
+function isPreferredWatchResult(result,other){
+  return result.viable && (!other.viable || result.chance>other.chance+1e-12);
+}
+
+function drawGameWatchlist(entry,container){
+  entry.watchlist ??= buildGameWatchlist(entry.outcomes,victoryPaths.model.games);
+  const helper=pathElement("p","watch-help",
+    "We’ll show Paths to Victory when there are six or fewer games remaining in the week. For now, here are the games that will have the biggest effect on ");
+  helper.append(pathElement("strong","paths-player-name",entry.player.name),
+    "’s chance of winning.");
+  container.append(helper);
+  if(!entry.watchlist.length){
+    container.append(pathElement("p","","No single remaining game has a measurable impact on their chance of finishing first."));
+    return;
+  }
+
+  const cards=pathElement("ul","watch-games");
+  for(const {game,away,home,elimination,swing} of entry.watchlist){
+    const awayName=pathTeamNames[game.away] || game.away;
+    const homeName=pathTeamNames[game.home] || game.home;
+    const card=pathElement("li","path-game watch-game"+(elimination ? " is-elimination" : ""));
+    const top=pathElement("div","watch-game-top");
+    const preferredTeam=isPreferredWatchResult(away,home) ? game.away
+      : isPreferredWatchResult(home,away) ? game.home : null;
+    top.append(pathGameHeader(game,preferredTeam));
+    if(elimination){
+      const badge=pathElement("div","watch-must-win");
+      badge.append(pathElement("span","",away.viable ? awayName : homeName),
+        pathElement("span","","must win"));
+      top.append(badge);
+    }else{
+      const swingLabel=pathElement("span","watch-swing",watchPercent(swing)+" swing");
+      swingLabel.title="Difference between the two outcomes in percentage points";
+      top.append(swingLabel);
+    }
+    card.append(top);
+    for(const [team,result,other] of [[awayName,away,home],[homeName,home,away]]){
+      const line=pathElement("span","path-counts");
+      const desired=isPreferredWatchResult(result,other);
+      const preference=desired ? " is-desired"
+        : isPreferredWatchResult(other,result) ? " is-undesired" : "";
+      const label=team+" win:";
+      line.append(desired ? pathElement("strong","",label) : label," ",
+        pathElement("strong","watch-result"+preference,
+        result.viable ? watchPercent(result.chance) : "Eliminated"));
+      card.append(line);
+    }
+    cards.append(card);
+  }
+  container.append(cards);
+}
+
+
+function showPathChance(element,chance){
+  const percent=watchPercent(chance);
+  element.textContent=percent;
+  element.title="Chance to win or tie for first";
+  element.setAttribute("aria-label",percent+" chance to win or tie for first");
+}
+
 function showVictoryPlayer(entry){
   victoryPaths.playerIndex=entry.index;
   for(const button of document.querySelectorAll(".paths-player")){
     button.setAttribute("aria-pressed",String(Number(button.value)===entry.index));
   }
   const heading=document.getElementById("pathsPlayerTitle");
-  const goal=entry.wins ? " needs to win outright" : " needs to tie for first";
-  heading.replaceChildren("What ",pathElement("strong","paths-player-name",entry.player.name),goal);
+  const chance=document.getElementById("pathsPlayerChance");
+  const watchMode=victoryPaths.model.games.length>victoryPathGameLimit;
+  chance.hidden=watchMode;
+  if(!watchMode) showPathChance(chance,entry.chance);
+  const playerName=pathElement("strong","paths-player-name",entry.player.name);
   const chart=document.getElementById("pathsChart");
   chart.replaceChildren();
-  drawVictoryOverview(entry,chart);
+  if(watchMode){
+    heading.replaceChildren("Most important games for ",playerName);
+    drawGameWatchlist(entry,chart);
+  }else{
+    const goal=entry.wins ? " needs to win outright" : " needs to tie for first";
+    heading.replaceChildren("What ",playerName,goal);
+    drawVictoryOverview(entry,chart);
+  }
+}
+
+function showPathsCelebration(entry){
+  const celebration=document.getElementById("pathsCelebration");
+  const heading=pathElement("h3","paths-celebration-title");
+  const message=pathElement("span","paths-celebration-message");
+  const winner=pathElement("span","paths-celebration-line",entry.player.name);
+  const result=pathElement("span","paths-celebration-line","has won the week!");
+  message.append(winner,document.createElement("br"),result);
+  heading.append(pathElement("span","paths-celebration-kicker","It’s over…"),message);
+  celebration.replaceChildren(heading);
+
+  function fitMessage(){
+    message.style.removeProperty("font-size");
+    const available=heading.clientWidth;
+    const required=Math.max(winner.getBoundingClientRect().width,result.getBoundingClientRect().width);
+    if(available>0 && required>available){
+      message.style.fontSize=(99*available/required)+"%";
+    }
+  }
+  fitMessage();
+  victoryPaths.celebrationObserver?.disconnect();
+  victoryPaths.celebrationObserver=new ResizeObserver(fitMessage);
+  victoryPaths.celebrationObserver.observe(heading,{box:"border-box"});
+  const positions=[[24,21,44],[75,29,58],[20,76,51],[77,81,42]];
+  positions.forEach(([x,y,radius],index)=>{
+    const burst=pathElement("div","paths-firework");
+    burst.setAttribute("aria-hidden","true");
+    burst.style.setProperty("--x",x+"%");
+    burst.style.setProperty("--y",y+"%");
+    for(let ray=0;ray<12;ray++){
+      for(const scale of [0.55,0.8,1]){
+        const spark=pathElement("i","paths-spark");
+        spark.style.setProperty("--angle",(ray*30+index*8)+"deg");
+        spark.style.setProperty("--distance",(radius*scale)+"px");
+        spark.style.setProperty("--delay",(index*0.14+scale*0.12)+"s");
+        burst.append(spark);
+      }
+    }
+    celebration.append(burst);
+  });
 }
 
 function renderVictoryPaths(){
   victoryPaths.model ??= buildVictoryModel();
-  const {entries}=victoryPaths.model;
+  const {entries,scenarioCount}=victoryPaths.model;
+  const champion=entries.find(entry=>entry.wins===scenarioCount);
+  document.getElementById("pathsLayout").hidden=Boolean(champion);
+  document.getElementById("pathsCelebration").hidden=!champion;
+  if(champion){
+    showPathsCelebration(champion);
+    return;
+  }
   const roster=document.getElementById("pathsRoster");
   roster.replaceChildren();
   for(const entry of entries){
     const button=pathElement("button","paths-player");
     button.type="button";
     button.value=entry.index;
-    button.append(pathElement("span","",entry.player.name),pathElement("span","path-counts",
-      entry.wins && entry.ties ? "Can win or tie" : entry.wins ? "Can win" : "Can only tie"));
+    const summary=pathElement("span","path-counts");
+    const outcome=entry.wins && entry.ties ? "win or tie"
+      : entry.wins ? "win" : "tie";
+    summary.append(pathElement("strong","paths-chance",watchPercent(entry.chance)),
+      " chance of "+outcome);
+    button.append(pathElement("span","",entry.player.name),summary);
     button.addEventListener("click",()=>showVictoryPlayer(entry));
     roster.append(button);
   }
@@ -1398,6 +1621,8 @@ function setViewMode(mode){
     state.assumed=state.advancedAssumed;
   }
   render();
+  window.scrollTo({top:0,left:window.scrollX,behavior:"instant"});
+  document.querySelectorAll(".mobile-grid > .mcol").forEach(column=>{column.scrollTop=0;});
 }
 function updateInteractionWording(){
   const instructions=document.querySelector(".instructions");
