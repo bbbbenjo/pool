@@ -206,10 +206,12 @@ const GAMES_DATA = {
       "kickoff": "2026-12-14T01:20Z",
       "favorite": "BUF",
       "pAway": 0.570711,
-      "final": false,
-      "winner": null,
-      "apiStatus": "pre-game",
-      "apiStatusCheckedAt": "2026-12-14T00:34:16.837402Z"
+      "final": true,
+      "winner": "BUF",
+      "apiStatus": "final",
+      "apiStatusCheckedAt": "2026-12-14T10:35:53.145681Z",
+      "awayScore": 40,
+      "homeScore": 37
     },
     {
       "id": "PIT-JAX",
@@ -222,7 +224,7 @@ const GAMES_DATA = {
       "final": false,
       "winner": null,
       "apiStatus": "pre-game",
-      "apiStatusCheckedAt": "2026-12-14T00:34:16.837402Z"
+      "apiStatusCheckedAt": "2026-12-14T10:35:53.145681Z"
     }
   ],
   "colors": {
