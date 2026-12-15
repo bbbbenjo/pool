@@ -221,10 +221,12 @@ const GAMES_DATA = {
       "kickoff": "2026-12-15T01:15Z",
       "favorite": "JAX",
       "pAway": 0.295567,
-      "final": false,
-      "winner": null,
-      "apiStatus": "pre-game",
-      "apiStatusCheckedAt": "2026-12-14T10:35:53.145681Z"
+      "final": true,
+      "winner": "JAX",
+      "apiStatus": "final",
+      "apiStatusCheckedAt": "2026-12-15T08:00:01.756362Z",
+      "awayScore": 9,
+      "homeScore": 27
     }
   ],
   "colors": {

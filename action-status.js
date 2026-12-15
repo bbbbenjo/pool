@@ -1,16 +1,26 @@
 const ACTION_STATUS = {
   "version": 1,
-  "status": "ok",
+  "status": "complete",
   "season": 2026,
   "week": 14,
-  "lastUpdate": "2026-12-14T10:35:53.386227Z",
-  "lastGameUpdate": "2026-12-14T10:35:53.145681Z",
-  "lastApiCheck": "2026-12-14T10:35:53.145681Z",
-  "lastApiSuccess": "2026-12-14T10:35:53.385573Z",
-  "nextEligibleCheck": "2026-12-15T01:22:00Z",
-  "nextCheckReason": "Next eligible scheduled check; GitHub may run late.",
+  "lastUpdate": "2026-12-15T08:00:02.352571Z",
+  "lastGameUpdate": "2026-12-15T08:00:01.756362Z",
+  "lastApiCheck": "2026-12-15T08:00:01.756362Z",
+  "lastApiSuccess": "2026-12-15T08:00:02.351957Z",
+  "nextEligibleCheck": null,
+  "nextCheckReason": "All games are final; waiting for the next week's data.",
   "lastError": null,
   "history": [
+    {
+      "time": "2026-12-15T08:00:01.756362Z",
+      "type": "check",
+      "message": "Checked ESPN states/results for 1 unresolved game(s); 1 newly final."
+    },
+    {
+      "time": "2026-12-15T08:00:01.756362Z",
+      "type": "final",
+      "message": "PIT-JAX: FINAL — JAX won."
+    },
     {
       "time": "2026-12-14T10:35:53.145681Z",
       "type": "check",
