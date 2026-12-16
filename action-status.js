@@ -3,12 +3,12 @@ const ACTION_STATUS = {
   "status": "complete",
   "season": 2026,
   "week": 14,
-  "lastUpdate": "2026-12-15T08:00:02.352571Z",
+  "lastUpdate": "2026-12-16T03:35:53.170865Z",
   "lastGameUpdate": "2026-12-15T08:00:01.756362Z",
   "lastApiCheck": "2026-12-15T08:00:01.756362Z",
   "lastApiSuccess": "2026-12-15T08:00:02.351957Z",
   "nextEligibleCheck": null,
-  "nextCheckReason": "All games are final; waiting for the next week's data.",
+  "nextCheckReason": "All games are final.",
   "lastError": null,
   "history": [
     {
