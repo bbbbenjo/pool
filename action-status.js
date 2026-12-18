@@ -3,14 +3,24 @@ const ACTION_STATUS = {
   "status": "ok",
   "season": 2026,
   "week": 15,
-  "lastUpdate": "2026-12-18T01:14:25.441Z",
-  "lastGameUpdate": "2026-12-18T01:14:25.441Z",
-  "lastApiCheck": null,
-  "lastApiSuccess": null,
-  "nextEligibleCheck": "2026-12-18T01:15:00Z",
-  "nextCheckReason": "First Week 15 kickoff.",
+  "lastUpdate": "2026-12-18T01:19:28.993138Z",
+  "lastGameUpdate": "2026-12-18T01:19:28.874200Z",
+  "lastApiCheck": "2026-12-18T01:19:28.874200Z",
+  "lastApiSuccess": "2026-12-18T01:19:28.992314Z",
+  "nextEligibleCheck": "2026-12-18T01:37:00Z",
+  "nextCheckReason": "Next eligible scheduled check; GitHub may run late.",
   "lastError": null,
   "history": [
+    {
+      "time": "2026-12-18T01:19:28.874200Z",
+      "type": "check",
+      "message": "Checked ESPN states/results for 16 unresolved game(s); 0 newly final."
+    },
+    {
+      "time": "2026-12-18T01:19:28.874200Z",
+      "type": "state",
+      "message": "SF-LAC: API status underway."
+    },
     {
       "time": "2026-12-18T01:14:25.441Z",
       "type": "info",
