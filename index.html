@@ -746,11 +746,8 @@ body.simple-mode .pick-conf::before{
   .paths-player > span:first-child { grid-column:1/-1; min-width:0; overflow-wrap:anywhere; line-height:1.2 }
   .paths-player .path-counts { line-height:1.3 }
   .paths-player[aria-pressed="true"] { background:#e9f0fa; border-color:#6788ae; font-weight:700 }
-  .paths-detail-header { display:flex; justify-content:space-between; align-items:baseline; gap:8px }
-  .paths-detail-header h3 { min-width:0; overflow-wrap:anywhere }
   .paths-chance { color:#16603b; font-weight:800; white-space:nowrap; font-variant-numeric:tabular-nums }
   .paths-player .paths-chance { color:#16803d }
-  .paths-detail-header .paths-chance { font-size:18px }
   .paths-player-name { color:#205d98; font-weight:800 }
   .path-counts { color:#42556a; font-size:12px; font-weight:normal }
   .path-chart { margin-top:14px; overflow-wrap:anywhere }
@@ -801,7 +798,7 @@ body.simple-mode .pick-conf::before{
     #pathsView .paths-layout { grid-template-columns:1fr }
     #pathsView { padding-inline:6px }
     #pathsView .paths-panel { min-width:0; padding:10px }
-    #pathsView .paths-roster, #pathsView .watch-games { grid-template-columns:repeat(2,minmax(0,1fr)) }
+    #pathsView .paths-roster, #pathsView .watch-games, #pathsView .path-games { grid-template-columns:repeat(2,minmax(0,1fr)) }
     #pathsView .paths-player { min-height:44px; padding:6px; font-size:clamp(9px,3.1vw,14px) }
     #pathsView .paths-player > span:first-child { max-width:100%; white-space:nowrap; overflow:hidden; text-overflow:ellipsis }
     #pathsView .paths-player .path-counts { white-space:nowrap; font-size:clamp(9px,2.9vw,12px) }
@@ -861,10 +858,7 @@ body.simple-mode .pick-conf::before{
         <div class="paths-roster" id="pathsRoster" aria-labelledby="pathsRosterTitle"></div>
       </div>
       <div class="paths-panel" id="pathsDetail" aria-labelledby="pathsPlayerTitle">
-        <div class="paths-detail-header">
-          <h3 id="pathsPlayerTitle"></h3>
-          <span class="paths-chance" id="pathsPlayerChance"></span>
-        </div>
+        <h3 id="pathsPlayerTitle"></h3>
         <div class="path-chart" id="pathsChart"></div>
       </div>
     </div>
@@ -1083,7 +1077,29 @@ function drawVictoryOverview(entry,container){
 const victoryPathGameLimit=6;
 const watchlistCardLimit=4;
 
-function buildGameWatchlist(outcomes,games){
+function watchlistEligibleGames(games,now){
+  const targetCount=6;
+  const cutoff=now+48*60*60*1000;
+  const windowSpan=30*60*1000;
+  const eligible=new Set(games.filter(game=>game.apiStatus==="underway").map(game=>game.id));
+  const upcoming=games.filter(game=>game.apiStatus!=="underway")
+    .map(game=>({id:game.id,kickoff:Date.parse(game.kickoff)}))
+    .filter(game=>game.kickoff>=now && game.kickoff<=cutoff)
+    .sort((a,b)=>a.kickoff-b.kickoff);
+
+  let index=0;
+  while(eligible.size<targetCount && index<upcoming.length){
+    const windowEnd=upcoming[index].kickoff+windowSpan;
+    while(index<upcoming.length && upcoming[index].kickoff<=windowEnd){
+      eligible.add(upcoming[index].id);
+      index++;
+    }
+  }
+  return eligible;
+}
+
+function buildGameWatchlist(outcomes,games,now){
+  const eligible=watchlistEligibleGames(games,now);
   const weights=games.map(({pAway})=>[pAway,1-pAway]);
   const branchResults=games.map(()=>[0,1].map(()=>({viable:false,chance:0})));
 
@@ -1114,7 +1130,7 @@ function buildGameWatchlist(outcomes,games){
   }).sort((a,b)=>Number(b.elimination)-Number(a.elimination) || b.swing-a.swing);
   const eliminations=ranked.filter(result=>result.elimination);
   const remainingSlots=Math.max(0,watchlistCardLimit-eliminations.length);
-  const swings=ranked.filter(result=>!result.elimination && result.swing>1e-12).slice(0,remainingSlots);
+  const swings=ranked.filter(result=>!result.elimination && eligible.has(result.game.id) && result.swing>1e-12).slice(0,remainingSlots);
   return [...eliminations,...swings];
 }
 
@@ -1127,19 +1143,20 @@ function isPreferredWatchResult(result,other){
 }
 
 function drawGameWatchlist(entry,container){
-  entry.watchlist ??= buildGameWatchlist(entry.outcomes,victoryPaths.model.games);
+  const now=GAMES_DATA.snapshot?.enabled ? Date.parse(actionStatus.lastGameUpdate) : Date.now();
+  const watchlist=buildGameWatchlist(entry.outcomes,victoryPaths.model.games,Number.isFinite(now) ? now : Date.now());
   const helper=pathElement("p","watch-help",
-    "We’ll show Paths to Victory when there are six or fewer games remaining in the week. For now, here are the games that will have the biggest effect on ");
+    "We’ll show Paths to Victory when there are six or fewer games remaining in the week. For now, here are the upcoming games that will have the biggest effect on ");
   helper.append(pathElement("strong","paths-player-name",entry.player.name),
     "’s chance of winning.");
   container.append(helper);
-  if(!entry.watchlist.length){
-    container.append(pathElement("p","","No single remaining game has a measurable impact on their chance of finishing first."));
+  if(!watchlist.length){
+    container.append(pathElement("p","","No must-win games or upcoming matchups with a measurable swing."));
     return;
   }
 
   const cards=pathElement("ul","watch-games");
-  for(const {game,away,home,elimination,swing} of entry.watchlist){
+  for(const {game,away,home,elimination,swing} of watchlist){
     const awayName=pathTeamNames[game.away] || game.away;
     const homeName=pathTeamNames[game.home] || game.home;
     const card=pathElement("li","path-game watch-game"+(elimination ? " is-elimination" : ""));
@@ -1175,23 +1192,13 @@ function drawGameWatchlist(entry,container){
 }
 
 
-function showPathChance(element,chance){
-  const percent=watchPercent(chance);
-  element.textContent=percent;
-  element.title="Chance to win or tie for first";
-  element.setAttribute("aria-label",percent+" chance to win or tie for first");
-}
-
 function showVictoryPlayer(entry){
   victoryPaths.playerIndex=entry.index;
   for(const button of document.querySelectorAll(".paths-player")){
     button.setAttribute("aria-pressed",String(Number(button.value)===entry.index));
   }
   const heading=document.getElementById("pathsPlayerTitle");
-  const chance=document.getElementById("pathsPlayerChance");
   const watchMode=victoryPaths.model.games.length>victoryPathGameLimit;
-  chance.hidden=watchMode;
-  if(!watchMode) showPathChance(chance,entry.chance);
   const playerName=pathElement("strong","paths-player-name",entry.player.name);
   const chart=document.getElementById("pathsChart");
   chart.replaceChildren();
