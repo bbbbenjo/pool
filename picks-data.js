@@ -5,8 +5,8 @@
 const PICKS_DATA = {
   "season": 2026,
   "seasonType": 2,
-  "week": 14,
-  "weekLabel": "Week 14",
+  "week": 15,
+  "weekLabel": "Week 15",
   "players": [
     {
       "name": "B-B-B-Benny and the Jets",
@@ -23,67 +23,72 @@ const PICKS_DATA = {
         62,
         78,
         102,
-        64
+        64,
+        102
       ],
       "picks": {
-        "MIN-NE": {
-          "team": "MIN",
-          "confidence": 12
-        },
-        "KC-CIN": {
-          "team": "CIN",
-          "confidence": 7
-        },
-        "ATL-CLE": {
-          "team": "CLE",
-          "confidence": 11
-        },
-        "TEN-DET": {
-          "team": "DET",
-          "confidence": 14
-        },
-        "CHI-MIA": {
-          "team": "CHI",
+        "SF-LAC": {
+          "team": "SF",
           "confidence": 15
         },
-        "DEN-NYJ": {
-          "team": "NYJ",
-          "confidence": 6
+        "SEA-PHI": {
+          "team": "SEA",
+          "confidence": 14
         },
-        "IND-PHI": {
-          "team": "PHI",
-          "confidence": 1
-        },
-        "HOU-WAS": {
-          "team": "HOU",
-          "confidence": 2
-        },
-        "NO-CAR": {
-          "team": "CAR",
-          "confidence": 3
-        },
-        "TB-BAL": {
-          "team": "TB",
-          "confidence": 8
-        },
-        "LAC-LV": {
-          "team": "LV",
-          "confidence": 9
-        },
-        "LAR-SF": {
-          "team": "SF",
+        "CHI-BUF": {
+          "team": "CHI",
           "confidence": 4
         },
-        "NYG-SEA": {
-          "team": "SEA",
+        "MIA-GB": {
+          "team": "GB",
+          "confidence": 16
+        },
+        "IND-TEN": {
+          "team": "IND",
+          "confidence": 6
+        },
+        "CLE-NYG": {
+          "team": "CLE",
           "confidence": 5
         },
-        "BUF-GB": {
-          "team": "BUF",
+        "BAL-PIT": {
+          "team": "BAL",
+          "confidence": 1
+        },
+        "NO-TB": {
+          "team": "TB",
+          "confidence": 11
+        },
+        "ATL-WAS": {
+          "team": "WAS",
+          "confidence": 8
+        },
+        "CIN-CAR": {
+          "team": "CIN",
+          "confidence": 2
+        },
+        "JAX-HOU": {
+          "team": "HOU",
+          "confidence": 7
+        },
+        "NYJ-ARI": {
+          "team": "NYJ",
+          "confidence": 12
+        },
+        "DEN-LV": {
+          "team": "DEN",
           "confidence": 10
         },
-        "PIT-JAX": {
-          "team": "JAX",
+        "DAL-LAR": {
+          "team": "LAR",
+          "confidence": 9
+        },
+        "DET-MIN": {
+          "team": "DET",
+          "confidence": 3
+        },
+        "NE-KC": {
+          "team": "KC",
           "confidence": 13
         }
       }
@@ -103,68 +108,73 @@ const PICKS_DATA = {
         64,
         75,
         104,
-        77
+        77,
+        100
       ],
       "picks": {
-        "MIN-NE": {
-          "team": "MIN",
-          "confidence": 9
-        },
-        "KC-CIN": {
-          "team": "CIN",
-          "confidence": 1
-        },
-        "ATL-CLE": {
-          "team": "CLE",
-          "confidence": 8
-        },
-        "TEN-DET": {
-          "team": "DET",
-          "confidence": 10
-        },
-        "CHI-MIA": {
-          "team": "CHI",
-          "confidence": 11
-        },
-        "DEN-NYJ": {
-          "team": "DEN",
-          "confidence": 2
-        },
-        "IND-PHI": {
-          "team": "PHI",
-          "confidence": 3
-        },
-        "HOU-WAS": {
-          "team": "HOU",
-          "confidence": 4
-        },
-        "NO-CAR": {
-          "team": "CAR",
+        "SF-LAC": {
+          "team": "SF",
           "confidence": 12
         },
-        "TB-BAL": {
-          "team": "TB",
-          "confidence": 5
-        },
-        "LAC-LV": {
-          "team": "LV",
-          "confidence": 7
-        },
-        "LAR-SF": {
-          "team": "SF",
-          "confidence": 14
-        },
-        "NYG-SEA": {
+        "SEA-PHI": {
           "team": "SEA",
+          "confidence": 11
+        },
+        "CHI-BUF": {
+          "team": "CHI",
+          "confidence": 1
+        },
+        "MIA-GB": {
+          "team": "GB",
           "confidence": 13
         },
-        "BUF-GB": {
-          "team": "GB",
+        "IND-TEN": {
+          "team": "TEN",
+          "confidence": 4
+        },
+        "CLE-NYG": {
+          "team": "NYG",
+          "confidence": 5
+        },
+        "BAL-PIT": {
+          "team": "PIT",
+          "confidence": 3
+        },
+        "NO-TB": {
+          "team": "TB",
+          "confidence": 10
+        },
+        "ATL-WAS": {
+          "team": "WAS",
+          "confidence": 7
+        },
+        "CIN-CAR": {
+          "team": "CIN",
           "confidence": 6
         },
-        "PIT-JAX": {
+        "JAX-HOU": {
           "team": "JAX",
+          "confidence": 8
+        },
+        "NYJ-ARI": {
+          "team": "NYJ",
+          "confidence": 2
+        },
+        "DEN-LV": {
+          "team": "DEN",
           "confidence": 15
+        },
+        "DAL-LAR": {
+          "team": "LAR",
+          "confidence": 9
+        },
+        "DET-MIN": {
+          "team": "MIN",
+          "confidence": 14
+        },
+        "NE-KC": {
+          "team": "KC",
+          "confidence": 16
         }
       }
     },
@@ -183,68 +193,73 @@ const PICKS_DATA = {
         70,
         64,
         86,
-        55
+        55,
+        101
       ],
       "picks": {
-        "MIN-NE": {
-          "team": "NE",
-          "confidence": 1
-        },
-        "KC-CIN": {
-          "team": "CIN",
-          "confidence": 2
-        },
-        "ATL-CLE": {
-          "team": "CLE",
-          "confidence": 14
-        },
-        "TEN-DET": {
-          "team": "DET",
-          "confidence": 13
-        },
-        "CHI-MIA": {
-          "team": "CHI",
+        "SF-LAC": {
+          "team": "SF",
           "confidence": 11
         },
-        "DEN-NYJ": {
-          "team": "NYJ",
-          "confidence": 3
-        },
-        "IND-PHI": {
+        "SEA-PHI": {
           "team": "PHI",
+          "confidence": 1
+        },
+        "CHI-BUF": {
+          "team": "BUF",
+          "confidence": 14
+        },
+        "MIA-GB": {
+          "team": "GB",
+          "confidence": 13
+        },
+        "IND-TEN": {
+          "team": "TEN",
           "confidence": 5
         },
-        "HOU-WAS": {
-          "team": "WAS",
-          "confidence": 4
-        },
-        "NO-CAR": {
-          "team": "CAR",
-          "confidence": 6
-        },
-        "TB-BAL": {
-          "team": "TB",
-          "confidence": 7
-        },
-        "LAC-LV": {
-          "team": "LV",
-          "confidence": 10
-        },
-        "LAR-SF": {
-          "team": "SF",
-          "confidence": 9
-        },
-        "NYG-SEA": {
-          "team": "SEA",
+        "CLE-NYG": {
+          "team": "NYG",
           "confidence": 12
         },
-        "BUF-GB": {
-          "team": "BUF",
+        "BAL-PIT": {
+          "team": "PIT",
+          "confidence": 6
+        },
+        "NO-TB": {
+          "team": "NO",
+          "confidence": 7
+        },
+        "ATL-WAS": {
+          "team": "WAS",
           "confidence": 8
         },
-        "PIT-JAX": {
+        "CIN-CAR": {
+          "team": "CIN",
+          "confidence": 9
+        },
+        "JAX-HOU": {
           "team": "JAX",
+          "confidence": 10
+        },
+        "NYJ-ARI": {
+          "team": "ARI",
+          "confidence": 3
+        },
+        "DEN-LV": {
+          "team": "LV",
+          "confidence": 2
+        },
+        "DAL-LAR": {
+          "team": "LAR",
           "confidence": 15
+        },
+        "DET-MIN": {
+          "team": "MIN",
+          "confidence": 4
+        },
+        "NE-KC": {
+          "team": "KC",
+          "confidence": 16
         }
       }
     },
@@ -263,68 +278,73 @@ const PICKS_DATA = {
         94,
         68,
         82,
-        74
+        74,
+        100
       ],
       "picks": {
-        "MIN-NE": {
-          "team": "MIN",
+        "SF-LAC": {
+          "team": "SF",
           "confidence": 14
         },
-        "KC-CIN": {
-          "team": "KC",
-          "confidence": 2
+        "SEA-PHI": {
+          "team": "SEA",
+          "confidence": 16
         },
-        "ATL-CLE": {
-          "team": "CLE",
-          "confidence": 4
-        },
-        "TEN-DET": {
-          "team": "DET",
-          "confidence": 13
-        },
-        "CHI-MIA": {
-          "team": "CHI",
-          "confidence": 12
-        },
-        "DEN-NYJ": {
-          "team": "DEN",
-          "confidence": 11
-        },
-        "IND-PHI": {
-          "team": "PHI",
-          "confidence": 10
-        },
-        "HOU-WAS": {
-          "team": "WAS",
-          "confidence": 1
-        },
-        "NO-CAR": {
-          "team": "CAR",
+        "CHI-BUF": {
+          "team": "BUF",
           "confidence": 9
         },
-        "TB-BAL": {
-          "team": "TB",
+        "MIA-GB": {
+          "team": "GB",
           "confidence": 15
         },
-        "LAC-LV": {
-          "team": "LV",
-          "confidence": 8
-        },
-        "LAR-SF": {
-          "team": "SF",
-          "confidence": 7
-        },
-        "NYG-SEA": {
-          "team": "SEA",
+        "IND-TEN": {
+          "team": "TEN",
           "confidence": 6
         },
-        "BUF-GB": {
-          "team": "BUF",
+        "CLE-NYG": {
+          "team": "CLE",
+          "confidence": 8
+        },
+        "BAL-PIT": {
+          "team": "PIT",
+          "confidence": 5
+        },
+        "NO-TB": {
+          "team": "TB",
+          "confidence": 13
+        },
+        "ATL-WAS": {
+          "team": "WAS",
+          "confidence": 12
+        },
+        "CIN-CAR": {
+          "team": "CIN",
+          "confidence": 7
+        },
+        "JAX-HOU": {
+          "team": "JAX",
+          "confidence": 4
+        },
+        "NYJ-ARI": {
+          "team": "ARI",
+          "confidence": 10
+        },
+        "DEN-LV": {
+          "team": "DEN",
           "confidence": 3
         },
-        "PIT-JAX": {
-          "team": "JAX",
-          "confidence": 5
+        "DAL-LAR": {
+          "team": "LAR",
+          "confidence": 1
+        },
+        "DET-MIN": {
+          "team": "MIN",
+          "confidence": 11
+        },
+        "NE-KC": {
+          "team": "KC",
+          "confidence": 2
         }
       }
     },
@@ -343,68 +363,73 @@ const PICKS_DATA = {
         83,
         71,
         93,
-        72
+        72,
+        88
       ],
       "picks": {
-        "MIN-NE": {
-          "team": "NE",
-          "confidence": 3
+        "SF-LAC": {
+          "team": "SF",
+          "confidence": 16
         },
-        "KC-CIN": {
-          "team": "KC",
-          "confidence": 4
-        },
-        "ATL-CLE": {
-          "team": "CLE",
-          "confidence": 2
-        },
-        "TEN-DET": {
-          "team": "DET",
+        "SEA-PHI": {
+          "team": "SEA",
           "confidence": 15
         },
-        "CHI-MIA": {
-          "team": "CHI",
-          "confidence": 14
-        },
-        "DEN-NYJ": {
-          "team": "DEN",
-          "confidence": 13
-        },
-        "IND-PHI": {
-          "team": "PHI",
-          "confidence": 11
-        },
-        "HOU-WAS": {
-          "team": "WAS",
-          "confidence": 5
-        },
-        "NO-CAR": {
-          "team": "CAR",
+        "CHI-BUF": {
+          "team": "BUF",
           "confidence": 10
         },
-        "TB-BAL": {
+        "MIA-GB": {
+          "team": "GB",
+          "confidence": 14
+        },
+        "IND-TEN": {
+          "team": "IND",
+          "confidence": 8
+        },
+        "CLE-NYG": {
+          "team": "CLE",
+          "confidence": 3
+        },
+        "BAL-PIT": {
           "team": "BAL",
           "confidence": 1
         },
-        "LAC-LV": {
-          "team": "LV",
+        "NO-TB": {
+          "team": "TB",
+          "confidence": 4
+        },
+        "ATL-WAS": {
+          "team": "WAS",
+          "confidence": 5
+        },
+        "CIN-CAR": {
+          "team": "CIN",
+          "confidence": 6
+        },
+        "JAX-HOU": {
+          "team": "JAX",
           "confidence": 7
         },
-        "LAR-SF": {
-          "team": "SF",
+        "NYJ-ARI": {
+          "team": "NYJ",
           "confidence": 9
         },
-        "NYG-SEA": {
-          "team": "SEA",
-          "confidence": 8
+        "DEN-LV": {
+          "team": "DEN",
+          "confidence": 11
         },
-        "BUF-GB": {
-          "team": "BUF",
+        "DAL-LAR": {
+          "team": "LAR",
           "confidence": 12
         },
-        "PIT-JAX": {
-          "team": "PIT",
-          "confidence": 6
+        "DET-MIN": {
+          "team": "MIN",
+          "confidence": 2
+        },
+        "NE-KC": {
+          "team": "KC",
+          "confidence": 13
         }
       }
     },
@@ -423,68 +448,73 @@ const PICKS_DATA = {
         85,
         70,
         100,
-        74
+        74,
+        102
       ],
       "picks": {
-        "MIN-NE": {
-          "team": "MIN",
-          "confidence": 11
+        "SF-LAC": {
+          "team": "SF",
+          "confidence": 16
         },
-        "KC-CIN": {
-          "team": "KC",
-          "confidence": 3
-        },
-        "ATL-CLE": {
-          "team": "CLE",
-          "confidence": 12
-        },
-        "TEN-DET": {
-          "team": "DET",
+        "SEA-PHI": {
+          "team": "SEA",
           "confidence": 15
         },
-        "CHI-MIA": {
+        "CHI-BUF": {
           "team": "CHI",
-          "confidence": 14
-        },
-        "DEN-NYJ": {
-          "team": "DEN",
-          "confidence": 6
-        },
-        "IND-PHI": {
-          "team": "PHI",
-          "confidence": 2
-        },
-        "HOU-WAS": {
-          "team": "HOU",
-          "confidence": 4
-        },
-        "NO-CAR": {
-          "team": "CAR",
-          "confidence": 10
-        },
-        "TB-BAL": {
-          "team": "TB",
-          "confidence": 1
-        },
-        "LAC-LV": {
-          "team": "LV",
-          "confidence": 9
-        },
-        "LAR-SF": {
-          "team": "SF",
-          "confidence": 13
-        },
-        "NYG-SEA": {
-          "team": "SEA",
-          "confidence": 8
-        },
-        "BUF-GB": {
-          "team": "BUF",
           "confidence": 5
         },
-        "PIT-JAX": {
-          "team": "JAX",
+        "MIA-GB": {
+          "team": "GB",
+          "confidence": 14
+        },
+        "IND-TEN": {
+          "team": "TEN",
+          "confidence": 1
+        },
+        "CLE-NYG": {
+          "team": "CLE",
+          "confidence": 2
+        },
+        "BAL-PIT": {
+          "team": "PIT",
+          "confidence": 8
+        },
+        "NO-TB": {
+          "team": "TB",
+          "confidence": 10
+        },
+        "ATL-WAS": {
+          "team": "WAS",
+          "confidence": 12
+        },
+        "CIN-CAR": {
+          "team": "CIN",
           "confidence": 7
+        },
+        "JAX-HOU": {
+          "team": "HOU",
+          "confidence": 3
+        },
+        "NYJ-ARI": {
+          "team": "NYJ",
+          "confidence": 4
+        },
+        "DEN-LV": {
+          "team": "DEN",
+          "confidence": 13
+        },
+        "DAL-LAR": {
+          "team": "LAR",
+          "confidence": 9
+        },
+        "DET-MIN": {
+          "team": "DET",
+          "confidence": 6
+        },
+        "NE-KC": {
+          "team": "KC",
+          "confidence": 11
         }
       }
     },
@@ -503,68 +533,69 @@ const PICKS_DATA = {
         85,
         67,
         106,
-        0
+        0,
+        93
       ],
       "picks": {
-        "MIN-NE": {
-          "team": "MIN",
-          "confidence": 11
-        },
-        "KC-CIN": {
-          "team": "KC",
-          "confidence": 4
-        },
-        "ATL-CLE": {
-          "team": "CLE",
-          "confidence": 6
-        },
-        "TEN-DET": {
-          "team": "DET",
-          "confidence": 14
-        },
-        "CHI-MIA": {
-          "team": "CHI",
-          "confidence": 15
-        },
-        "DEN-NYJ": {
-          "team": "DEN",
-          "confidence": 8
-        },
-        "IND-PHI": {
-          "team": "PHI",
-          "confidence": 5
-        },
-        "HOU-WAS": {
-          "team": "HOU",
-          "confidence": 7
-        },
-        "NO-CAR": {
-          "team": "CAR",
-          "confidence": 10
-        },
-        "TB-BAL": {
-          "team": "BAL",
-          "confidence": 2
-        },
-        "LAC-LV": {
-          "team": "LV",
-          "confidence": 9
-        },
-        "LAR-SF": {
+        "SF-LAC": {
           "team": "SF",
-          "confidence": 12
+          "confidence": 0
         },
-        "NYG-SEA": {
+        "SEA-PHI": {
           "team": "SEA",
-          "confidence": 13
+          "confidence": 0
         },
-        "BUF-GB": {
+        "CHI-BUF": {
           "team": "BUF",
-          "confidence": 1
+          "confidence": 0
         },
-        "PIT-JAX": {
+        "MIA-GB": {
+          "team": "GB",
+          "confidence": 0
+        },
+        "IND-TEN": {
+          "team": "IND",
+          "confidence": 0
+        },
+        "CLE-NYG": {
+          "team": "NYG",
+          "confidence": 0
+        },
+        "BAL-PIT": {
+          "team": "PIT",
+          "confidence": 0
+        },
+        "NO-TB": {
+          "team": "TB",
+          "confidence": 0
+        },
+        "CIN-CAR": {
+          "team": "CIN",
+          "confidence": 0
+        },
+        "JAX-HOU": {
           "team": "JAX",
-          "confidence": 3
+          "confidence": 0
+        },
+        "NYJ-ARI": {
+          "team": "ARI",
+          "confidence": 0
+        },
+        "DEN-LV": {
+          "team": "DEN",
+          "confidence": 0
+        },
+        "DAL-LAR": {
+          "team": "LAR",
+          "confidence": 0
+        },
+        "DET-MIN": {
+          "team": "DET",
+          "confidence": 0
+        },
+        "NE-KC": {
+          "team": "KC",
+          "confidence": 0
         }
       }
     },
@@ -583,68 +614,73 @@ const PICKS_DATA = {
         82,
         55,
         106,
-        70
+        70,
+        77
       ],
       "picks": {
-        "MIN-NE": {
-          "team": "MIN",
-          "confidence": 3
-        },
-        "KC-CIN": {
-          "team": "KC",
-          "confidence": 2
-        },
-        "ATL-CLE": {
-          "team": "CLE",
-          "confidence": 1
-        },
-        "TEN-DET": {
-          "team": "DET",
-          "confidence": 4
-        },
-        "CHI-MIA": {
-          "team": "CHI",
+        "SF-LAC": {
+          "team": "SF",
           "confidence": 15
         },
-        "DEN-NYJ": {
-          "team": "DEN",
+        "SEA-PHI": {
+          "team": "SEA",
           "confidence": 14
         },
-        "IND-PHI": {
-          "team": "PHI",
+        "CHI-BUF": {
+          "team": "CHI",
+          "confidence": 10
+        },
+        "MIA-GB": {
+          "team": "GB",
           "confidence": 13
         },
-        "HOU-WAS": {
-          "team": "WAS",
-          "confidence": 7
+        "IND-TEN": {
+          "team": "TEN",
+          "confidence": 2
         },
-        "NO-CAR": {
-          "team": "NO",
-          "confidence": 8
+        "CLE-NYG": {
+          "team": "NYG",
+          "confidence": 1
         },
-        "TB-BAL": {
+        "BAL-PIT": {
+          "team": "PIT",
+          "confidence": 11
+        },
+        "NO-TB": {
           "team": "TB",
           "confidence": 12
         },
-        "LAC-LV": {
-          "team": "LV",
+        "ATL-WAS": {
+          "team": "WAS",
           "confidence": 9
         },
-        "LAR-SF": {
-          "team": "SF",
-          "confidence": 10
+        "CIN-CAR": {
+          "team": "CIN",
+          "confidence": 8
         },
-        "NYG-SEA": {
-          "team": "SEA",
-          "confidence": 11
+        "JAX-HOU": {
+          "team": "JAX",
+          "confidence": 7
         },
-        "BUF-GB": {
-          "team": "GB",
+        "NYJ-ARI": {
+          "team": "ARI",
+          "confidence": 6
+        },
+        "DEN-LV": {
+          "team": "DEN",
           "confidence": 5
         },
-        "PIT-JAX": {
-          "team": "PIT",
-          "confidence": 6
+        "DAL-LAR": {
+          "team": "LAR",
+          "confidence": 4
+        },
+        "DET-MIN": {
+          "team": "MIN",
+          "confidence": 3
+        },
+        "NE-KC": {
+          "team": "KC",
+          "confidence": 16
         }
       }
     },
@@ -663,68 +699,73 @@ const PICKS_DATA = {
         87,
         69,
         98,
-        61
+        61,
+        90
       ],
       "picks": {
-        "MIN-NE": {
-          "team": "MIN",
-          "confidence": 7
+        "SF-LAC": {
+          "team": "SF",
+          "confidence": 16
         },
-        "KC-CIN": {
-          "team": "CIN",
-          "confidence": 2
-        },
-        "ATL-CLE": {
-          "team": "ATL",
-          "confidence": 3
-        },
-        "TEN-DET": {
-          "team": "DET",
-          "confidence": 15
-        },
-        "CHI-MIA": {
-          "team": "CHI",
+        "SEA-PHI": {
+          "team": "SEA",
           "confidence": 14
         },
-        "DEN-NYJ": {
+        "CHI-BUF": {
+          "team": "BUF",
+          "confidence": 4
+        },
+        "MIA-GB": {
+          "team": "GB",
+          "confidence": 15
+        },
+        "IND-TEN": {
+          "team": "IND",
+          "confidence": 1
+        },
+        "CLE-NYG": {
+          "team": "NYG",
+          "confidence": 2
+        },
+        "BAL-PIT": {
+          "team": "PIT",
+          "confidence": 9
+        },
+        "NO-TB": {
+          "team": "TB",
+          "confidence": 8
+        },
+        "ATL-WAS": {
+          "team": "WAS",
+          "confidence": 10
+        },
+        "CIN-CAR": {
+          "team": "CIN",
+          "confidence": 11
+        },
+        "JAX-HOU": {
+          "team": "HOU",
+          "confidence": 6
+        },
+        "NYJ-ARI": {
+          "team": "NYJ",
+          "confidence": 5
+        },
+        "DEN-LV": {
           "team": "DEN",
           "confidence": 13
         },
-        "IND-PHI": {
-          "team": "PHI",
-          "confidence": 11
-        },
-        "HOU-WAS": {
-          "team": "HOU",
-          "confidence": 5
-        },
-        "NO-CAR": {
-          "team": "CAR",
-          "confidence": 12
-        },
-        "TB-BAL": {
-          "team": "BAL",
-          "confidence": 4
-        },
-        "LAC-LV": {
-          "team": "LV",
-          "confidence": 6
-        },
-        "LAR-SF": {
+        "DAL-LAR": {
           "team": "LAR",
-          "confidence": 1
+          "confidence": 7
         },
-        "NYG-SEA": {
-          "team": "SEA",
-          "confidence": 9
+        "DET-MIN": {
+          "team": "DET",
+          "confidence": 3
         },
-        "BUF-GB": {
-          "team": "BUF",
-          "confidence": 8
-        },
-        "PIT-JAX": {
-          "team": "JAX",
-          "confidence": 10
+        "NE-KC": {
+          "team": "KC",
+          "confidence": 12
         }
       }
     },
@@ -743,68 +784,73 @@ const PICKS_DATA = {
         80,
         72,
         100,
-        63
+        63,
+        100
       ],
       "picks": {
-        "MIN-NE": {
+        "SF-LAC": {
+          "team": "SF",
+          "confidence": 14
+        },
+        "SEA-PHI": {
+          "team": "SEA",
+          "confidence": 15
+        },
+        "CHI-BUF": {
+          "team": "BUF",
+          "confidence": 5
+        },
+        "MIA-GB": {
+          "team": "GB",
+          "confidence": 16
+        },
+        "IND-TEN": {
+          "team": "IND",
+          "confidence": 2
+        },
+        "CLE-NYG": {
+          "team": "NYG",
+          "confidence": 4
+        },
+        "BAL-PIT": {
+          "team": "BAL",
+          "confidence": 1
+        },
+        "NO-TB": {
+          "team": "TB",
+          "confidence": 11
+        },
+        "ATL-WAS": {
+          "team": "WAS",
+          "confidence": 9
+        },
+        "CIN-CAR": {
+          "team": "CIN",
+          "confidence": 10
+        },
+        "JAX-HOU": {
+          "team": "HOU",
+          "confidence": 3
+        },
+        "NYJ-ARI": {
+          "team": "NYJ",
+          "confidence": 7
+        },
+        "DEN-LV": {
+          "team": "DEN",
+          "confidence": 12
+        },
+        "DAL-LAR": {
+          "team": "LAR",
+          "confidence": 6
+        },
+        "DET-MIN": {
           "team": "MIN",
           "confidence": 8
         },
-        "KC-CIN": {
+        "NE-KC": {
           "team": "KC",
-          "confidence": 7
-        },
-        "ATL-CLE": {
-          "team": "CLE",
-          "confidence": 5
-        },
-        "TEN-DET": {
-          "team": "DET",
-          "confidence": 14
-        },
-        "CHI-MIA": {
-          "team": "CHI",
-          "confidence": 15
-        },
-        "DEN-NYJ": {
-          "team": "DEN",
-          "confidence": 6
-        },
-        "IND-PHI": {
-          "team": "IND",
-          "confidence": 1
-        },
-        "HOU-WAS": {
-          "team": "HOU",
-          "confidence": 9
-        },
-        "NO-CAR": {
-          "team": "CAR",
           "confidence": 13
-        },
-        "TB-BAL": {
-          "team": "TB",
-          "confidence": 3
-        },
-        "LAC-LV": {
-          "team": "LV",
-          "confidence": 4
-        },
-        "LAR-SF": {
-          "team": "SF",
-          "confidence": 11
-        },
-        "NYG-SEA": {
-          "team": "SEA",
-          "confidence": 10
-        },
-        "BUF-GB": {
-          "team": "BUF",
-          "confidence": 2
-        },
-        "PIT-JAX": {
-          "team": "JAX",
-          "confidence": 12
         }
       }
     },
@@ -823,68 +869,73 @@ const PICKS_DATA = {
         86,
         71,
         90,
-        57
+        57,
+        93
       ],
       "picks": {
-        "MIN-NE": {
-          "team": "NE",
-          "confidence": 1
+        "SF-LAC": {
+          "team": "SF",
+          "confidence": 16
         },
-        "KC-CIN": {
-          "team": "KC",
-          "confidence": 5
-        },
-        "ATL-CLE": {
-          "team": "CLE",
-          "confidence": 13
-        },
-        "TEN-DET": {
-          "team": "DET",
+        "SEA-PHI": {
+          "team": "SEA",
           "confidence": 15
         },
-        "CHI-MIA": {
+        "CHI-BUF": {
           "team": "CHI",
-          "confidence": 14
-        },
-        "DEN-NYJ": {
-          "team": "DEN",
-          "confidence": 12
-        },
-        "IND-PHI": {
-          "team": "PHI",
-          "confidence": 7
-        },
-        "HOU-WAS": {
-          "team": "WAS",
-          "confidence": 4
-        },
-        "NO-CAR": {
-          "team": "CAR",
-          "confidence": 11
-        },
-        "TB-BAL": {
-          "team": "TB",
-          "confidence": 3
-        },
-        "LAC-LV": {
-          "team": "LV",
           "confidence": 8
         },
-        "LAR-SF": {
-          "team": "SF",
-          "confidence": 2
-        },
-        "NYG-SEA": {
-          "team": "SEA",
-          "confidence": 9
-        },
-        "BUF-GB": {
+        "MIA-GB": {
           "team": "GB",
+          "confidence": 14
+        },
+        "IND-TEN": {
+          "team": "IND",
+          "confidence": 4
+        },
+        "CLE-NYG": {
+          "team": "NYG",
           "confidence": 6
         },
-        "PIT-JAX": {
+        "BAL-PIT": {
+          "team": "PIT",
+          "confidence": 9
+        },
+        "NO-TB": {
+          "team": "TB",
+          "confidence": 13
+        },
+        "ATL-WAS": {
+          "team": "WAS",
+          "confidence": 7
+        },
+        "CIN-CAR": {
+          "team": "CIN",
+          "confidence": 2
+        },
+        "JAX-HOU": {
           "team": "JAX",
+          "confidence": 12
+        },
+        "NYJ-ARI": {
+          "team": "NYJ",
+          "confidence": 3
+        },
+        "DEN-LV": {
+          "team": "DEN",
           "confidence": 10
+        },
+        "DAL-LAR": {
+          "team": "LAR",
+          "confidence": 5
+        },
+        "DET-MIN": {
+          "team": "DET",
+          "confidence": 11
+        },
+        "NE-KC": {
+          "team": "NE",
+          "confidence": 1
         }
       }
     },
@@ -903,68 +954,73 @@ const PICKS_DATA = {
         76,
         68,
         85,
-        68
+        68,
+        91
       ],
       "picks": {
-        "MIN-NE": {
-          "team": "MIN",
-          "confidence": 5
+        "SF-LAC": {
+          "team": "SF",
+          "confidence": 16
         },
-        "KC-CIN": {
-          "team": "KC",
-          "confidence": 10
-        },
-        "ATL-CLE": {
-          "team": "CLE",
-          "confidence": 9
-        },
-        "TEN-DET": {
-          "team": "DET",
+        "SEA-PHI": {
+          "team": "SEA",
           "confidence": 15
         },
-        "CHI-MIA": {
-          "team": "CHI",
-          "confidence": 14
-        },
-        "DEN-NYJ": {
-          "team": "DEN",
-          "confidence": 12
-        },
-        "IND-PHI": {
-          "team": "PHI",
-          "confidence": 6
-        },
-        "HOU-WAS": {
-          "team": "WAS",
-          "confidence": 3
-        },
-        "NO-CAR": {
-          "team": "CAR",
-          "confidence": 11
-        },
-        "TB-BAL": {
-          "team": "BAL",
-          "confidence": 4
-        },
-        "LAC-LV": {
-          "team": "LV",
-          "confidence": 8
-        },
-        "LAR-SF": {
-          "team": "SF",
-          "confidence": 7
-        },
-        "NYG-SEA": {
-          "team": "SEA",
-          "confidence": 13
-        },
-        "BUF-GB": {
-          "team": "GB",
+        "CHI-BUF": {
+          "team": "BUF",
           "confidence": 1
         },
-        "PIT-JAX": {
+        "MIA-GB": {
+          "team": "GB",
+          "confidence": 14
+        },
+        "IND-TEN": {
+          "team": "TEN",
+          "confidence": 6
+        },
+        "CLE-NYG": {
+          "team": "NYG",
+          "confidence": 5
+        },
+        "BAL-PIT": {
+          "team": "PIT",
+          "confidence": 7
+        },
+        "NO-TB": {
+          "team": "TB",
+          "confidence": 9
+        },
+        "ATL-WAS": {
+          "team": "WAS",
+          "confidence": 8
+        },
+        "CIN-CAR": {
+          "team": "CAR",
+          "confidence": 4
+        },
+        "JAX-HOU": {
           "team": "JAX",
+          "confidence": 12
+        },
+        "NYJ-ARI": {
+          "team": "ARI",
+          "confidence": 3
+        },
+        "DEN-LV": {
+          "team": "DEN",
+          "confidence": 10
+        },
+        "DAL-LAR": {
+          "team": "LAR",
+          "confidence": 11
+        },
+        "DET-MIN": {
+          "team": "MIN",
           "confidence": 2
+        },
+        "NE-KC": {
+          "team": "KC",
+          "confidence": 13
         }
       }
     },
@@ -983,68 +1039,73 @@ const PICKS_DATA = {
         74,
         53,
         108,
-        73
+        73,
+        93
       ],
       "picks": {
-        "MIN-NE": {
-          "team": "NE",
-          "confidence": 4
-        },
-        "KC-CIN": {
-          "team": "KC",
-          "confidence": 2
-        },
-        "ATL-CLE": {
-          "team": "CLE",
-          "confidence": 8
-        },
-        "TEN-DET": {
-          "team": "DET",
-          "confidence": 15
-        },
-        "CHI-MIA": {
-          "team": "CHI",
+        "SF-LAC": {
+          "team": "SF",
           "confidence": 14
         },
-        "DEN-NYJ": {
-          "team": "DEN",
-          "confidence": 9
+        "SEA-PHI": {
+          "team": "SEA",
+          "confidence": 16
         },
-        "IND-PHI": {
-          "team": "PHI",
-          "confidence": 7
-        },
-        "HOU-WAS": {
-          "team": "HOU",
+        "CHI-BUF": {
+          "team": "CHI",
           "confidence": 3
         },
-        "NO-CAR": {
-          "team": "CAR",
-          "confidence": 11
+        "MIA-GB": {
+          "team": "GB",
+          "confidence": 15
         },
-        "TB-BAL": {
-          "team": "BAL",
-          "confidence": 1
+        "IND-TEN": {
+          "team": "IND",
+          "confidence": 4
         },
-        "LAC-LV": {
-          "team": "LV",
+        "CLE-NYG": {
+          "team": "NYG",
+          "confidence": 2
+        },
+        "BAL-PIT": {
+          "team": "PIT",
           "confidence": 10
         },
-        "LAR-SF": {
-          "team": "SF",
+        "NO-TB": {
+          "team": "TB",
           "confidence": 13
         },
-        "NYG-SEA": {
-          "team": "SEA",
+        "ATL-WAS": {
+          "team": "WAS",
           "confidence": 12
         },
-        "BUF-GB": {
-          "team": "BUF",
-          "confidence": 5
+        "CIN-CAR": {
+          "team": "CAR",
+          "confidence": 1
         },
-        "PIT-JAX": {
+        "JAX-HOU": {
           "team": "JAX",
           "confidence": 6
+        },
+        "NYJ-ARI": {
+          "team": "NYJ",
+          "confidence": 5
+        },
+        "DEN-LV": {
+          "team": "DEN",
+          "confidence": 8
+        },
+        "DAL-LAR": {
+          "team": "LAR",
+          "confidence": 11
+        },
+        "DET-MIN": {
+          "team": "MIN",
+          "confidence": 7
+        },
+        "NE-KC": {
+          "team": "KC",
+          "confidence": 9
         }
       }
     },
@@ -1063,68 +1124,73 @@ const PICKS_DATA = {
         85,
         77,
         104,
-        68
+        68,
+        104
       ],
       "picks": {
-        "MIN-NE": {
+        "SF-LAC": {
+          "team": "SF",
+          "confidence": 14
+        },
+        "SEA-PHI": {
+          "team": "SEA",
+          "confidence": 15
+        },
+        "CHI-BUF": {
+          "team": "BUF",
+          "confidence": 5
+        },
+        "MIA-GB": {
+          "team": "GB",
+          "confidence": 16
+        },
+        "IND-TEN": {
+          "team": "TEN",
+          "confidence": 3
+        },
+        "CLE-NYG": {
+          "team": "NYG",
+          "confidence": 1
+        },
+        "BAL-PIT": {
+          "team": "PIT",
+          "confidence": 6
+        },
+        "NO-TB": {
+          "team": "TB",
+          "confidence": 11
+        },
+        "ATL-WAS": {
+          "team": "WAS",
+          "confidence": 10
+        },
+        "CIN-CAR": {
+          "team": "CIN",
+          "confidence": 9
+        },
+        "JAX-HOU": {
+          "team": "JAX",
+          "confidence": 4
+        },
+        "NYJ-ARI": {
+          "team": "NYJ",
+          "confidence": 2
+        },
+        "DEN-LV": {
+          "team": "DEN",
+          "confidence": 12
+        },
+        "DAL-LAR": {
+          "team": "LAR",
+          "confidence": 7
+        },
+        "DET-MIN": {
           "team": "MIN",
           "confidence": 8
         },
-        "KC-CIN": {
+        "NE-KC": {
           "team": "KC",
-          "confidence": 6
-        },
-        "ATL-CLE": {
-          "team": "CLE",
-          "confidence": 10
-        },
-        "TEN-DET": {
-          "team": "DET",
-          "confidence": 14
-        },
-        "CHI-MIA": {
-          "team": "CHI",
-          "confidence": 15
-        },
-        "DEN-NYJ": {
-          "team": "DEN",
-          "confidence": 9
-        },
-        "IND-PHI": {
-          "team": "PHI",
-          "confidence": 5
-        },
-        "HOU-WAS": {
-          "team": "WAS",
-          "confidence": 1
-        },
-        "NO-CAR": {
-          "team": "CAR",
-          "confidence": 12
-        },
-        "TB-BAL": {
-          "team": "BAL",
-          "confidence": 2
-        },
-        "LAC-LV": {
-          "team": "LV",
-          "confidence": 3
-        },
-        "LAR-SF": {
-          "team": "SF",
           "confidence": 13
-        },
-        "NYG-SEA": {
-          "team": "SEA",
-          "confidence": 11
-        },
-        "BUF-GB": {
-          "team": "BUF",
-          "confidence": 4
-        },
-        "PIT-JAX": {
-          "team": "JAX",
-          "confidence": 7
         }
       }
     },
@@ -1143,68 +1209,73 @@ const PICKS_DATA = {
         1,
         57,
         85,
-        51
+        51,
+        27
       ],
       "picks": {
-        "MIN-NE": {
-          "team": "MIN",
+        "SF-LAC": {
+          "team": "SF",
+          "confidence": 16
+        },
+        "SEA-PHI": {
+          "team": "PHI",
+          "confidence": 8
+        },
+        "CHI-BUF": {
+          "team": "CHI",
+          "confidence": 5
+        },
+        "MIA-GB": {
+          "team": "MIA",
           "confidence": 15
         },
-        "KC-CIN": {
-          "team": "KC",
-          "confidence": 7
-        },
-        "ATL-CLE": {
-          "team": "ATL",
-          "confidence": 12
-        },
-        "TEN-DET": {
+        "IND-TEN": {
           "team": "TEN",
-          "confidence": 3
+          "confidence": 4
         },
-        "CHI-MIA": {
-          "team": "MIA",
+        "CLE-NYG": {
+          "team": "CLE",
           "confidence": 1
         },
-        "DEN-NYJ": {
-          "team": "NYJ",
-          "confidence": 11
-        },
-        "IND-PHI": {
-          "team": "PHI",
-          "confidence": 10
-        },
-        "HOU-WAS": {
-          "team": "HOU",
-          "confidence": 2
-        },
-        "NO-CAR": {
-          "team": "NO",
-          "confidence": 13
-        },
-        "TB-BAL": {
+        "BAL-PIT": {
           "team": "BAL",
           "confidence": 9
         },
-        "LAC-LV": {
-          "team": "LV",
+        "NO-TB": {
+          "team": "NO",
           "confidence": 6
         },
-        "LAR-SF": {
-          "team": "LAR",
-          "confidence": 5
-        },
-        "NYG-SEA": {
-          "team": "NYG",
+        "ATL-WAS": {
+          "team": "ATL",
           "confidence": 14
         },
-        "BUF-GB": {
-          "team": "BUF",
-          "confidence": 4
+        "CIN-CAR": {
+          "team": "CIN",
+          "confidence": 2
         },
-        "PIT-JAX": {
+        "JAX-HOU": {
           "team": "JAX",
-          "confidence": 8
+          "confidence": 7
+        },
+        "NYJ-ARI": {
+          "team": "ARI",
+          "confidence": 3
+        },
+        "DEN-LV": {
+          "team": "LV",
+          "confidence": 12
+        },
+        "DAL-LAR": {
+          "team": "LAR",
+          "confidence": 10
+        },
+        "DET-MIN": {
+          "team": "DET",
+          "confidence": 13
+        },
+        "NE-KC": {
+          "team": "NE",
+          "confidence": 11
         }
       }
     },
@@ -1223,68 +1294,73 @@ const PICKS_DATA = {
         78,
         68,
         118,
-        82
+        82,
+        81
       ],
       "picks": {
-        "MIN-NE": {
-          "team": "MIN",
-          "confidence": 4
-        },
-        "KC-CIN": {
-          "team": "KC",
-          "confidence": 13
-        },
-        "ATL-CLE": {
-          "team": "CLE",
-          "confidence": 14
-        },
-        "TEN-DET": {
-          "team": "DET",
-          "confidence": 9
-        },
-        "CHI-MIA": {
-          "team": "CHI",
+        "SF-LAC": {
+          "team": "SF",
           "confidence": 15
         },
-        "DEN-NYJ": {
-          "team": "DEN",
-          "confidence": 11
+        "SEA-PHI": {
+          "team": "SEA",
+          "confidence": 16
         },
-        "IND-PHI": {
-          "team": "PHI",
-          "confidence": 7
+        "CHI-BUF": {
+          "team": "BUF",
+          "confidence": 9
         },
-        "HOU-WAS": {
-          "team": "HOU",
-          "confidence": 10
+        "MIA-GB": {
+          "team": "GB",
+          "confidence": 14
         },
-        "NO-CAR": {
-          "team": "CAR",
-          "confidence": 12
+        "IND-TEN": {
+          "team": "IND",
+          "confidence": 1
         },
-        "TB-BAL": {
-          "team": "TB",
+        "CLE-NYG": {
+          "team": "CLE",
           "confidence": 5
         },
-        "LAC-LV": {
-          "team": "LV",
+        "BAL-PIT": {
+          "team": "PIT",
           "confidence": 8
         },
-        "LAR-SF": {
-          "team": "SF",
-          "confidence": 6
+        "NO-TB": {
+          "team": "TB",
+          "confidence": 11
         },
-        "NYG-SEA": {
-          "team": "SEA",
-          "confidence": 3
+        "ATL-WAS": {
+          "team": "WAS",
+          "confidence": 10
         },
-        "BUF-GB": {
-          "team": "BUF",
+        "CIN-CAR": {
+          "team": "CAR",
           "confidence": 2
         },
-        "PIT-JAX": {
-          "team": "PIT",
-          "confidence": 1
+        "JAX-HOU": {
+          "team": "HOU",
+          "confidence": 3
+        },
+        "NYJ-ARI": {
+          "team": "NYJ",
+          "confidence": 4
+        },
+        "DEN-LV": {
+          "team": "DEN",
+          "confidence": 13
+        },
+        "DAL-LAR": {
+          "team": "LAR",
+          "confidence": 12
+        },
+        "DET-MIN": {
+          "team": "MIN",
+          "confidence": 6
+        },
+        "NE-KC": {
+          "team": "KC",
+          "confidence": 7
         }
       }
     },
@@ -1303,68 +1379,73 @@ const PICKS_DATA = {
         81,
         61,
         99,
-        78
+        78,
+        97
       ],
       "picks": {
-        "MIN-NE": {
+        "SF-LAC": {
+          "team": "SF",
+          "confidence": 16
+        },
+        "SEA-PHI": {
+          "team": "SEA",
+          "confidence": 8
+        },
+        "CHI-BUF": {
+          "team": "BUF",
+          "confidence": 1
+        },
+        "MIA-GB": {
+          "team": "GB",
+          "confidence": 14
+        },
+        "IND-TEN": {
+          "team": "IND",
+          "confidence": 6
+        },
+        "CLE-NYG": {
+          "team": "CLE",
+          "confidence": 2
+        },
+        "BAL-PIT": {
+          "team": "BAL",
+          "confidence": 5
+        },
+        "NO-TB": {
+          "team": "TB",
+          "confidence": 12
+        },
+        "ATL-WAS": {
+          "team": "WAS",
+          "confidence": 13
+        },
+        "CIN-CAR": {
+          "team": "CIN",
+          "confidence": 11
+        },
+        "JAX-HOU": {
+          "team": "JAX",
+          "confidence": 10
+        },
+        "NYJ-ARI": {
+          "team": "NYJ",
+          "confidence": 3
+        },
+        "DEN-LV": {
+          "team": "DEN",
+          "confidence": 9
+        },
+        "DAL-LAR": {
+          "team": "LAR",
+          "confidence": 7
+        },
+        "DET-MIN": {
           "team": "MIN",
           "confidence": 4
         },
-        "KC-CIN": {
+        "NE-KC": {
           "team": "KC",
-          "confidence": 3
-        },
-        "ATL-CLE": {
-          "team": "CLE",
-          "confidence": 11
-        },
-        "TEN-DET": {
-          "team": "DET",
-          "confidence": 13
-        },
-        "CHI-MIA": {
-          "team": "CHI",
-          "confidence": 14
-        },
-        "DEN-NYJ": {
-          "team": "DEN",
-          "confidence": 12
-        },
-        "IND-PHI": {
-          "team": "PHI",
-          "confidence": 9
-        },
-        "HOU-WAS": {
-          "team": "WAS",
-          "confidence": 6
-        },
-        "NO-CAR": {
-          "team": "CAR",
-          "confidence": 10
-        },
-        "TB-BAL": {
-          "team": "BAL",
-          "confidence": 2
-        },
-        "LAC-LV": {
-          "team": "LV",
-          "confidence": 8
-        },
-        "LAR-SF": {
-          "team": "SF",
           "confidence": 15
-        },
-        "NYG-SEA": {
-          "team": "NYG",
-          "confidence": 1
-        },
-        "BUF-GB": {
-          "team": "BUF",
-          "confidence": 7
-        },
-        "PIT-JAX": {
-          "team": "JAX",
-          "confidence": 5
         }
       }
     },
@@ -1383,68 +1464,73 @@ const PICKS_DATA = {
         83,
         73,
         99,
-        64
+        64,
+        92
       ],
       "picks": {
-        "MIN-NE": {
-          "team": "MIN",
-          "confidence": 7
-        },
-        "KC-CIN": {
-          "team": "CIN",
-          "confidence": 6
-        },
-        "ATL-CLE": {
-          "team": "ATL",
-          "confidence": 5
-        },
-        "TEN-DET": {
-          "team": "DET",
-          "confidence": 14
-        },
-        "CHI-MIA": {
-          "team": "CHI",
+        "SF-LAC": {
+          "team": "SF",
           "confidence": 15
         },
-        "DEN-NYJ": {
-          "team": "DEN",
-          "confidence": 11
+        "SEA-PHI": {
+          "team": "SEA",
+          "confidence": 14
         },
-        "IND-PHI": {
-          "team": "PHI",
-          "confidence": 10
-        },
-        "HOU-WAS": {
-          "team": "HOU",
-          "confidence": 9
-        },
-        "NO-CAR": {
-          "team": "CAR",
-          "confidence": 12
-        },
-        "TB-BAL": {
-          "team": "BAL",
-          "confidence": 1
-        },
-        "LAC-LV": {
-          "team": "LAC",
+        "CHI-BUF": {
+          "team": "BUF",
           "confidence": 2
         },
-        "LAR-SF": {
-          "team": "SF",
+        "MIA-GB": {
+          "team": "GB",
+          "confidence": 16
+        },
+        "IND-TEN": {
+          "team": "TEN",
           "confidence": 4
         },
-        "NYG-SEA": {
-          "team": "SEA",
-          "confidence": 8
+        "CLE-NYG": {
+          "team": "CLE",
+          "confidence": 5
         },
-        "BUF-GB": {
-          "team": "GB",
+        "BAL-PIT": {
+          "team": "PIT",
+          "confidence": 11
+        },
+        "NO-TB": {
+          "team": "TB",
+          "confidence": 7
+        },
+        "ATL-WAS": {
+          "team": "WAS",
+          "confidence": 12
+        },
+        "CIN-CAR": {
+          "team": "CIN",
+          "confidence": 13
+        },
+        "JAX-HOU": {
+          "team": "JAX",
+          "confidence": 9
+        },
+        "NYJ-ARI": {
+          "team": "NYJ",
           "confidence": 3
         },
-        "PIT-JAX": {
-          "team": "JAX",
-          "confidence": 13
+        "DEN-LV": {
+          "team": "DEN",
+          "confidence": 8
+        },
+        "DAL-LAR": {
+          "team": "DAL",
+          "confidence": 6
+        },
+        "DET-MIN": {
+          "team": "DET",
+          "confidence": 1
+        },
+        "NE-KC": {
+          "team": "KC",
+          "confidence": 10
         }
       }
     },
@@ -1463,70 +1549,10 @@ const PICKS_DATA = {
         63,
         74,
         96,
-        69
+        69,
+        99
       ],
-      "picks": {
-        "MIN-NE": {
-          "team": "MIN",
-          "confidence": 4
-        },
-        "KC-CIN": {
-          "team": "KC",
-          "confidence": 3
-        },
-        "ATL-CLE": {
-          "team": "CLE",
-          "confidence": 12
-        },
-        "TEN-DET": {
-          "team": "DET",
-          "confidence": 14
-        },
-        "CHI-MIA": {
-          "team": "CHI",
-          "confidence": 15
-        },
-        "DEN-NYJ": {
-          "team": "DEN",
-          "confidence": 11
-        },
-        "IND-PHI": {
-          "team": "PHI",
-          "confidence": 7
-        },
-        "HOU-WAS": {
-          "team": "HOU",
-          "confidence": 2
-        },
-        "NO-CAR": {
-          "team": "CAR",
-          "confidence": 13
-        },
-        "TB-BAL": {
-          "team": "BAL",
-          "confidence": 1
-        },
-        "LAC-LV": {
-          "team": "LV",
-          "confidence": 8
-        },
-        "LAR-SF": {
-          "team": "SF",
-          "confidence": 10
-        },
-        "NYG-SEA": {
-          "team": "SEA",
-          "confidence": 9
-        },
-        "BUF-GB": {
-          "team": "BUF",
-          "confidence": 5
-        },
-        "PIT-JAX": {
-          "team": "JAX",
-          "confidence": 6
-        }
-      }
+      "picks": {}
     },
     {
       "name": "Carnac the Magnificent",
@@ -1543,68 +1569,73 @@ const PICKS_DATA = {
         77,
         63,
         104,
-        60
+        60,
+        103
       ],
       "picks": {
-        "MIN-NE": {
-          "team": "MIN",
-          "confidence": 5
+        "SF-LAC": {
+          "team": "SF",
+          "confidence": 16
         },
-        "KC-CIN": {
-          "team": "CIN",
-          "confidence": 2
+        "SEA-PHI": {
+          "team": "SEA",
+          "confidence": 11
         },
-        "ATL-CLE": {
-          "team": "CLE",
-          "confidence": 12
-        },
-        "TEN-DET": {
-          "team": "DET",
-          "confidence": 14
-        },
-        "CHI-MIA": {
+        "CHI-BUF": {
           "team": "CHI",
+          "confidence": 3
+        },
+        "MIA-GB": {
+          "team": "GB",
           "confidence": 15
         },
-        "DEN-NYJ": {
-          "team": "DEN",
-          "confidence": 13
+        "IND-TEN": {
+          "team": "TEN",
+          "confidence": 4
         },
-        "IND-PHI": {
-          "team": "PHI",
+        "CLE-NYG": {
+          "team": "NYG",
+          "confidence": 5
+        },
+        "BAL-PIT": {
+          "team": "PIT",
           "confidence": 8
         },
-        "HOU-WAS": {
-          "team": "WAS",
-          "confidence": 1
-        },
-        "NO-CAR": {
-          "team": "CAR",
-          "confidence": 10
-        },
-        "TB-BAL": {
+        "NO-TB": {
           "team": "TB",
           "confidence": 7
         },
-        "LAC-LV": {
-          "team": "LV",
-          "confidence": 6
-        },
-        "LAR-SF": {
-          "team": "SF",
-          "confidence": 4
-        },
-        "NYG-SEA": {
-          "team": "NYG",
-          "confidence": 3
-        },
-        "BUF-GB": {
-          "team": "BUF",
+        "ATL-WAS": {
+          "team": "WAS",
           "confidence": 9
         },
-        "PIT-JAX": {
+        "CIN-CAR": {
+          "team": "CIN",
+          "confidence": 13
+        },
+        "JAX-HOU": {
           "team": "JAX",
-          "confidence": 11
+          "confidence": 10
+        },
+        "NYJ-ARI": {
+          "team": "NYJ",
+          "confidence": 2
+        },
+        "DEN-LV": {
+          "team": "DEN",
+          "confidence": 12
+        },
+        "DAL-LAR": {
+          "team": "LAR",
+          "confidence": 6
+        },
+        "DET-MIN": {
+          "team": "MIN",
+          "confidence": 1
+        },
+        "NE-KC": {
+          "team": "KC",
+          "confidence": 14
         }
       }
     },
@@ -1623,68 +1654,73 @@ const PICKS_DATA = {
         91,
         73,
         98,
-        73
+        73,
+        97
       ],
       "picks": {
-        "MIN-NE": {
-          "team": "NE",
-          "confidence": 5
+        "SF-LAC": {
+          "team": "SF",
+          "confidence": 16
         },
-        "KC-CIN": {
-          "team": "CIN",
-          "confidence": 2
+        "SEA-PHI": {
+          "team": "SEA",
+          "confidence": 10
         },
-        "ATL-CLE": {
-          "team": "CLE",
-          "confidence": 4
+        "CHI-BUF": {
+          "team": "BUF",
+          "confidence": 1
         },
-        "TEN-DET": {
-          "team": "DET",
-          "confidence": 15
-        },
-        "CHI-MIA": {
-          "team": "CHI",
+        "MIA-GB": {
+          "team": "GB",
           "confidence": 14
         },
-        "DEN-NYJ": {
+        "IND-TEN": {
+          "team": "TEN",
+          "confidence": 8
+        },
+        "CLE-NYG": {
+          "team": "NYG",
+          "confidence": 3
+        },
+        "BAL-PIT": {
+          "team": "PIT",
+          "confidence": 4
+        },
+        "NO-TB": {
+          "team": "TB",
+          "confidence": 5
+        },
+        "ATL-WAS": {
+          "team": "WAS",
+          "confidence": 6
+        },
+        "CIN-CAR": {
+          "team": "CIN",
+          "confidence": 15
+        },
+        "JAX-HOU": {
+          "team": "JAX",
+          "confidence": 11
+        },
+        "NYJ-ARI": {
+          "team": "NYJ",
+          "confidence": 2
+        },
+        "DEN-LV": {
           "team": "DEN",
           "confidence": 13
         },
-        "IND-PHI": {
-          "team": "PHI",
-          "confidence": 1
-        },
-        "HOU-WAS": {
-          "team": "HOU",
-          "confidence": 3
-        },
-        "NO-CAR": {
-          "team": "CAR",
-          "confidence": 7
-        },
-        "TB-BAL": {
-          "team": "BAL",
-          "confidence": 6
-        },
-        "LAC-LV": {
-          "team": "LV",
-          "confidence": 8
-        },
-        "LAR-SF": {
-          "team": "SF",
+        "DAL-LAR": {
+          "team": "LAR",
           "confidence": 12
         },
-        "NYG-SEA": {
-          "team": "SEA",
-          "confidence": 11
-        },
-        "BUF-GB": {
-          "team": "BUF",
-          "confidence": 10
-        },
-        "PIT-JAX": {
-          "team": "JAX",
+        "DET-MIN": {
+          "team": "DET",
           "confidence": 9
+        },
+        "NE-KC": {
+          "team": "KC",
+          "confidence": 7
         }
       }
     }

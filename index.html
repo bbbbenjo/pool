@@ -763,13 +763,15 @@ body.simple-mode .pick-conf::before{
   .path-game .path-match { font-size:14px; font-weight:700 }
   .path-game .path-start { margin-top:2px; font-size:11px; font-weight:700 }
   .path-game .path-need { font-weight:700 }
-  .path-game.is-required { background:#e1f3e9; border-color:#a3d0b8; color:#165638 }
+  .path-game.is-must-win { background:#e1f3e9; border-color:#a3d0b8; color:#165638 }
+  .path-game .paths-requirement { margin-top:3px; font-size:11px; font-weight:700 }
+  .path-game.is-required { background:#fff1cb; border-color:#dec174; color:#674709 }
 .watch-games { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(185px,100%),1fr)); gap:8px; margin:10px 0 0; padding:0; list-style:none }
   .watch-help { margin:0 0 10px; color:#42556a; font-size:14px; line-height:1.4 }
   .watch-game-top { display:flex; justify-content:space-between; align-items:flex-start; gap:6px; min-height:44px }
   .watch-must-win { flex:0 0 auto; max-width:55%; text-align:center; color:var(--navy); font-size:13px; font-weight:850; line-height:1.15 }
   .watch-swing { flex-shrink:0; font-size:11px; font-weight:700; color:var(--navy) }
-  .watch-game .path-match { font-weight:400 }
+  .path-game .path-match { font-weight:400 }
   .watch-team.is-desired { display:inline-block; padding:0 4px; border:2.5px solid currentColor; border-radius:999px; color:inherit; font-weight:800 }
   .watch-result.is-desired { color:#16803d }
   .watch-result.is-undesired { color:#a32727 }
@@ -863,9 +865,9 @@ body.simple-mode .pick-conf::before{
 </main>
 
 
-<script src="picks-data.js?v=week14-20261210"></script>
-<script src="games-data.js?v=week14-20261213220259322"></script>
-<script src="action-status.js?v=week14-20261213220259322"></script>
+<script src="picks-data.js?v=week15-20261217"></script>
+<script src="games-data.js?v=week15-20261217"></script>
+<script src="action-status.js?v=week15-20261217"></script>
 <script>
 const DATA = {
   week: PICKS_DATA.week,
@@ -950,7 +952,7 @@ function buildVictoryModel(){
 
   visit(0,0,1);
   return {games,scenarioCount,entries:entries.filter(entry=>entry.wins || entry.ties)
-    .sort((a,b)=>(b.wins+b.ties)-(a.wins+a.ties) || a.player.name.localeCompare(b.player.name))};
+    .sort((a,b)=>b.chance-a.chance || a.player.name.localeCompare(b.player.name))};
 }
 
 function buildVictoryTree(outcomes,games){
@@ -1041,13 +1043,19 @@ function drawVictoryOverview(entry,container){
   const overview=pathElement("ul","path-games");
   container.append(overview);
   for(const game of games){
-    const conditions=preferredRoutes.map(route=>route.requirements.find(result=>result.id===game.id)?.team);
-    const required=conditions[0] && conditions.every(team=>team===conditions[0]);
-    const outcome=required ? (pathTeamNames[conditions[0]] || conditions[0])+" win"
-      : conditions.some(Boolean) ? "Depends on other games" : "Either result";
-    const card=pathElement("li","path-game"+(required ? " is-required" : ""));
-    card.append(pathGameHeader(game),
-      pathElement("span","path-need",outcome));
+    const teamOnRoute=route=>route.requirements.find(result=>result.id===game.id)?.team;
+    const conditions=preferredRoutes.map(teamOnRoute);
+    const team=conditions[0];
+    const required=team && conditions.every(result=>result===team);
+    const mustWin=required && routes.every(route=>teamOnRoute(route)===team);
+    const outcome=required ? (pathTeamNames[team] || team)
+      : conditions.some(Boolean) ? "Depends on other games" : "Doesn’t matter";
+    const card=pathElement("li","path-game"+(mustWin && entry.wins ? " is-must-win" : required ? " is-required" : ""));
+    card.append(pathGameHeader(game,required ? team : null),pathElement("span","path-need",outcome));
+    if(required){
+      const label=!entry.wins ? "Must win to tie" : mustWin ? "Must win" : "Needed to avoid a tie";
+      card.append(pathElement("span","paths-requirement",label));
+    }
     overview.append(card);
   }
 
@@ -1060,7 +1068,7 @@ function drawVictoryOverview(entry,container){
     const row=pathElement("li","path-route");
     const teams=route.requirements.map(({team})=>pathTeamNames[team] || team);
     row.append(pathResult(route.result),document.createTextNode(teams.length
-      ? teams.join(" + ")+" win" : "Any results"));
+      ? teams.join(" + ") : "Any results"));
     fragment.append(row);
   }
   list.append(fragment);
