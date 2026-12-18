@@ -1077,29 +1077,27 @@ function drawVictoryOverview(entry,container){
 const victoryPathGameLimit=6;
 const watchlistCardLimit=4;
 
-function watchlistEligibleGames(games,now){
-  const targetCount=6;
-  const cutoff=now+48*60*60*1000;
-  const windowSpan=30*60*1000;
-  const eligible=new Set(games.filter(game=>game.apiStatus==="underway").map(game=>game.id));
-  const upcoming=games.filter(game=>game.apiStatus!=="underway")
-    .map(game=>({id:game.id,kickoff:Date.parse(game.kickoff)}))
-    .filter(game=>game.kickoff>=now && game.kickoff<=cutoff)
-    .sort((a,b)=>a.kickoff-b.kickoff);
-
-  let index=0;
-  while(eligible.size<targetCount && index<upcoming.length){
-    const windowEnd=upcoming[index].kickoff+windowSpan;
-    while(index<upcoming.length && upcoming[index].kickoff<=windowEnd){
-      eligible.add(upcoming[index].id);
-      index++;
-    }
+function watchlistEligibleGames(games){
+  const easternKickoff=new Intl.DateTimeFormat("en-US",{
+    timeZone:"America/New_York",weekday:"short",hour:"numeric",minute:"2-digit",hourCycle:"h23"
+  });
+  const schedule=games.map(game=>({game,kickoff:Date.parse(game.kickoff)}));
+  const earlySunday=schedule.filter(({kickoff})=>{
+    if(!Number.isFinite(kickoff)) return false;
+    const parts=Object.fromEntries(easternKickoff.formatToParts(kickoff).map(({type,value})=>[type,value]));
+    return parts.weekday==="Sun" && Number(parts.hour)===13 && Number(parts.minute)===0;
+  });
+  if(!earlySunday.length || earlySunday.some(({game})=>game.final)){
+    return new Set(games.filter(game=>!game.final).map(game=>game.id));
   }
-  return eligible;
+
+  const cutoff=Math.max(...earlySunday.map(({kickoff})=>kickoff));
+  return new Set(schedule.filter(({game,kickoff})=>!game.final && kickoff<=cutoff)
+    .map(({game})=>game.id));
 }
 
-function buildGameWatchlist(outcomes,games,now){
-  const eligible=watchlistEligibleGames(games,now);
+function buildGameWatchlist(outcomes,games){
+  const eligible=watchlistEligibleGames(DATA.games);
   const weights=games.map(({pAway})=>[pAway,1-pAway]);
   const branchResults=games.map(()=>[0,1].map(()=>({viable:false,chance:0})));
 
@@ -1143,8 +1141,7 @@ function isPreferredWatchResult(result,other){
 }
 
 function drawGameWatchlist(entry,container){
-  const now=GAMES_DATA.snapshot?.enabled ? Date.parse(actionStatus.lastGameUpdate) : Date.now();
-  const watchlist=buildGameWatchlist(entry.outcomes,victoryPaths.model.games,Number.isFinite(now) ? now : Date.now());
+  const watchlist=buildGameWatchlist(entry.outcomes,victoryPaths.model.games);
   const helper=pathElement("p","watch-help",
     "We’ll show Paths to Victory when there are six or fewer games remaining in the week. For now, here are the upcoming games that will have the biggest effect on ");
   helper.append(pathElement("strong","paths-player-name",entry.player.name),
