@@ -3,14 +3,74 @@ const ACTION_STATUS = {
   "status": "ok",
   "season": 2026,
   "week": 15,
-  "lastUpdate": "2026-12-20T19:36:59.666704Z",
-  "lastGameUpdate": "2026-12-20T19:36:59.564504Z",
-  "lastApiCheck": "2026-12-20T19:36:59.564504Z",
-  "lastApiSuccess": "2026-12-20T19:36:59.665865Z",
-  "nextEligibleCheck": "2026-12-20T19:52:00Z",
+  "lastUpdate": "2026-12-20T21:58:02.389167Z",
+  "lastGameUpdate": "2026-12-20T21:58:02.192618Z",
+  "lastApiCheck": "2026-12-20T21:58:02.192618Z",
+  "lastApiSuccess": "2026-12-20T21:58:02.388385Z",
+  "nextEligibleCheck": "2026-12-20T22:22:00Z",
   "nextCheckReason": "Next eligible scheduled check; GitHub may run late.",
   "lastError": null,
   "history": [
+    {
+      "time": "2026-12-20T21:58:02.192618Z",
+      "type": "check",
+      "message": "Checked ESPN states/results for 13 unresolved game(s); 8 newly final."
+    },
+    {
+      "time": "2026-12-20T21:58:02.192618Z",
+      "type": "state",
+      "message": "DAL-LAR: API status underway."
+    },
+    {
+      "time": "2026-12-20T21:58:02.192618Z",
+      "type": "state",
+      "message": "DEN-LV: API status underway."
+    },
+    {
+      "time": "2026-12-20T21:58:02.192618Z",
+      "type": "state",
+      "message": "NYJ-ARI: API status underway."
+    },
+    {
+      "time": "2026-12-20T21:58:02.192618Z",
+      "type": "final",
+      "message": "JAX-HOU: FINAL — JAX won."
+    },
+    {
+      "time": "2026-12-20T21:58:02.192618Z",
+      "type": "final",
+      "message": "CIN-CAR: FINAL — CAR won."
+    },
+    {
+      "time": "2026-12-20T21:58:02.192618Z",
+      "type": "final",
+      "message": "ATL-WAS: FINAL — ATL won."
+    },
+    {
+      "time": "2026-12-20T21:58:02.192618Z",
+      "type": "final",
+      "message": "NO-TB: FINAL — NO won."
+    },
+    {
+      "time": "2026-12-20T21:58:02.192618Z",
+      "type": "final",
+      "message": "BAL-PIT: FINAL — TIE."
+    },
+    {
+      "time": "2026-12-20T21:58:02.192618Z",
+      "type": "final",
+      "message": "CLE-NYG: FINAL — NYG won."
+    },
+    {
+      "time": "2026-12-20T21:58:02.192618Z",
+      "type": "final",
+      "message": "IND-TEN: FINAL — TEN won."
+    },
+    {
+      "time": "2026-12-20T21:58:02.192618Z",
+      "type": "final",
+      "message": "MIA-GB: FINAL — GB won."
+    },
     {
       "time": "2026-12-20T19:36:59.564504Z",
       "type": "check",
