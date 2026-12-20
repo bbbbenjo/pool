@@ -179,8 +179,8 @@ const GAMES_DATA = {
       "final": false,
       "winner": null,
       "apiStatus": "underway",
-      "apiStatusCheckedAt": "2026-12-20T21:58:02.192618Z",
-      "awayScore": 10,
+      "apiStatusCheckedAt": "2026-12-20T22:45:37.278744Z",
+      "awayScore": 17,
       "homeScore": 0
     },
     {
@@ -194,9 +194,9 @@ const GAMES_DATA = {
       "final": false,
       "winner": null,
       "apiStatus": "underway",
-      "apiStatusCheckedAt": "2026-12-20T21:58:02.192618Z",
-      "awayScore": 9,
-      "homeScore": 3
+      "apiStatusCheckedAt": "2026-12-20T22:45:37.278744Z",
+      "awayScore": 17,
+      "homeScore": 13
     },
     {
       "id": "DAL-LAR",
@@ -209,9 +209,9 @@ const GAMES_DATA = {
       "final": false,
       "winner": null,
       "apiStatus": "underway",
-      "apiStatusCheckedAt": "2026-12-20T21:58:02.192618Z",
-      "awayScore": 0,
-      "homeScore": 0
+      "apiStatusCheckedAt": "2026-12-20T22:45:37.278744Z",
+      "awayScore": 13,
+      "homeScore": 7
     },
     {
       "id": "DET-MIN",
@@ -224,7 +224,7 @@ const GAMES_DATA = {
       "final": false,
       "winner": null,
       "apiStatus": "pre-game",
-      "apiStatusCheckedAt": "2026-12-20T21:58:02.192618Z"
+      "apiStatusCheckedAt": "2026-12-20T22:45:37.278744Z"
     },
     {
       "id": "NE-KC",
@@ -237,7 +237,7 @@ const GAMES_DATA = {
       "final": false,
       "winner": null,
       "apiStatus": "pre-game",
-      "apiStatusCheckedAt": "2026-12-20T21:58:02.192618Z"
+      "apiStatusCheckedAt": "2026-12-20T22:45:37.278744Z"
     }
   ],
   "colors": {
