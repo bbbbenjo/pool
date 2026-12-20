@@ -3,14 +3,59 @@ const ACTION_STATUS = {
   "status": "ok",
   "season": 2026,
   "week": 15,
-  "lastUpdate": "2026-12-20T04:44:18.142793Z",
-  "lastGameUpdate": "2026-12-20T04:44:18.054028Z",
-  "lastApiCheck": "2026-12-20T04:44:18.054028Z",
-  "lastApiSuccess": "2026-12-20T04:44:18.142006Z",
-  "nextEligibleCheck": "2026-12-20T18:07:00Z",
+  "lastUpdate": "2026-12-20T19:36:59.666704Z",
+  "lastGameUpdate": "2026-12-20T19:36:59.564504Z",
+  "lastApiCheck": "2026-12-20T19:36:59.564504Z",
+  "lastApiSuccess": "2026-12-20T19:36:59.665865Z",
+  "nextEligibleCheck": "2026-12-20T19:52:00Z",
   "nextCheckReason": "Next eligible scheduled check; GitHub may run late.",
   "lastError": null,
   "history": [
+    {
+      "time": "2026-12-20T19:36:59.564504Z",
+      "type": "check",
+      "message": "Checked ESPN states/results for 13 unresolved game(s); 0 newly final."
+    },
+    {
+      "time": "2026-12-20T19:36:59.564504Z",
+      "type": "state",
+      "message": "JAX-HOU: API status underway."
+    },
+    {
+      "time": "2026-12-20T19:36:59.564504Z",
+      "type": "state",
+      "message": "CIN-CAR: API status underway."
+    },
+    {
+      "time": "2026-12-20T19:36:59.564504Z",
+      "type": "state",
+      "message": "ATL-WAS: API status underway."
+    },
+    {
+      "time": "2026-12-20T19:36:59.564504Z",
+      "type": "state",
+      "message": "NO-TB: API status underway."
+    },
+    {
+      "time": "2026-12-20T19:36:59.564504Z",
+      "type": "state",
+      "message": "BAL-PIT: API status underway."
+    },
+    {
+      "time": "2026-12-20T19:36:59.564504Z",
+      "type": "state",
+      "message": "CLE-NYG: API status underway."
+    },
+    {
+      "time": "2026-12-20T19:36:59.564504Z",
+      "type": "state",
+      "message": "IND-TEN: API status underway."
+    },
+    {
+      "time": "2026-12-20T19:36:59.564504Z",
+      "type": "state",
+      "message": "MIA-GB: API status underway."
+    },
     {
       "time": "2026-12-20T04:44:18.054028Z",
       "type": "check",
