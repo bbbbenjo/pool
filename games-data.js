@@ -41,12 +41,12 @@ const GAMES_DATA = {
       "kickoff": "2026-12-20T01:20Z",
       "favorite": "BUF",
       "pAway": 0.417626,
-      "final": false,
-      "winner": null,
-      "apiStatus": "underway",
-      "apiStatusCheckedAt": "2026-12-20T01:31:58.314274Z",
-      "awayScore": 7,
-      "homeScore": 0
+      "final": true,
+      "winner": "BUF",
+      "apiStatus": "final",
+      "apiStatusCheckedAt": "2026-12-20T04:44:18.054028Z",
+      "awayScore": 28,
+      "homeScore": 34
     },
     {
       "id": "MIA-GB",
@@ -59,7 +59,7 @@ const GAMES_DATA = {
       "final": false,
       "winner": null,
       "apiStatus": "pre-game",
-      "apiStatusCheckedAt": "2026-12-20T01:31:58.314274Z"
+      "apiStatusCheckedAt": "2026-12-20T04:44:18.054028Z"
     },
     {
       "id": "IND-TEN",
@@ -72,7 +72,7 @@ const GAMES_DATA = {
       "final": false,
       "winner": null,
       "apiStatus": "pre-game",
-      "apiStatusCheckedAt": "2026-12-20T01:31:58.314274Z"
+      "apiStatusCheckedAt": "2026-12-20T04:44:18.054028Z"
     },
     {
       "id": "CLE-NYG",
@@ -85,7 +85,7 @@ const GAMES_DATA = {
       "final": false,
       "winner": null,
       "apiStatus": "pre-game",
-      "apiStatusCheckedAt": "2026-12-20T01:31:58.314274Z"
+      "apiStatusCheckedAt": "2026-12-20T04:44:18.054028Z"
     },
     {
       "id": "BAL-PIT",
@@ -98,7 +98,7 @@ const GAMES_DATA = {
       "final": false,
       "winner": null,
       "apiStatus": "pre-game",
-      "apiStatusCheckedAt": "2026-12-20T01:31:58.314274Z"
+      "apiStatusCheckedAt": "2026-12-20T04:44:18.054028Z"
     },
     {
       "id": "NO-TB",
@@ -111,7 +111,7 @@ const GAMES_DATA = {
       "final": false,
       "winner": null,
       "apiStatus": "pre-game",
-      "apiStatusCheckedAt": "2026-12-20T01:31:58.314274Z"
+      "apiStatusCheckedAt": "2026-12-20T04:44:18.054028Z"
     },
     {
       "id": "ATL-WAS",
@@ -124,7 +124,7 @@ const GAMES_DATA = {
       "final": false,
       "winner": null,
       "apiStatus": "pre-game",
-      "apiStatusCheckedAt": "2026-12-20T01:31:58.314274Z"
+      "apiStatusCheckedAt": "2026-12-20T04:44:18.054028Z"
     },
     {
       "id": "CIN-CAR",
@@ -137,7 +137,7 @@ const GAMES_DATA = {
       "final": false,
       "winner": null,
       "apiStatus": "pre-game",
-      "apiStatusCheckedAt": "2026-12-20T01:31:58.314274Z"
+      "apiStatusCheckedAt": "2026-12-20T04:44:18.054028Z"
     },
     {
       "id": "JAX-HOU",
@@ -150,7 +150,7 @@ const GAMES_DATA = {
       "final": false,
       "winner": null,
       "apiStatus": "pre-game",
-      "apiStatusCheckedAt": "2026-12-20T01:31:58.314274Z"
+      "apiStatusCheckedAt": "2026-12-20T04:44:18.054028Z"
     },
     {
       "id": "NYJ-ARI",
@@ -163,7 +163,7 @@ const GAMES_DATA = {
       "final": false,
       "winner": null,
       "apiStatus": "pre-game",
-      "apiStatusCheckedAt": "2026-12-20T01:31:58.314274Z"
+      "apiStatusCheckedAt": "2026-12-20T04:44:18.054028Z"
     },
     {
       "id": "DEN-LV",
@@ -176,7 +176,7 @@ const GAMES_DATA = {
       "final": false,
       "winner": null,
       "apiStatus": "pre-game",
-      "apiStatusCheckedAt": "2026-12-20T01:31:58.314274Z"
+      "apiStatusCheckedAt": "2026-12-20T04:44:18.054028Z"
     },
     {
       "id": "DAL-LAR",
@@ -189,7 +189,7 @@ const GAMES_DATA = {
       "final": false,
       "winner": null,
       "apiStatus": "pre-game",
-      "apiStatusCheckedAt": "2026-12-20T01:31:58.314274Z"
+      "apiStatusCheckedAt": "2026-12-20T04:44:18.054028Z"
     },
     {
       "id": "DET-MIN",
@@ -202,7 +202,7 @@ const GAMES_DATA = {
       "final": false,
       "winner": null,
       "apiStatus": "pre-game",
-      "apiStatusCheckedAt": "2026-12-20T01:31:58.314274Z"
+      "apiStatusCheckedAt": "2026-12-20T04:44:18.054028Z"
     },
     {
       "id": "NE-KC",
@@ -215,7 +215,7 @@ const GAMES_DATA = {
       "final": false,
       "winner": null,
       "apiStatus": "pre-game",
-      "apiStatusCheckedAt": "2026-12-20T01:31:58.314274Z"
+      "apiStatusCheckedAt": "2026-12-20T04:44:18.054028Z"
     }
   ],
   "colors": {
