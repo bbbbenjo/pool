@@ -221,12 +221,12 @@ const GAMES_DATA = {
       "kickoff": "2026-12-21T01:20Z",
       "favorite": "MIN",
       "pAway": 0.353582,
-      "final": false,
-      "winner": null,
-      "apiStatus": "underway",
-      "apiStatusCheckedAt": "2026-12-21T01:35:06.673951Z",
-      "awayScore": 3,
-      "homeScore": 0
+      "final": true,
+      "winner": "DET",
+      "apiStatus": "final",
+      "apiStatusCheckedAt": "2026-12-21T07:46:57.671350Z",
+      "awayScore": 27,
+      "homeScore": 24
     },
     {
       "id": "NE-KC",
@@ -239,7 +239,7 @@ const GAMES_DATA = {
       "final": false,
       "winner": null,
       "apiStatus": "pre-game",
-      "apiStatusCheckedAt": "2026-12-21T01:35:06.673951Z"
+      "apiStatusCheckedAt": "2026-12-21T07:46:57.671350Z"
     }
   ],
   "colors": {

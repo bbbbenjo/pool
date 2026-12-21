@@ -3,14 +3,24 @@ const ACTION_STATUS = {
   "status": "ok",
   "season": 2026,
   "week": 15,
-  "lastUpdate": "2026-12-21T01:35:06.912126Z",
-  "lastGameUpdate": "2026-12-21T01:35:06.673951Z",
-  "lastApiCheck": "2026-12-21T01:35:06.673951Z",
-  "lastApiSuccess": "2026-12-21T01:35:06.911397Z",
-  "nextEligibleCheck": "2026-12-21T01:52:00Z",
+  "lastUpdate": "2026-12-21T07:46:57.756095Z",
+  "lastGameUpdate": "2026-12-21T07:46:57.671350Z",
+  "lastApiCheck": "2026-12-21T07:46:57.671350Z",
+  "lastApiSuccess": "2026-12-21T07:46:57.755187Z",
+  "nextEligibleCheck": "2026-12-22T01:22:00Z",
   "nextCheckReason": "Next eligible scheduled check; GitHub may run late.",
   "lastError": null,
   "history": [
+    {
+      "time": "2026-12-21T07:46:57.671350Z",
+      "type": "check",
+      "message": "Checked ESPN states/results for 2 unresolved game(s); 1 newly final."
+    },
+    {
+      "time": "2026-12-21T07:46:57.671350Z",
+      "type": "final",
+      "message": "DET-MIN: FINAL — DET won."
+    },
     {
       "time": "2026-12-21T01:35:06.673951Z",
       "type": "check",
