@@ -176,12 +176,12 @@ const GAMES_DATA = {
       "kickoff": "2026-12-20T21:05Z",
       "favorite": "NYJ",
       "pAway": 0.694656,
-      "final": false,
-      "winner": null,
-      "apiStatus": "underway",
-      "apiStatusCheckedAt": "2026-12-20T22:45:37.278744Z",
-      "awayScore": 17,
-      "homeScore": 0
+      "final": true,
+      "winner": "NYJ",
+      "apiStatus": "final",
+      "apiStatusCheckedAt": "2026-12-21T00:44:38.829809Z",
+      "awayScore": 35,
+      "homeScore": 14
     },
     {
       "id": "DEN-LV",
@@ -191,12 +191,12 @@ const GAMES_DATA = {
       "kickoff": "2026-12-20T21:25Z",
       "favorite": "DEN",
       "pAway": 0.725753,
-      "final": false,
-      "winner": null,
-      "apiStatus": "underway",
-      "apiStatusCheckedAt": "2026-12-20T22:45:37.278744Z",
-      "awayScore": 17,
-      "homeScore": 13
+      "final": true,
+      "winner": "DEN",
+      "apiStatus": "final",
+      "apiStatusCheckedAt": "2026-12-21T00:44:38.829809Z",
+      "awayScore": 31,
+      "homeScore": 30
     },
     {
       "id": "DAL-LAR",
@@ -206,12 +206,12 @@ const GAMES_DATA = {
       "kickoff": "2026-12-20T21:25Z",
       "favorite": "LAR",
       "pAway": 0.353582,
-      "final": false,
-      "winner": null,
-      "apiStatus": "underway",
-      "apiStatusCheckedAt": "2026-12-20T22:45:37.278744Z",
-      "awayScore": 13,
-      "homeScore": 7
+      "final": true,
+      "winner": "LAR",
+      "apiStatus": "final",
+      "apiStatusCheckedAt": "2026-12-21T00:44:38.829809Z",
+      "awayScore": 23,
+      "homeScore": 30
     },
     {
       "id": "DET-MIN",
@@ -224,7 +224,7 @@ const GAMES_DATA = {
       "final": false,
       "winner": null,
       "apiStatus": "pre-game",
-      "apiStatusCheckedAt": "2026-12-20T22:45:37.278744Z"
+      "apiStatusCheckedAt": "2026-12-21T00:44:38.829809Z"
     },
     {
       "id": "NE-KC",
@@ -237,7 +237,7 @@ const GAMES_DATA = {
       "final": false,
       "winner": null,
       "apiStatus": "pre-game",
-      "apiStatusCheckedAt": "2026-12-20T22:45:37.278744Z"
+      "apiStatusCheckedAt": "2026-12-21T00:44:38.829809Z"
     }
   ],
   "colors": {

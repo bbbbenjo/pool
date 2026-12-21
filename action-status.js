@@ -3,14 +3,34 @@ const ACTION_STATUS = {
   "status": "ok",
   "season": 2026,
   "week": 15,
-  "lastUpdate": "2026-12-20T22:45:37.403596Z",
-  "lastGameUpdate": "2026-12-20T22:45:37.278744Z",
-  "lastApiCheck": "2026-12-20T22:45:37.278744Z",
-  "lastApiSuccess": "2026-12-20T22:45:37.402969Z",
-  "nextEligibleCheck": "2026-12-20T23:07:00Z",
+  "lastUpdate": "2026-12-21T00:44:39.063560Z",
+  "lastGameUpdate": "2026-12-21T00:44:38.829809Z",
+  "lastApiCheck": "2026-12-21T00:44:38.829809Z",
+  "lastApiSuccess": "2026-12-21T00:44:39.055453Z",
+  "nextEligibleCheck": "2026-12-21T01:22:00Z",
   "nextCheckReason": "Next eligible scheduled check; GitHub may run late.",
   "lastError": null,
   "history": [
+    {
+      "time": "2026-12-21T00:44:38.829809Z",
+      "type": "check",
+      "message": "Checked ESPN states/results for 5 unresolved game(s); 3 newly final."
+    },
+    {
+      "time": "2026-12-21T00:44:38.829809Z",
+      "type": "final",
+      "message": "DAL-LAR: FINAL — LAR won."
+    },
+    {
+      "time": "2026-12-21T00:44:38.829809Z",
+      "type": "final",
+      "message": "DEN-LV: FINAL — DEN won."
+    },
+    {
+      "time": "2026-12-21T00:44:38.829809Z",
+      "type": "final",
+      "message": "NYJ-ARI: FINAL — NYJ won."
+    },
     {
       "time": "2026-12-20T22:45:37.278744Z",
       "type": "check",
