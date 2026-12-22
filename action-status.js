@@ -1,16 +1,26 @@
 const ACTION_STATUS = {
   "version": 1,
-  "status": "ok",
+  "status": "complete",
   "season": 2026,
   "week": 15,
-  "lastUpdate": "2026-12-22T04:07:51.157176Z",
-  "lastGameUpdate": "2026-12-22T04:07:50.890606Z",
-  "lastApiCheck": "2026-12-22T04:07:50.890606Z",
-  "lastApiSuccess": "2026-12-22T04:07:51.156345Z",
-  "nextEligibleCheck": "2026-12-22T04:37:00Z",
-  "nextCheckReason": "Next eligible scheduled check; GitHub may run late.",
+  "lastUpdate": "2026-12-22T11:41:03.448541Z",
+  "lastGameUpdate": "2026-12-22T11:41:03.355694Z",
+  "lastApiCheck": "2026-12-22T11:41:03.355694Z",
+  "lastApiSuccess": "2026-12-22T11:41:03.447889Z",
+  "nextEligibleCheck": null,
+  "nextCheckReason": "All games are final; waiting for the next week's data.",
   "lastError": null,
   "history": [
+    {
+      "time": "2026-12-22T11:41:03.355694Z",
+      "type": "check",
+      "message": "Checked ESPN states/results for 1 unresolved game(s); 1 newly final."
+    },
+    {
+      "time": "2026-12-22T11:41:03.355694Z",
+      "type": "final",
+      "message": "NE-KC: FINAL — NE won."
+    },
     {
       "time": "2026-12-22T04:07:50.890606Z",
       "type": "check",

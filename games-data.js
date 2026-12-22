@@ -236,11 +236,11 @@ const GAMES_DATA = {
       "kickoff": "2026-12-22T01:15Z",
       "favorite": "KC",
       "pAway": 0.16,
-      "final": false,
-      "winner": null,
-      "apiStatus": "underway",
-      "apiStatusCheckedAt": "2026-12-22T04:07:50.890606Z",
-      "awayScore": 16,
+      "final": true,
+      "winner": "NE",
+      "apiStatus": "final",
+      "apiStatusCheckedAt": "2026-12-22T11:41:03.355694Z",
+      "awayScore": 23,
       "homeScore": 20
     }
   ],
