@@ -238,8 +238,10 @@ const GAMES_DATA = {
       "pAway": 0.16,
       "final": false,
       "winner": null,
-      "apiStatus": "pre-game",
-      "apiStatusCheckedAt": "2026-12-21T07:46:57.671350Z"
+      "apiStatus": "underway",
+      "apiStatusCheckedAt": "2026-12-22T04:07:50.890606Z",
+      "awayScore": 16,
+      "homeScore": 20
     }
   ],
   "colors": {
