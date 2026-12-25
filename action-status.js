@@ -3,14 +3,24 @@ const ACTION_STATUS = {
   "status": "ok",
   "season": 2026,
   "week": 16,
-  "lastUpdate": "2026-12-25T21:37:53.841924Z",
-  "lastGameUpdate": "2026-12-25T21:15:11.929354Z",
-  "lastApiCheck": "2026-12-25T21:37:53.587622Z",
-  "lastApiSuccess": "2026-12-25T21:37:53.841195Z",
+  "lastUpdate": "2026-12-25T21:49:23.543431Z",
+  "lastGameUpdate": "2026-12-25T21:49:23.380024Z",
+  "lastApiCheck": "2026-12-25T21:49:23.380024Z",
+  "lastApiSuccess": "2026-12-25T21:49:23.542497Z",
   "nextEligibleCheck": "2026-12-25T22:07:00Z",
   "nextCheckReason": "Next eligible scheduled check; GitHub may run late.",
   "lastError": null,
   "history": [
+    {
+      "time": "2026-12-25T21:49:23.380024Z",
+      "type": "check",
+      "message": "Checked ESPN states/results for 14 unresolved game(s); 0 newly final."
+    },
+    {
+      "time": "2026-12-25T21:49:23.380024Z",
+      "type": "state",
+      "message": "BUF-DEN: API status underway."
+    },
     {
       "time": "2026-12-25T21:37:53.587622Z",
       "type": "check",
