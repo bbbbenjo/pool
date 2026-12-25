@@ -8,12 +8,12 @@ const GAMES_DATA = {
       "kickoff": "2026-12-25T01:15Z",
       "favorite": "HOU",
       "pAway": 0.745312,
-      "final": false,
-      "winner": null,
-      "apiStatus": "underway",
-      "awayScore": 7,
-      "homeScore": 0,
-      "apiStatusCheckedAt": "2026-12-25T01:53:28.120654Z"
+      "final": true,
+      "winner": "HOU",
+      "apiStatus": "final",
+      "awayScore": 17,
+      "homeScore": 13,
+      "apiStatusCheckedAt": "2026-12-25T08:08:38.005894Z"
     },
     {
       "id": "GB-CHI",
@@ -28,7 +28,7 @@ const GAMES_DATA = {
       "apiStatus": "pre-game",
       "awayScore": null,
       "homeScore": null,
-      "apiStatusCheckedAt": "2026-12-25T01:53:28.120654Z"
+      "apiStatusCheckedAt": "2026-12-25T08:08:38.005894Z"
     },
     {
       "id": "BUF-DEN",
@@ -43,7 +43,7 @@ const GAMES_DATA = {
       "apiStatus": "pre-game",
       "awayScore": null,
       "homeScore": null,
-      "apiStatusCheckedAt": "2026-12-25T01:53:28.120654Z"
+      "apiStatusCheckedAt": "2026-12-25T08:08:38.005894Z"
     },
     {
       "id": "LAR-SEA",
@@ -58,7 +58,7 @@ const GAMES_DATA = {
       "apiStatus": "pre-game",
       "awayScore": null,
       "homeScore": null,
-      "apiStatusCheckedAt": "2026-12-25T01:53:28.120654Z"
+      "apiStatusCheckedAt": "2026-12-25T08:08:38.005894Z"
     },
     {
       "id": "CIN-IND",
@@ -73,7 +73,7 @@ const GAMES_DATA = {
       "apiStatus": "pre-game",
       "awayScore": null,
       "homeScore": null,
-      "apiStatusCheckedAt": "2026-12-25T01:53:28.120654Z"
+      "apiStatusCheckedAt": "2026-12-25T08:08:38.005894Z"
     },
     {
       "id": "WAS-MIN",
@@ -88,7 +88,7 @@ const GAMES_DATA = {
       "apiStatus": "pre-game",
       "awayScore": null,
       "homeScore": null,
-      "apiStatusCheckedAt": "2026-12-25T01:53:28.120654Z"
+      "apiStatusCheckedAt": "2026-12-25T08:08:38.005894Z"
     },
     {
       "id": "TB-ATL",
@@ -103,7 +103,7 @@ const GAMES_DATA = {
       "apiStatus": "pre-game",
       "awayScore": null,
       "homeScore": null,
-      "apiStatusCheckedAt": "2026-12-25T01:53:28.120654Z"
+      "apiStatusCheckedAt": "2026-12-25T08:08:38.005894Z"
     },
     {
       "id": "LAC-MIA",
@@ -118,7 +118,7 @@ const GAMES_DATA = {
       "apiStatus": "pre-game",
       "awayScore": null,
       "homeScore": null,
-      "apiStatusCheckedAt": "2026-12-25T01:53:28.120654Z"
+      "apiStatusCheckedAt": "2026-12-25T08:08:38.005894Z"
     },
     {
       "id": "ARI-NO",
@@ -133,7 +133,7 @@ const GAMES_DATA = {
       "apiStatus": "pre-game",
       "awayScore": null,
       "homeScore": null,
-      "apiStatusCheckedAt": "2026-12-25T01:53:28.120654Z"
+      "apiStatusCheckedAt": "2026-12-25T08:08:38.005894Z"
     },
     {
       "id": "NE-NYJ",
@@ -148,7 +148,7 @@ const GAMES_DATA = {
       "apiStatus": "pre-game",
       "awayScore": null,
       "homeScore": null,
-      "apiStatusCheckedAt": "2026-12-25T01:53:28.120654Z"
+      "apiStatusCheckedAt": "2026-12-25T08:08:38.005894Z"
     },
     {
       "id": "CAR-PIT",
@@ -163,7 +163,7 @@ const GAMES_DATA = {
       "apiStatus": "pre-game",
       "awayScore": null,
       "homeScore": null,
-      "apiStatusCheckedAt": "2026-12-25T01:53:28.120654Z"
+      "apiStatusCheckedAt": "2026-12-25T08:08:38.005894Z"
     },
     {
       "id": "CLE-BAL",
@@ -178,7 +178,7 @@ const GAMES_DATA = {
       "apiStatus": "pre-game",
       "awayScore": null,
       "homeScore": null,
-      "apiStatusCheckedAt": "2026-12-25T01:53:28.120654Z"
+      "apiStatusCheckedAt": "2026-12-25T08:08:38.005894Z"
     },
     {
       "id": "TEN-LV",
@@ -193,7 +193,7 @@ const GAMES_DATA = {
       "apiStatus": "pre-game",
       "awayScore": null,
       "homeScore": null,
-      "apiStatusCheckedAt": "2026-12-25T01:53:28.120654Z"
+      "apiStatusCheckedAt": "2026-12-25T08:08:38.005894Z"
     },
     {
       "id": "SF-KC",
@@ -208,7 +208,7 @@ const GAMES_DATA = {
       "apiStatus": "pre-game",
       "awayScore": null,
       "homeScore": null,
-      "apiStatusCheckedAt": "2026-12-25T01:53:28.120654Z"
+      "apiStatusCheckedAt": "2026-12-25T08:08:38.005894Z"
     },
     {
       "id": "JAX-DAL",
@@ -223,7 +223,7 @@ const GAMES_DATA = {
       "apiStatus": "pre-game",
       "awayScore": null,
       "homeScore": null,
-      "apiStatusCheckedAt": "2026-12-25T01:53:28.120654Z"
+      "apiStatusCheckedAt": "2026-12-25T08:08:38.005894Z"
     },
     {
       "id": "NYG-DET",
@@ -238,7 +238,7 @@ const GAMES_DATA = {
       "apiStatus": "pre-game",
       "awayScore": null,
       "homeScore": null,
-      "apiStatusCheckedAt": "2026-12-25T01:53:28.120654Z"
+      "apiStatusCheckedAt": "2026-12-25T08:08:38.005894Z"
     }
   ],
   "colors": {
