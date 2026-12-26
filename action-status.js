@@ -3,14 +3,24 @@ const ACTION_STATUS = {
   "status": "ok",
   "season": 2026,
   "week": 16,
-  "lastUpdate": "2026-12-26T07:05:13.465020Z",
-  "lastGameUpdate": "2026-12-26T07:05:13.261138Z",
-  "lastApiCheck": "2026-12-26T07:05:13.261138Z",
-  "lastApiSuccess": "2026-12-26T07:05:13.464193Z",
-  "nextEligibleCheck": "2026-12-26T21:37:00Z",
+  "lastUpdate": "2026-12-26T22:27:53.814680Z",
+  "lastGameUpdate": "2026-12-26T22:27:53.575255Z",
+  "lastApiCheck": "2026-12-26T22:27:53.575255Z",
+  "lastApiSuccess": "2026-12-26T22:27:53.813878Z",
+  "nextEligibleCheck": "2026-12-26T22:52:00Z",
   "nextCheckReason": "Next eligible scheduled check; GitHub may run late.",
   "lastError": null,
   "history": [
+    {
+      "time": "2026-12-26T22:27:53.575255Z",
+      "type": "check",
+      "message": "Checked ESPN states/results for 12 unresolved game(s); 0 newly final."
+    },
+    {
+      "time": "2026-12-26T22:27:53.575255Z",
+      "type": "state",
+      "message": "CIN-IND: API status underway."
+    },
     {
       "time": "2026-12-26T07:05:13.261138Z",
       "type": "check",
