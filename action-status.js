@@ -3,14 +3,24 @@ const ACTION_STATUS = {
   "status": "ok",
   "season": 2026,
   "week": 16,
-  "lastUpdate": "2026-12-26T00:56:48.669577Z",
-  "lastGameUpdate": "2026-12-26T00:56:48.372627Z",
-  "lastApiCheck": "2026-12-26T00:56:48.372627Z",
-  "lastApiSuccess": "2026-12-26T00:56:48.668798Z",
-  "nextEligibleCheck": "2026-12-26T01:22:00Z",
+  "lastUpdate": "2026-12-26T07:05:13.465020Z",
+  "lastGameUpdate": "2026-12-26T07:05:13.261138Z",
+  "lastApiCheck": "2026-12-26T07:05:13.261138Z",
+  "lastApiSuccess": "2026-12-26T07:05:13.464193Z",
+  "nextEligibleCheck": "2026-12-26T21:37:00Z",
   "nextCheckReason": "Next eligible scheduled check; GitHub may run late.",
   "lastError": null,
   "history": [
+    {
+      "time": "2026-12-26T07:05:13.261138Z",
+      "type": "check",
+      "message": "Checked ESPN states/results for 13 unresolved game(s); 1 newly final."
+    },
+    {
+      "time": "2026-12-26T07:05:13.261138Z",
+      "type": "final",
+      "message": "LAR-SEA: FINAL — SEA won."
+    },
     {
       "time": "2026-12-26T00:56:48.372627Z",
       "type": "check",
