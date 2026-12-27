@@ -3,14 +3,59 @@ const ACTION_STATUS = {
   "status": "ok",
   "season": 2026,
   "week": 16,
-  "lastUpdate": "2026-12-27T19:13:03.925544Z",
-  "lastGameUpdate": "2026-12-27T19:13:03.591795Z",
-  "lastApiCheck": "2026-12-27T19:13:03.591795Z",
-  "lastApiSuccess": "2026-12-27T19:13:03.924562Z",
-  "nextEligibleCheck": "2026-12-27T19:37:00Z",
+  "lastUpdate": "2026-12-27T21:40:11.620525Z",
+  "lastGameUpdate": "2026-12-27T21:40:11.239317Z",
+  "lastApiCheck": "2026-12-27T21:40:11.239317Z",
+  "lastApiSuccess": "2026-12-27T21:40:11.619429Z",
+  "nextEligibleCheck": "2026-12-27T22:07:00Z",
   "nextCheckReason": "Next eligible scheduled check; GitHub may run late.",
   "lastError": null,
   "history": [
+    {
+      "time": "2026-12-27T21:40:11.239317Z",
+      "type": "check",
+      "message": "Checked ESPN states/results for 10 unresolved game(s); 6 newly final."
+    },
+    {
+      "time": "2026-12-27T21:40:11.239317Z",
+      "type": "state",
+      "message": "SF-KC: API status underway."
+    },
+    {
+      "time": "2026-12-27T21:40:11.239317Z",
+      "type": "state",
+      "message": "TEN-LV: API status underway."
+    },
+    {
+      "time": "2026-12-27T21:40:11.239317Z",
+      "type": "final",
+      "message": "CLE-BAL: FINAL — BAL won."
+    },
+    {
+      "time": "2026-12-27T21:40:11.239317Z",
+      "type": "final",
+      "message": "CAR-PIT: FINAL — CAR won."
+    },
+    {
+      "time": "2026-12-27T21:40:11.239317Z",
+      "type": "final",
+      "message": "NE-NYJ: FINAL — NYJ won."
+    },
+    {
+      "time": "2026-12-27T21:40:11.239317Z",
+      "type": "final",
+      "message": "ARI-NO: FINAL — NO won."
+    },
+    {
+      "time": "2026-12-27T21:40:11.239317Z",
+      "type": "final",
+      "message": "LAC-MIA: FINAL — LAC won."
+    },
+    {
+      "time": "2026-12-27T21:40:11.239317Z",
+      "type": "final",
+      "message": "TB-ATL: FINAL — TB won."
+    },
     {
       "time": "2026-12-27T19:13:03.591795Z",
       "type": "check",
