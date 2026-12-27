@@ -1356,7 +1356,7 @@ function calcWinTieProbabilities(){
   const unresolved = DATA.games.filter(g=>!g.final && !state.assumed.has(g.id));
   const forced = {};
   for(const g of DATA.games){
-    if(g.final) forced[g.id]=g.winner;
+    if(g.final) forced[g.id]=state.winners[g.id];
     else if(state.assumed.has(g.id)) forced[g.id]=state.winners[g.id];
   }
   const probs=Object.fromEntries(DATA.players.map(p=>[p.name,0]));
@@ -1409,9 +1409,18 @@ function setAssumedWinner(gid, team){
   state.assumed.add(gid);
   render();
 }
+function whatIf(g){
+  return g.final && state.winners[g.id]!==g.winner;
+}
 function toggleMatchup(gid){
   const g=DATA.games.find(x=>x.id===gid);
-  if(!g || g.final) return;
+  if(!g) return;
+  if(g.final){
+    if(!["simple","winpct"].includes(state.viewMode)) return;
+    state.winners[gid]=state.winners[gid]===g.away ? g.home : g.away;
+    render();
+    return;
+  }
 
   if(state.viewMode==="simple"){
     state.winners[gid] = state.winners[gid]===g.away ? g.home : g.away;
@@ -1487,9 +1496,9 @@ function renderDesktop(model){
     const assumed=state.viewMode!=="simple" && state.assumed.has(g.id);
     const favorite=g.favorite;
     const underdog=favorite===g.away ? g.home : g.away;
-    h+=`<th class="game-head ${g.final?"final-game":"toggle-zone"} ${assumed?"assumed":""}" data-toggle-game="${g.final?"":g.id}">
+    h+=`<th class="game-head toggle-zone ${g.final?"final-game":""} ${whatIf(g)?"what-if":""} ${assumed?"assumed":""}" data-toggle-game="${g.id}">
       ${g.final
-        ? `<div class="gh-time final">FINAL</div>`
+        ? `<div class="gh-time final">${whatIf(g)?"WHAT IF":"FINAL"}</div>`
         : state.viewMode==="advanced" && assumed
           ? `<div class="gh-assumed-pct">%</div>`
           : (state.viewMode==="simple" || state.viewMode==="winpct")
@@ -1524,7 +1533,7 @@ function renderDesktop(model){
     for(const g of DATA.games){
       const p=pickFor(r.player,g.id);
       if(!p || p.confidence===0){
-        h+=`<td class="pickcell na ${g.final?"final-col":""}">N/A</td>`;
+        h+=`<td class="pickcell na ${whatIf(g)?"final-col what-if":g.final?"final-col":""}">N/A</td>`;
         continue;
       }
       const w=state.winners[g.id];
@@ -1532,8 +1541,8 @@ function renderDesktop(model){
       const result = unresolvedNeutral ? "pending" : (w==="TIE" ? "na" : (p.team===w?"good":"bad"));
       const compact = state.viewMode==="simple" || state.viewMode==="winpct";
       h+=compact
-        ? `<td class="pickcell ${result} ${g.final?"final-col":""}"><div class="pickbox"><span class="pick-team">${p.team}</span><span class="pick-conf">${p.confidence}</span></div></td>`
-        : `<td class="pickcell ${result} ${g.final?"final-col":""}"><div class="pickbox"><div class="pick-team">${p.team}</div><div class="pick-conf">${p.confidence}</div></div></td>`;
+        ? `<td class="pickcell ${result} ${whatIf(g)?"final-col what-if":g.final?"final-col":""}"><div class="pickbox"><span class="pick-team">${p.team}</span><span class="pick-conf">${p.confidence}</span></div></td>`
+        : `<td class="pickcell ${result} ${whatIf(g)?"final-col what-if":g.final?"final-col":""}"><div class="pickbox"><div class="pick-team">${p.team}</div><div class="pick-conf">${p.confidence}</div></div></td>`;
     }
     h+=`</tr>`;
   }
@@ -1598,7 +1607,7 @@ function renderMobile(model){
       }
       return `<span class="pick-mark ${cls}">${p.confidence}</span>`;
     };
-    return `<div class="game-card ${gap?"slot-gap":""} ${g.final?"final-game":"toggle-zone"} ${assumed?"assumed":""}" data-toggle-game="${g.final?"":g.id}">
+    return `<div class="game-card ${gap?"slot-gap":""} toggle-zone ${g.final?"final-game":""} ${whatIf(g)?"what-if":""} ${assumed?"assumed":""}" data-toggle-game="${g.id}">
       <div class="pick-stack">
         <div class="pick-row">${p && p.confidence===0 ? '<span class="pick-mark">N/A</span>' : p && p.team===favorite ? mark(favorite) : ""}</div>
         <div class="pick-row">${p && p.team===underdog ? mark(underdog) : ""}</div>
@@ -4188,6 +4197,41 @@ body.advanced-mode .gh-assumed-pct{
   body.winpct-mode .desktop .matrix .player-cell{padding-top:0!important;padding-bottom:0!important;}
   .header-inner{padding-top:5px;padding-bottom:5px;}
   main{padding-top:6px;}
+}
+</style>
+<style>
+body .game-head.final-game.what-if, body .pickcell.final-col.what-if,
+body .game-card.final-game.what-if {
+  background:#374151!important;
+  color:#e5e7eb!important;
+  box-shadow:0 -3px #374151,0 3px #374151!important;
+}
+body .game-head.what-if .gh-time.final {color:#e5e7eb!important;letter-spacing:0}
+body .what-if.final-game :is(.team-mini,.team-btn):not(.win) {
+  background:#d1d5db!important;color:#374151!important;
+}
+body .what-if.final-game :is(.team-mini,.team-btn).win,
+body .pickcell.what-if.final-col.good .pickbox,
+body .game-card.what-if.final-game .pick-mark.correct {
+  background:#145236!important;border-color:#478563!important;
+  color:#e5e7eb!important;box-shadow:none!important;
+}
+body .pickcell.what-if.final-col.bad .pickbox,
+body .game-card.what-if.final-game .pick-mark.wrong {
+  background:#701f36!important;border-color:#a35369!important;
+  color:#e5e7eb!important;box-shadow:none!important;
+}
+body.winpct-mode .pickcell.what-if.final-col.good .pickbox {
+  box-shadow:inset 0 0 0 2px #478563!important;
+}
+body.winpct-mode .pickcell.what-if.final-col.bad .pickbox {
+  box-shadow:inset 0 0 0 2px #a35369!important;
+}
+body .pickcell.what-if.final-col:is(.good,.bad) .pickbox :is(.pick-team,.pick-conf) {
+  color:#e5e7eb!important;
+}
+.game-card.what-if .team-btn.win::after {
+  content:" WHAT IF";font-size:8px;letter-spacing:0;
 }
 </style>
 </body>
