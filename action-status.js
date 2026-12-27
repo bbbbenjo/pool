@@ -3,14 +3,24 @@ const ACTION_STATUS = {
   "status": "ok",
   "season": 2026,
   "week": 16,
-  "lastUpdate": "2026-12-27T01:48:25.168364Z",
-  "lastGameUpdate": "2026-12-27T01:48:24.980162Z",
-  "lastApiCheck": "2026-12-27T01:48:24.980162Z",
-  "lastApiSuccess": "2026-12-27T01:48:25.167312Z",
-  "nextEligibleCheck": "2026-12-27T02:07:00Z",
+  "lastUpdate": "2026-12-27T07:49:22.926970Z",
+  "lastGameUpdate": "2026-12-27T07:49:22.732752Z",
+  "lastApiCheck": "2026-12-27T07:49:22.732752Z",
+  "lastApiSuccess": "2026-12-27T07:49:22.917279Z",
+  "nextEligibleCheck": "2026-12-27T18:07:00Z",
   "nextCheckReason": "Next eligible scheduled check; GitHub may run late.",
   "lastError": null,
   "history": [
+    {
+      "time": "2026-12-27T07:49:22.732752Z",
+      "type": "check",
+      "message": "Checked ESPN states/results for 11 unresolved game(s); 1 newly final."
+    },
+    {
+      "time": "2026-12-27T07:49:22.732752Z",
+      "type": "final",
+      "message": "WAS-MIN: FINAL — WAS won."
+    },
     {
       "time": "2026-12-27T01:48:24.980162Z",
       "type": "check",
