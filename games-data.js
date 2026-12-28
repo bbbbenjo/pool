@@ -218,12 +218,12 @@ const GAMES_DATA = {
       "kickoff": "2026-12-28T01:20Z",
       "favorite": "JAX",
       "pAway": 0.639741,
-      "final": false,
-      "winner": null,
-      "apiStatus": "underway",
-      "awayScore": 17,
-      "homeScore": 10,
-      "apiStatusCheckedAt": "2026-12-28T02:44:01.604946Z"
+      "final": true,
+      "winner": "JAX",
+      "apiStatus": "final",
+      "awayScore": 30,
+      "homeScore": 24,
+      "apiStatusCheckedAt": "2026-12-28T10:13:47.757915Z"
     },
     {
       "id": "NYG-DET",
@@ -238,7 +238,7 @@ const GAMES_DATA = {
       "apiStatus": "pre-game",
       "awayScore": null,
       "homeScore": null,
-      "apiStatusCheckedAt": "2026-12-28T02:44:01.604946Z"
+      "apiStatusCheckedAt": "2026-12-28T10:13:47.757915Z"
     }
   ],
   "colors": {

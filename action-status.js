@@ -3,14 +3,24 @@ const ACTION_STATUS = {
   "status": "ok",
   "season": 2026,
   "week": 16,
-  "lastUpdate": "2026-12-28T02:44:01.716721Z",
-  "lastGameUpdate": "2026-12-28T02:44:01.604946Z",
-  "lastApiCheck": "2026-12-28T02:44:01.604946Z",
-  "lastApiSuccess": "2026-12-28T02:44:01.715800Z",
-  "nextEligibleCheck": "2026-12-28T03:07:00Z",
+  "lastUpdate": "2026-12-28T10:13:47.854275Z",
+  "lastGameUpdate": "2026-12-28T10:13:47.757915Z",
+  "lastApiCheck": "2026-12-28T10:13:47.757915Z",
+  "lastApiSuccess": "2026-12-28T10:13:47.851129Z",
+  "nextEligibleCheck": "2026-12-29T01:22:00Z",
   "nextCheckReason": "Next eligible scheduled check; GitHub may run late.",
   "lastError": null,
   "history": [
+    {
+      "time": "2026-12-28T10:13:47.757915Z",
+      "type": "check",
+      "message": "Checked ESPN states/results for 2 unresolved game(s); 1 newly final."
+    },
+    {
+      "time": "2026-12-28T10:13:47.757915Z",
+      "type": "final",
+      "message": "JAX-DAL: FINAL — JAX won."
+    },
     {
       "time": "2026-12-28T02:44:01.604946Z",
       "type": "check",
