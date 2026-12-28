@@ -3,14 +3,24 @@ const ACTION_STATUS = {
   "status": "ok",
   "season": 2026,
   "week": 16,
-  "lastUpdate": "2026-12-28T00:30:11.378466Z",
-  "lastGameUpdate": "2026-12-28T00:30:11.132410Z",
-  "lastApiCheck": "2026-12-28T00:30:11.132410Z",
-  "lastApiSuccess": "2026-12-28T00:30:11.377744Z",
-  "nextEligibleCheck": "2026-12-28T01:22:00Z",
+  "lastUpdate": "2026-12-28T02:44:01.716721Z",
+  "lastGameUpdate": "2026-12-28T02:44:01.604946Z",
+  "lastApiCheck": "2026-12-28T02:44:01.604946Z",
+  "lastApiSuccess": "2026-12-28T02:44:01.715800Z",
+  "nextEligibleCheck": "2026-12-28T03:07:00Z",
   "nextCheckReason": "Next eligible scheduled check; GitHub may run late.",
   "lastError": null,
   "history": [
+    {
+      "time": "2026-12-28T02:44:01.604946Z",
+      "type": "check",
+      "message": "Checked ESPN states/results for 2 unresolved game(s); 0 newly final."
+    },
+    {
+      "time": "2026-12-28T02:44:01.604946Z",
+      "type": "state",
+      "message": "JAX-DAL: API status underway."
+    },
     {
       "time": "2026-12-28T00:30:11.132410Z",
       "type": "check",
