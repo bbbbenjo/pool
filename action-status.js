@@ -3,14 +3,24 @@ const ACTION_STATUS = {
   "status": "ok",
   "season": 2026,
   "week": 16,
-  "lastUpdate": "2026-12-28T10:13:47.854275Z",
-  "lastGameUpdate": "2026-12-28T10:13:47.757915Z",
-  "lastApiCheck": "2026-12-28T10:13:47.757915Z",
-  "lastApiSuccess": "2026-12-28T10:13:47.851129Z",
-  "nextEligibleCheck": "2026-12-29T01:22:00Z",
+  "lastUpdate": "2026-12-29T03:32:27.589109Z",
+  "lastGameUpdate": "2026-12-29T03:32:27.347069Z",
+  "lastApiCheck": "2026-12-29T03:32:27.347069Z",
+  "lastApiSuccess": "2026-12-29T03:32:27.588302Z",
+  "nextEligibleCheck": "2026-12-29T03:52:00Z",
   "nextCheckReason": "Next eligible scheduled check; GitHub may run late.",
   "lastError": null,
   "history": [
+    {
+      "time": "2026-12-29T03:32:27.347069Z",
+      "type": "check",
+      "message": "Checked ESPN states/results for 1 unresolved game(s); 0 newly final."
+    },
+    {
+      "time": "2026-12-29T03:32:27.347069Z",
+      "type": "state",
+      "message": "NYG-DET: API status underway."
+    },
     {
       "time": "2026-12-28T10:13:47.757915Z",
       "type": "check",
