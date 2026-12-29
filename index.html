@@ -727,6 +727,7 @@ body.simple-mode .pick-conf::before{
   #pathsView .paths-celebration-title { position:relative; z-index:1; margin:0; color:white; font-size:clamp(25px,6vw,35px); line-height:1.13; overflow-wrap:anywhere; text-shadow:0 2px 12px #091a31 }
   .paths-celebration-kicker { display:block; margin-bottom:13px; color:#ffda79; font-size:.66em; letter-spacing:.06em }
   .paths-celebration-message { display:block }
+  .paths-tie-note { position:relative; z-index:1; margin:22px auto 0; max-width:24ch; color:#cde9f2; font-size:16px; line-height:1.45 }
   .paths-celebration-line { display:inline-block; white-space:nowrap }
   .paths-firework { position:absolute; width:1px; height:1px; pointer-events:none; color:#ffda79; left:var(--x); top:var(--y) }
   .paths-firework:nth-child(2) { color:#7eeace }
@@ -1231,6 +1232,10 @@ function showPathsCelebration(entry){
   victoryPaths.celebrationObserver?.disconnect();
   victoryPaths.celebrationObserver=new ResizeObserver(fitMessage);
   victoryPaths.celebrationObserver.observe(heading,{box:"border-box"});
+  addPathsFireworks(celebration);
+}
+
+function addPathsFireworks(celebration){
   const positions=[[24,21,44],[75,29,58],[20,76,51],[77,81,42]];
   positions.forEach(([x,y,radius],index)=>{
     const burst=pathElement("div","paths-firework");
@@ -1250,12 +1255,30 @@ function showPathsCelebration(entry){
   });
 }
 
+function showPathsTie(entries){
+  victoryPaths.celebrationObserver?.disconnect();
+  const names=new Intl.ListFormat("en").format(entries.map(entry=>entry.player.name));
+  const heading=pathElement("h3","paths-celebration-title");
+  heading.append(pathElement("span","paths-celebration-kicker","It’s over."),
+    pathElement("span","paths-celebration-message",names+" have tied this week."));
+  const note=pathElement("p","paths-tie-note","Check Yahoo to see who won the tiebreak.");
+  const celebration=document.getElementById("pathsCelebration");
+  celebration.replaceChildren(heading,note);
+  addPathsFireworks(celebration);
+}
+
 function renderVictoryPaths(){
   victoryPaths.model ??= buildVictoryModel();
   const {entries,scenarioCount}=victoryPaths.model;
   const champion=entries.find(entry=>entry.wins===scenarioCount);
-  document.getElementById("pathsLayout").hidden=Boolean(champion);
-  document.getElementById("pathsCelebration").hidden=!champion;
+  // The same players must share first in every remaining outcome.
+  const tied=entries.length>1 && entries.every(entry=>entry.ties===scenarioCount);
+  document.getElementById("pathsLayout").hidden=Boolean(champion || tied);
+  document.getElementById("pathsCelebration").hidden=!(champion || tied);
+  if(tied){
+    showPathsTie(entries);
+    return;
+  }
   if(champion){
     showPathsCelebration(champion);
     return;
