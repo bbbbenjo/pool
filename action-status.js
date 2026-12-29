@@ -1,16 +1,26 @@
 const ACTION_STATUS = {
   "version": 1,
-  "status": "ok",
+  "status": "complete",
   "season": 2026,
   "week": 16,
-  "lastUpdate": "2026-12-29T03:32:27.589109Z",
-  "lastGameUpdate": "2026-12-29T03:32:27.347069Z",
-  "lastApiCheck": "2026-12-29T03:32:27.347069Z",
-  "lastApiSuccess": "2026-12-29T03:32:27.588302Z",
-  "nextEligibleCheck": "2026-12-29T03:52:00Z",
-  "nextCheckReason": "Next eligible scheduled check; GitHub may run late.",
+  "lastUpdate": "2026-12-29T11:30:19.662282Z",
+  "lastGameUpdate": "2026-12-29T11:30:19.358708Z",
+  "lastApiCheck": "2026-12-29T11:30:19.358708Z",
+  "lastApiSuccess": "2026-12-29T11:30:19.661506Z",
+  "nextEligibleCheck": null,
+  "nextCheckReason": "All games are final; waiting for the next week's data.",
   "lastError": null,
   "history": [
+    {
+      "time": "2026-12-29T11:30:19.358708Z",
+      "type": "check",
+      "message": "Checked ESPN states/results for 1 unresolved game(s); 1 newly final."
+    },
+    {
+      "time": "2026-12-29T11:30:19.358708Z",
+      "type": "final",
+      "message": "NYG-DET: FINAL — DET won."
+    },
     {
       "time": "2026-12-29T03:32:27.347069Z",
       "type": "check",

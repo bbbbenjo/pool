@@ -233,12 +233,12 @@ const GAMES_DATA = {
       "kickoff": "2026-12-29T01:15Z",
       "favorite": "DET",
       "pAway": 0.287842,
-      "final": false,
-      "winner": null,
-      "apiStatus": "underway",
-      "awayScore": 0,
-      "homeScore": 14,
-      "apiStatusCheckedAt": "2026-12-29T03:32:27.347069Z"
+      "final": true,
+      "winner": "DET",
+      "apiStatus": "final",
+      "awayScore": 10,
+      "homeScore": 17,
+      "apiStatusCheckedAt": "2026-12-29T11:30:19.358708Z"
     }
   ],
   "colors": {
