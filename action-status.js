@@ -3,14 +3,24 @@ const ACTION_STATUS = {
   "status": "ok",
   "season": 2026,
   "week": 17,
-  "lastUpdate": "2027-01-01T02:45:58.662569Z",
-  "lastGameUpdate": "2027-01-01T02:45:58.231473Z",
-  "lastApiCheck": "2027-01-01T02:45:58.231473Z",
-  "lastApiSuccess": "2027-01-01T02:45:58.661864Z",
-  "nextEligibleCheck": "2027-01-01T03:07:00Z",
+  "lastUpdate": "2027-01-01T09:26:57.138757Z",
+  "lastGameUpdate": "2027-01-01T09:26:56.698719Z",
+  "lastApiCheck": "2027-01-01T09:26:56.698719Z",
+  "lastApiSuccess": "2027-01-01T09:26:57.138080Z",
+  "nextEligibleCheck": "2027-01-02T21:37:00Z",
   "nextCheckReason": "Next eligible scheduled check; GitHub may run late.",
   "lastError": null,
   "history": [
+    {
+      "time": "2027-01-01T09:26:56.698719Z",
+      "type": "check",
+      "message": "Checked ESPN states/results for 16 unresolved game(s); 1 newly final."
+    },
+    {
+      "time": "2027-01-01T09:26:56.698719Z",
+      "type": "final",
+      "message": "BAL-CIN: FINAL — CIN won."
+    },
     {
       "time": "2027-01-01T02:45:58.231473Z",
       "type": "check",
